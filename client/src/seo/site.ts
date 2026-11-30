@@ -302,7 +302,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "5 marla ghar ke porch ke liye kaun sa shade behtar hai?", a: "Wall mounted shade, kyun ke is mein driveway ke beech column nahi aata aur gaari ke darwaze aaram se khulte hain." },
         { q: "Can the porch shade match my house colour?", a: "Yes. We offer white, off-white, beige, grey and other colours; light colours stay coolest." },
       ],
-      links: [["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/cantilever-parking-shade", "Cantilever parking shade"]],
+      links: [["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-johar-town", "Car parking shade in Johar Town"]],
     },
   },
   {
@@ -394,7 +394,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Double side parking shade kahan sab se behtar hai?", a: "Daftaron, plazas, hospitals, schools aur society parking mein, jahan do qataron mein gaariyan khari hoti hain." },
         { q: "Can it be extended later?", a: "Yes. New bays can be added in line with the existing ones." },
       ],
-      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-parking-shades", "Car parking shades"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"]],
+      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-parking-shades", "Car parking shades"], ["/car-parking-shade-gulberg-lahore", "Car parking shade in Gulberg Lahore"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"]],
     },
   },
   {
@@ -607,6 +607,146 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       links: [["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"]],
     },
   },
+  {
+    path: "/car-parking-shade-dha-lahore",
+    title: "Car Parking Shade in DHA Lahore | Porch Shades | TSP Tensile",
+    description:
+      "Car parking and porch shades for DHA Lahore homes: cantilever, wall mounted and double-car designs that suit wide driveways and modern elevations. 0302 4001063.",
+    priority: 0.8,
+    page: {
+      city: "Lahore",
+      eyebrow: "Car parking shades · DHA Lahore",
+      h1: "Car Parking Shade in DHA Lahore",
+      lead: "DHA Lahore houses usually have wide driveways, clean modern fronts and owners who care how the porch looks from the street. A car parking shade here has to keep two or three cars cool and dry and still sit neatly with the elevation. We survey, design and install porch and parking shades across the DHA phases from our Ferozepur Road workshop.",
+      image: "/images/project_dha_street_villas.jpg",
+      sections: [
+        { h2: "Designs that suit DHA houses", items: [
+          "Cantilever shade: posts stay on one side, so a wide driveway stays open and the front looks clean.",
+          "Wall mounted shade: fixed to the boundary or side wall when you want no posts at all.",
+          "Two- and three-car spans: one fabric roof over the whole driveway instead of separate small covers.",
+          "Arch or sail shapes for kanal houses where the shade is part of the front design.",
+        ] },
+        { h2: "Check the porch rules first", paras: [
+          "DHA has its own building and elevation rules, and they can cover the height, projection and position of a porch shade. We recommend checking with your phase office or architect before work starts. We share the drawing and dimensions you need for that, and design the shade to stay inside your own boundary.",
+        ] },
+        { h2: "Colour and finish", paras: [
+          "Most DHA fronts are white, grey or off-white with dark window frames. We match the fabric and frame paint to the house, and light fabric colours keep the cars coolest in Lahore’s summer.",
+        ] },
+        { h2: "Free survey in DHA", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "DHA Lahore mein porch shade lagane ke liye permission chahiye?", a: "DHA ke apne building rules hain jo shade ki height aur projection par lag sakte hain. Kaam shuru karne se pehle phase office ya architect se confirm kar lein; hum drawing aur measurements de dete hain." },
+        { q: "Which shade looks best on a wide DHA driveway?", a: "A cantilever shade, because the posts stay on one side and the whole driveway stays open for cars and doors." },
+        { q: "Kya aap DHA ke tamam phases mein kaam karte hain?", a: "Ji haan, Lahore ke DHA phases mein free site survey ke liye 0302 4001063 par call ya WhatsApp karein." },
+      ],
+      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/car-parking-shade-bahria-town-lahore", "Car parking shade in Bahria Town Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
+    },
+  },
+  {
+    path: "/car-parking-shade-bahria-town-lahore",
+    title: "Car Parking Shade in Bahria Town Lahore | TSP Tensile",
+    description:
+      "Car porch and parking shades for Bahria Town Lahore villas and homes: wall mounted, cantilever and gate shades in waterproof PVC fabric. Call 0302 4001063.",
+    priority: 0.8,
+    page: {
+      city: "Lahore",
+      eyebrow: "Car parking shades · Bahria Town Lahore",
+      h1: "Car Parking Shade in Bahria Town Lahore",
+      lead: "Bahria Town Lahore mixes 5 and 10 marla homes with larger villas, and each needs a different kind of car shade. A small home needs cover without blocking a short driveway; a villa needs a shade that suits its front. We plan both, using waterproof PVC tensile fabric and steel frames made in our own Lahore workshop.",
+      image: "/images/luxury_car_parking.jpg",
+      sections: [
+        { h2: "Homes vs villas", items: [
+          "5 marla homes: a wall mounted shade keeps the short driveway free of posts.",
+          "10 marla homes: wall mounted or cantilever, wide enough for two cars side by side.",
+          "Villas: cantilever, arch or sail designs sized to the elevation, often with a matching gate shade.",
+          "Ready-built houses: we work around the existing gate, lights and planters.",
+        ] },
+        { h2: "Society approvals", paras: [
+          "Bahria Town has its own rules on what can be built in front of a house. Please confirm with the society office before installation. We provide a simple drawing with the shade size and height, and keep the structure inside your plot line.",
+        ] },
+        { h2: "Built for Lahore weather", paras: [
+          "The fabric is heat proof and waterproof, and we give every shade enough slope to shed monsoon rain into your own drain, not onto the street or the neighbour’s wall.",
+        ] },
+        { h2: "Book a survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "Bahria Town Lahore mein 5 marla ghar ke liye kaun sa shade theek hai?", a: "Wall mounted shade, kyun ke chhote driveway mein column nahi aata aur gaari aaram se andar aa jati hai." },
+        { q: "Do I need Bahria Town approval for a porch shade?", a: "The society can have rules on structures in front of a house, so check with the society office first. We give you the drawing and size details." },
+      ],
+      links: [["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
+    },
+  },
+  {
+    path: "/car-parking-shade-johar-town",
+    title: "Car Parking Shade in Johar Town Lahore | TSP Tensile",
+    description:
+      "Car parking shades for 5 to 10 marla houses in Johar Town, Lahore: wall mounted and slim cantilever designs for short driveways. Call 0302 4001063.",
+    priority: 0.75,
+    page: {
+      city: "Lahore",
+      eyebrow: "Car parking shades · Johar Town",
+      h1: "Car Parking Shade in Johar Town, Lahore",
+      lead: "Most Johar Town houses are 5 to 10 marla, with short driveways that open straight onto busy, narrow streets. There is rarely room for posts, and the shade must not hang over the road. That is why we mostly build wall mounted and slim cantilever shades here, sized so one or two cars are fully covered.",
+      image: "/images/project_residence_porch.jpg",
+      sections: [
+        { h2: "Why wall mounted works here", paras: [
+          "A wall mounted shade is fixed to the side or front wall with brackets and tension rods, so the driveway floor stays completely clear. You can park, open doors and move a motorcycle past without hitting a column.",
+          "Before we fix anything, our engineer checks the wall. If it is too thin or weak, we suggest a slim post on one side instead.",
+        ] },
+        { h2: "Planning for narrow streets", items: [
+          "The shade stays inside your boundary and does not project over the road.",
+          "Rain water drains into your own drain, not onto the street or a neighbour.",
+          "Installation is planned to keep the street and your gate usable while we work.",
+        ] },
+        { h2: "Also used for", items: [
+          "Rooftop sitting areas on Johar Town houses.",
+          "Shop and clinic fronts on the main roads.",
+          "Small office and tuition centre parking.",
+        ] },
+        { h2: "Free survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "Kya meri deewar wall mounted shade ka wazan utha sakti hai?", a: "Zyada tar pakki deewarein utha leti hain, lekin hum survey mein deewar check karte hain. Agar deewar kamzor ho to ek taraf patla column laga dete hain." },
+        { q: "Will the shade hang over the street?", a: "No. We design it to stay inside your boundary, which also keeps you clear of complaints from neighbours." },
+        { q: "Johar Town ke kis hissay mein aap kaam karte hain?", a: "Johar Town ke tamam blocks mein. Survey ke liye 0302 4001063 par call ya WhatsApp karein." },
+      ],
+      links: [["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
+    },
+  },
+  {
+    path: "/car-parking-shade-gulberg-lahore",
+    title: "Car Parking Shade in Gulberg Lahore | Offices | TSP Tensile",
+    description:
+      "Parking shades for offices, plazas and restaurants in Gulberg, Lahore: double-side and cantilever designs that keep bays and driveways clear. Call 0302 4001063.",
+    priority: 0.75,
+    page: {
+      city: "Lahore",
+      eyebrow: "Commercial parking shades · Gulberg",
+      h1: "Car Parking Shade in Gulberg, Lahore",
+      lead: "Gulberg is offices, plazas, banks and restaurants, and their parking is used by staff and customers all day. A commercial parking shade here has to cover rows of cars, leave the driving lane free and look tidy from Main Boulevard or MM Alam Road. We design double-side and cantilever shades for exactly that.",
+      image: "/images/commercial.jpg",
+      sections: [
+        { h2: "Designs for commercial parking", items: [
+          "Double-side parking shade: one row of posts in the middle, cars park on both sides.",
+          "Cantilever shade: posts along the back wall, so the front of every bay is open.",
+          "Modular bays: start with a few bays and extend the same design later.",
+          "Front-of-house canopies for restaurant and showroom entrances.",
+        ] },
+        { h2: "Working on busy sites", paras: [
+          "Most Gulberg sites stay open while we work. We plan the installation in sections, so only part of the parking is closed at a time, and can schedule work for early hours or off days. Steel is made in our Ferozepur Road workshop, so time on site is short.",
+        ] },
+        { h2: "Looks and branding", paras: [
+          "Fabric colour and frame paint can follow your building or brand colours. White and light shades keep the cars coolest; darker colours show less dust on a busy road.",
+        ] },
+        { h2: "Get a quotation", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "Office parking ke liye kaun sa shade behtar hai?", a: "Agar gaariyan dono taraf park hoti hain to double-side parking shade, aur agar ek hi row hai to cantilever shade. Dono mein driving lane khali rehti hai." },
+        { q: "Can you install while our office or restaurant stays open?", a: "Yes. We work in sections and can plan installation for early hours or your off day." },
+      ],
+      links: [["/double-side-parking-shade", "Double-side parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
+    },
+  },
 ];
 
 // ─── Existing app pages (meta + short prerendered summary) ──────────────────
@@ -627,7 +767,7 @@ const APP_ROUTES: SeoRoute[] = [
   { path: "/projects", title: "Projects | Car Parking & Tensile Shades | TSP Tensile", description: "Photos of car parking shades, porch shades and tensile structures built by TSP Tensile.", priority: 0.7, summary: { h1: "Projects", text: "A look at car parking shades, porch shades and tensile structures we have built." } },
   { path: "/locations", title: "Areas We Serve: Lahore, Islamabad, Rawalpindi | TSP Tensile", description: "Car parking and tensile shades across Lahore, Islamabad and Rawalpindi, with Karachi projects on request.", priority: 0.7, summary: { h1: "Areas We Serve", text: "Workshops in Lahore (Ferozepur Road) and Islamabad (G-12/4). We serve Lahore, Islamabad and Rawalpindi, and take on Karachi projects on request.", links: [...CITY_LINKS, ["/car-parking-shades-karachi", "Karachi"]] } },
   { path: "/car-parking-shades-lahore", title: "Car Parking Shades in Lahore | TSP Tensile", description:
-      "Waterproof, heat proof PVC fabric car parking, porch and wall mounted shades in Lahore. Own workshop on Ferozepur Road, open 24 hours. Call 0302 4001063.", priority: 0.95, summary: { h1: "Car Parking Shades & Tensile Sheds in Lahore", text: "Car parking shades, car porch and wall mounted shades, cantilever sheds and tensile canopies made in our own workshop on Ferozepur Road, Lahore. International grade PVC fabric: waterproof and heat proof.", links: [["/tensile-shade-lahore", "Tensile shade Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade Lahore"], ["/car-porch-shade-lahore", "Car porch shade Lahore"], ["/wall-mounted-shade-lahore", "Wall mounted shade Lahore"]] } },
+      "Waterproof, heat proof PVC fabric car parking, porch and wall mounted shades in Lahore. Own workshop on Ferozepur Road, open 24 hours. Call 0302 4001063.", priority: 0.95, summary: { h1: "Car Parking Shades & Tensile Sheds in Lahore", text: "Car parking shades, car porch and wall mounted shades, cantilever sheds and tensile canopies made in our own workshop on Ferozepur Road, Lahore. International grade PVC fabric: waterproof and heat proof.", links: [["/tensile-shade-lahore", "Tensile shade Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade Lahore"], ["/car-porch-shade-lahore", "Car porch shade Lahore"], ["/wall-mounted-shade-lahore", "Wall mounted shade Lahore"], ["/car-parking-shade-dha-lahore", "DHA Lahore"], ["/car-parking-shade-bahria-town-lahore", "Bahria Town Lahore"], ["/car-parking-shade-johar-town", "Johar Town"], ["/car-parking-shade-gulberg-lahore", "Gulberg"]] } },
   { path: "/car-parking-shades-islamabad", title: "Car Parking Shades in Islamabad | TSP Tensile", description:
       "Car parking shades and tensile structures in Islamabad, built for wind, hail and monsoon rain. Workshop in G-12/4. Free site survey: 0302 4001063.", priority: 0.95, summary: { h1: "Car Parking Shades & Tensile Structures in Islamabad", text: "Car parking shades, porch shades and tensile canopies for homes, offices and plazas across Islamabad, made at our G-12/4 workshop and designed for wind, hail and monsoon rain.", links: [["/tensile-shade-islamabad", "Tensile shade Islamabad"], ["/tensile-structure-islamabad", "Tensile structures Islamabad"]] } },
   { path: "/car-parking-shades-rawalpindi", title: "Car Parking Shades in Rawalpindi | Tensile Sheds | TSP Tensile", description:
