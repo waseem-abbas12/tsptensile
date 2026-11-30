@@ -238,7 +238,15 @@ function vitePluginContentApi(): Plugin {
   };
 }
 
-const plugins = [react(), tailwindcss(), jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector(), vitePluginStorageProxy(), vitePluginContentApi()];
+// Manus runtime/debug plugins are dev-only: in production they inlined a ~360 KB script into every page.
+const isBuild = process.argv.includes("build");
+const plugins = [
+  react(),
+  tailwindcss(),
+  ...(isBuild ? [] : [jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector()]),
+  vitePluginStorageProxy(),
+  vitePluginContentApi(),
+];
 
 export default defineConfig({
   plugins,

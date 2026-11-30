@@ -16,8 +16,8 @@ const milestones = [
 
 export default function CeoPage() {
   useSEO({
-    title: "Shaukat Rauf - Founder & CEO | TSP Tensile Pakistan",
-    description: "Meet Shaukat Rauf, Founder & CEO of TSP Tensile. 18+ years of mechanical and structural engineering experience across Haif Trading (Saudi Arabia), Descon, and FWO.",
+    title: "Engr. Shaukat Rauf - Founder & CEO | TSP Tensile Pakistan",
+    description: "Meet Engr. Shaukat Rauf, Founder & CEO of TSP Tensile. 18+ years of mechanical and structural engineering experience across Haif Trading (Saudi Arabia), Descon, and FWO.",
     path: "/about/ceo",
     keywords: "shaukat rauf ceo, tsp tensile founder, structural tensile engineering expert pakistan",
     breadcrumbs: [
@@ -28,7 +28,7 @@ export default function CeoPage() {
 
   const { content } = useContent();
   const ceo = content?.ceo || {
-    name: "Shaukat Rauf",
+    name: "Engr. Shaukat Rauf",
     title: "Founder & Chief Executive",
     intro: "Shaukat Rauf is a Mechanical & Architectural Engineering professional with 18+ years of experience spanning Saudi Arabia and Pakistan.",
     years: "18+",

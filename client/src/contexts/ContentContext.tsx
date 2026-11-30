@@ -109,7 +109,7 @@ export interface AppSettings {
 export const DEFAULT_APP_SETTINGS: AppSettings = {
   announcementEnabled: true,
   announcementTextUrdu: "موبائل ایپ لائیو: ریئل ٹائم تخمینہ کیلکولیٹر اور 2.4x ایچ ڈی زوم فیچر کے ساتھ",
-  announcementTextEn: "Official Mobile App is live with Instant Cost Calculator & 2.4x Fabric Loupe Zoom.",
+  announcementTextEn: "Open 24 hours — call or WhatsApp 0302 4001063 for a free site survey.",
   announcementBadge: "OFFICIAL APP",
   bannerDiscountText: "Get Free 3D Renders & Turnkey Site Survey Booking via App",
   showAppFloatingBanner: true,
@@ -152,36 +152,36 @@ export const DEFAULT_CALCULATOR_CONFIG: CalculatorConfig = {
   minOrderSqFt: 120,
   minOrderAmountPkr: 65000,
   whatsappRecipient: "923024001063",
-  disclaimer: "All calculated prices are turnkey estimates for engineering, high-grade steel fabrication, German/imported fabric, anchor bolts, and professional site tensioning. Final exact pricing is confirmed after our complimentary laser site survey.",
+  disclaimer: "Exact pricing is given in writing after a free site survey.",
   fabrics: [
     {
       id: "german_pvdf_900",
-      name: "German Mehler Valmex PVDF (900 GSM)",
-      origin: "Germany",
+      name: "international grade Valmex PVDF (900 GSM)",
+      origin: "internationaly",
       gsm: "900 GSM",
       ratePerSqFt: 680,
-      warranty: "15 Years",
+      warranty: "As per written quotation",
       lifespan: "20–25 Years",
-      desc: "Premium German tensile fabric with self-cleaning PVDF lacquer and UV deflection.",
+      desc: "Premium international tensile fabric with self-cleaning PVDF lacquer and UV deflection.",
       recommended: true
     },
     {
       id: "french_ferrari_1050",
-      name: "French Serge Ferrari PVDF (1050 GSM)",
+      name: "international grade PVDF (1050 GSM)",
       origin: "France",
       gsm: "1050 GSM",
       ratePerSqFt: 890,
-      warranty: "20 Years",
+      warranty: "As per written quotation",
       lifespan: "25–30 Years",
       desc: "Heavy-duty Précontraint architectural membrane for extreme wind and storm stability."
     },
     {
       id: "ptfe_glass",
       name: "Architectural PTFE / Woven Glass Fibre",
-      origin: "Japan / Germany",
+      origin: "Japan / internationaly",
       gsm: "1250 GSM",
       ratePerSqFt: 1650,
-      warranty: "25 Years",
+      warranty: "As per written quotation",
       lifespan: "35+ Years",
       desc: "Permanent Class A1 non-combustible landmark membrane with diffused natural daylight."
     },
@@ -191,7 +191,7 @@ export const DEFAULT_CALCULATOR_CONFIG: CalculatorConfig = {
       origin: "Korea / UAE",
       gsm: "340 GSM",
       ratePerSqFt: 340,
-      warranty: "8 Years",
+      warranty: "As per written quotation",
       lifespan: "10–12 Years",
       desc: "95% shade density, micro-perforated breathable mesh for rapid air circulation."
     },
@@ -201,7 +201,7 @@ export const DEFAULT_CALCULATOR_CONFIG: CalculatorConfig = {
       origin: "South Korea",
       gsm: "750 GSM",
       ratePerSqFt: 490,
-      warranty: "10 Years",
+      warranty: "As per written quotation",
       lifespan: "12–15 Years",
       desc: "Economical 100% waterproof lacquer membrane for residential car porches and plazas."
     }
@@ -319,13 +319,13 @@ export const DEFAULT_CALCULATOR_CONFIG: CalculatorConfig = {
 export const DEFAULT_CONTENT: SiteContent = {
   company: {
     name: "TSP Tensile Structures",
-    tagline: "Pakistan's #1 Tensile Membrane Structures & Cantilever Car Parking Shades",
+    tagline: "Tensile Membrane Structures & Cantilever Car Parking Shades",
     heroHeading: "Pakistan's Premier Tensile Architecture & Cantilever Car Parking Shades",
-    heroSub: "Custom-engineered cantilever parking shades, tensile membrane roofs, and commercial canopies in Lahore, Islamabad, Rawalpindi & Karachi. In-house fabrication, German Mehler PVDF fabric, and 15-year warranty.",
+    heroSub: "Custom-engineered cantilever parking shades, tensile membrane roofs, and commercial canopies in Lahore, Islamabad, Rawalpindi & Karachi. In-house fabrication, international grade PVDF fabric.",
     phone: "0302 4001063",
     email: "info@tsptensile.pk",
     whatsapp: "923024001063",
-    workingHours: "Monday – Saturday, 9:00 am – 6:00 pm",
+    workingHours: "Open 24 hours, 7 days a week",
   },
   ceo: {
     name: "Shaukat Rauf",
@@ -511,13 +511,13 @@ export const DEFAULT_CONTENT: SiteContent = {
       name: "Maintenance & Warranty",
       faqs: [
         { question: "What maintenance does a tensile structure require?", answer: "PVC and PTFE membranes are largely self-cleaning with rainfall. An annual inspection of cable tensions, connection hardware and drainage is recommended. HDPE shade cloth should be checked annually for UV degradation." },
-        { question: "Do you offer a warranty?", answer: "Yes. We provide a structural warranty on all installed works. Fabric warranties follow the manufacturer's specification — typically 5–10 years for HDPE and 10–20 years for PVC." },
+        { question: "Do you offer a warranty?", answer: "Yes. Warranty terms are written into your quotation, so you know exactly what is covered before work starts." },
         { question: "Can you repair an existing structure?", answer: "We assess existing structures from other installers on a case-by-case basis. Repairs, re-tensioning and fabric replacement are all services we offer." },
       ],
     },
   ],
   offices: [
-    { city: "Lahore", address: "DHA Phase 5, Lahore, Punjab", phone: "0302 4001063", email: "info@tsptensile.pk" },
+    { city: "Lahore", address: "Ferozepur Road, Lahore, Punjab", phone: "0302 4001063", email: "info@tsptensile.pk" },
     { city: "Islamabad", address: "F-8 Markaz, Islamabad, ICT", phone: "0302 4001063", email: "info@tsptensile.pk" },
     { city: "Rawalpindi", address: "Saddar, Rawalpindi, Punjab", phone: "0302 4001063", email: "info@tsptensile.pk" },
   ],
@@ -546,6 +546,31 @@ interface ContentContextType {
 }
 
 const ContentContext = createContext<ContentContextType | null>(null);
+
+// House rules applied to any saved/admin content as well as the defaults:
+// no prices, no unverifiable brand or "#1" claims, correct hours and Lahore location.
+function cleanText(t: string): string {
+  let out = t
+    .replace(/Pakistan's #1 /g, "")
+    .replace(/German Mehler[^,.;)"]*|French Serge Ferrari|Serge Ferrari|German PVDF|German PVC/g, "international grade fabric")
+    .replace(/DHA Phase 5,? (Commercial, )?Lahore/g, "Ferozepur Road, Lahore")
+    .replace(/Monday\s*[–-]\s*Saturday,?\s*9:00\s*am\s*[–-]\s*6:00\s*pm/gi, "Open 24 hours, 7 days a week");
+  if (/(PKR|Rs\.?)\s?\d/.test(out)) {
+    const kept = out.split(/(?<=[.!?])\s+/).filter((sent) => !/(PKR|Rs\.?)\s?\d/.test(sent));
+    out = kept.length ? kept.join(" ") : "Pricing is given in writing after a free site survey.";
+  }
+  return out;
+}
+export function sanitizeContent<T>(v: T): T {
+  if (typeof v === "string") return cleanText(v) as unknown as T;
+  if (Array.isArray(v)) return v.map((x) => sanitizeContent(x)) as unknown as T;
+  if (v && typeof v === "object") {
+    const o: Record<string, unknown> = {};
+    for (const [k, val] of Object.entries(v as Record<string, unknown>)) o[k] = sanitizeContent(val);
+    return o as T;
+  }
+  return v;
+}
 
 function loadFromStorage(): SiteContent {
   try {
@@ -616,7 +641,7 @@ async function saveToGlobal(data: SiteContent) {
 }
 
 export function ContentProvider({ children }: { children: ReactNode }) {
-  const [content, setContent] = useState<SiteContent>(loadFromStorage);
+  const [content, setContent] = useState<SiteContent>(() => sanitizeContent(loadFromStorage()));
   const [isLoaded, setIsLoaded] = useState(false);
 
   useEffect(() => {
@@ -653,7 +678,7 @@ export function ContentProvider({ children }: { children: ReactNode }) {
             calculator: { ...DEFAULT_CALCULATOR_CONFIG, ...(parsed?.calculator || {}) },
             appSettings: { ...DEFAULT_APP_SETTINGS, ...(parsed?.appSettings || {}) },
           };
-          setContent(merged);
+          setContent(sanitizeContent(merged));
           // Sync cache
           localStorage.setItem(STORAGE_KEY, JSON.stringify(merged));
         }

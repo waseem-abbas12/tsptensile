@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { routeFor } from "@/seo/site";
 
 export interface BreadcrumbItem {
   name: string;
@@ -16,14 +17,14 @@ export interface SEOProps {
 
 const BASE_URL = "https://www.tsptensile.com";
 
-export function useSEO({
-  title,
-  description,
-  path = "",
-  keywords,
-  ogImage = "/images/hero.jpg",
-  breadcrumbs,
-}: SEOProps) {
+export function useSEO(props: SEOProps) {
+  const { path = "", keywords, ogImage = "/images/hero.jpg" } = props;
+  // The SEO registry (client/src/seo/site.ts) is the source of truth for registered pages,
+  // so the client never overrides the prerendered title/description/schema with different text.
+  const registered = routeFor(path || "/");
+  const title = registered?.title ?? props.title;
+  const description = registered?.description ?? props.description;
+  const breadcrumbs = registered ? undefined : props.breadcrumbs;
   useEffect(() => {
     // 1. Page Title
     const fullTitle = title.includes("TSP Tensile") ? title : `${title} | TSP Tensile`;

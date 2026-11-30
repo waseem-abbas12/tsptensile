@@ -1,5 +1,5 @@
 // TSP Tensile Structures Pakistan — Progressive Web App Service Worker
-const CACHE_NAME = "tsp-tensile-v1";
+const CACHE_NAME = "tsp-tensile-v2";
 const STATIC_ASSETS = [
   "/",
   "/index.html",

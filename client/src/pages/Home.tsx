@@ -23,7 +23,7 @@ import { AnimatePresence } from "framer-motion";
 export default function Home() {
   useSEO({
     title: "Car Parking Shades, Industrial Steel Sheds & Tensile Membrane Pakistan | TSP Tensile",
-    description: "Pakistan's #1 manufacturer of cantilever car parking sheds, industrial factory & warehouse sheds, marquee tents & swimming pool canopies. 100+ projects completed across Pakistan. Call/WhatsApp 0302 4001063.",
+    description: "manufacturer of cantilever car parking sheds, industrial factory & warehouse sheds, marquee tents & swimming pool canopies. 100+ projects completed across Pakistan. Call/WhatsApp 0302 4001063.",
     path: "/",
     keywords: "car parking sheds pakistan, cantilever parking shade lahore, industrial shed construction pakistan, warehouse steel structure shed, factory shed lahore, marquee shed, porch sheds, wall mounted sheds, swimming pool shade, dairy farm shed, peb pre engineered building pakistan, tensile fabric structure islamabad, car parking shades karachi, TSP tensile"
   });

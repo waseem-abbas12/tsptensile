@@ -36,10 +36,9 @@ function BrandMark({ className }: { className?: string }) {
 
 const navLinks = [
   { href: "/", label: "Home" },
-  { href: "/company-profile", label: "Profile" },
   { href: "/solutions", label: "Solutions" },
   { href: "/projects", label: "Projects" },
-  { href: "/calculator", label: "Calculator" },
+  { href: "/car-parking-shades", label: "Car Parking Shades" },
   { href: "/locations", label: "Locations" },
   { href: "/engineering", label: "Engineering" },
   { href: "/process", label: "Process" },
@@ -345,14 +344,28 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Link href="/solutions#walkways">Covered Walkway Canopies</Link>
             <Link href="/solutions#padel-courts">Padel Court Enclosures</Link>
             <Link href="/solutions#rooftop">Rooftop Pergolas & Gazebos</Link>
-            <Link href="/projects">View 100+ Completed Projects ↗</Link>
+            <Link href="/car-parking-shades">Car Parking Shades ↗</Link>
+            <Link href="/pvc-fabric-shades">PVC Fabric Shades</Link>
+            <Link href="/waterproof-car-shade">Waterproof Car Roof Shade</Link>
+            <Link href="/double-side-parking-shade">Double Side Parking Shade</Link>
+            <Link href="/sail-shade">Sail &amp; Hyper Shades</Link>
+            <Link href="/school-and-mosque-shades">School &amp; Mosque Shades</Link>
+            <Link href="/projects">View Projects ↗</Link>
           </div>
           <div>
             <span className="footer-label">Locations Served</span>
-            <Link href="/locations/lahore">Car Parking Shades Lahore</Link>
-            <Link href="/locations/islamabad">Tensile Shades Islamabad</Link>
-            <Link href="/locations/rawalpindi">Parking Sheds Rawalpindi</Link>
-            <Link href="/locations/karachi">Tensile Fabric Karachi</Link>
+            <Link href="/car-parking-shades-lahore">Car Parking Shades Lahore</Link>
+            <Link href="/tensile-shade-lahore">Tensile Shade Lahore</Link>
+            <Link href="/pvc-fabric-shade-lahore">PVC Fabric Shade Lahore</Link>
+            <Link href="/car-porch-shade-lahore">Car Porch Shade Lahore</Link>
+            <Link href="/wall-mounted-shade-lahore">Wall Mounted Shade Lahore</Link>
+            <Link href="/industrial-shed-lahore">Industrial Shed Lahore</Link>
+            <Link href="/car-parking-shades-islamabad">Car Parking Shades Islamabad</Link>
+            <Link href="/tensile-shade-islamabad">Tensile Shade Islamabad</Link>
+            <Link href="/tensile-structure-islamabad">Tensile Structures Islamabad</Link>
+            <Link href="/car-parking-shades-rawalpindi">Car Parking Shades Rawalpindi</Link>
+            <Link href="/tensile-shade-rawalpindi">Tensile Shade Rawalpindi</Link>
+            <Link href="/car-parking-shades-karachi">Karachi (on request)</Link>
             <Link href="/locations" style={{ color: "var(--accent)", fontWeight: 600 }}>All Cities & Site Survey ↗</Link>
           </div>
           <div>
@@ -371,34 +384,21 @@ export function Layout({ children }: { children: React.ReactNode }) {
               ✉️ {content?.company?.email || "info@tsptensile.pk"}
             </a>
             <span style={{ fontSize: "12px", lineHeight: "1.5", marginTop: "4px", display: "block", color: "var(--ink-soft)" }}>
-              DHA · Bahria Town · Gulberg · F-6/F-7 · Clifton · Nationwide Service
+              Lahore: Ferozepur Road · Islamabad: G-12/4 (near Suzuki Stop) · Open 24 hours
             </span>
           </div>
           <div>
             <span className="footer-label">Company & Legal</span>
             <Link href="/about">About TSP Tensile</Link>
             <Link href="/about/ceo">About the CEO</Link>
-            <Link href="/company-profile" style={{ color: "#F59E0B", fontWeight: 700 }}>
-              🌟 Corporate Profile (Dossier)
-            </Link>
-            <a
-              href="/TSP_Tensile_Structures_Company_Profile.pdf"
-              download="TSP_Tensile_Structures_Company_Profile.pdf"
-              style={{ color: "#F59E0B", fontWeight: 700 }}
-              title="Download official company profile PDF"
-            >
-              📄 Download Profile (PDF 8.7MB) ⬇
-            </a>
-            <Link href="/calculator" style={{ color: "#F59E0B", fontWeight: 700 }}>📐 Cost Calculator (تخمینہ) ↗</Link>
-            <Link href="/app" style={{ color: "var(--sage)", fontWeight: 700 }}>📱 Download Mobile App ↗</Link>
             <Link href="/engineering">Structural Engineering</Link>
             <Link href="/process">Installation Process</Link>
-            <Link href="/faq">FAQs & Pricing</Link>
+            <Link href="/faq">FAQs</Link>
             <Link href="/contact">Free Site Survey</Link>
           </div>
         </div>
         <div className="container footer-bottom">
-          <span>© {new Date().getFullYear()} {content?.company?.name || "TSP Tensile Structures"}. All rights reserved. Pakistan's #1 Tensile Shade Manufacturer.</span>
+          <span>© {new Date().getFullYear()} {content?.company?.name || "TSP Tensile Structures"}. All rights reserved. Tensile Shed &amp; PVC Fabric.</span>
           <span>Lahore · Islamabad · Rawalpindi · Karachi · Nationwide</span>
         </div>
       </footer>
@@ -413,9 +413,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Home size={18} />
             <span>Home</span>
           </Link>
-          <Link href="/calculator" className={location === "/calculator" ? "active" : ""}>
+          <Link href="/contact" className={location === "/contact" ? "active" : ""}>
             <Calculator size={18} />
-            <span>Calculator</span>
+            <span>Quote</span>
           </Link>
           <Link href="/projects" className={location === "/projects" ? "active" : ""}>
             <Layers size={18} />
@@ -440,7 +440,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       <DownloadAppModal
         isOpen={appModalOpen}
         onClose={() => setAppModalOpen(false)}
-        onOpenCalculator={() => navigate("/calculator")}
+        onOpenCalculator={() => navigate("/contact")}
       />
 
       {/* ── Quote panel ── */}

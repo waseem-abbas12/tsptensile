@@ -33,7 +33,7 @@ export default function LocationCityPage(props?: LocationCityProps) {
   useSEO({
     title: city.metaTitle,
     description: city.metaDescription,
-    path: `/locations/${city.slug}`,
+    path: `/car-parking-shades-${city.slug}`,
     keywords: `${city.h1}, car parking sheds ${city.name.toLowerCase()}, tensile shades ${city.name.toLowerCase()}, cantilever parking sheds ${city.name.toLowerCase()}, shade contractor ${city.name.toLowerCase()}`,
     breadcrumbs: [
       { name: "Locations", url: "/locations" },
@@ -114,15 +114,15 @@ export default function LocationCityPage(props?: LocationCityProps) {
           }}>
             <div>
               <strong style={{ display: "block", fontSize: "28px", fontFamily: "var(--serif)", color: "white" }}>{city.stats.projects}</strong>
-              <span style={{ fontSize: "11px", color: "var(--sage)", textTransform: "uppercase", letterSpacing: "0.08em" }}>Projects Delivered</span>
+              <span style={{ fontSize: "11px", color: "var(--sage)", textTransform: "uppercase", letterSpacing: "0.08em" }}>Google Rating</span>
             </div>
             <div>
               <strong style={{ display: "block", fontSize: "28px", fontFamily: "var(--serif)", color: "white" }}>{city.stats.warranty}</strong>
-              <span style={{ fontSize: "11px", color: "var(--sage)", textTransform: "uppercase", letterSpacing: "0.08em" }}>Fabric Warranty</span>
+              <span style={{ fontSize: "11px", color: "var(--sage)", textTransform: "uppercase", letterSpacing: "0.08em" }}>Site Survey</span>
             </div>
             <div>
               <strong style={{ display: "block", fontSize: "28px", fontFamily: "var(--serif)", color: "white" }}>{city.stats.experience}</strong>
-              <span style={{ fontSize: "11px", color: "var(--sage)", textTransform: "uppercase", letterSpacing: "0.08em" }}>Engineering Lead</span>
+              <span style={{ fontSize: "11px", color: "var(--sage)", textTransform: "uppercase", letterSpacing: "0.08em" }}>Every Project</span>
             </div>
             <div>
               <strong style={{ display: "block", fontSize: "28px", fontFamily: "var(--serif)", color: "white" }}>24 Hours</strong>
@@ -240,12 +240,12 @@ export default function LocationCityPage(props?: LocationCityProps) {
         <div className="container">
           <motion.div variants={staggerContainer} initial="hidden" animate={iv1 ? "visible" : "hidden"}>
             <div style={{ maxWidth: "700px", margin: "0 auto 45px", textAlign: "center" }}>
-              <motion.p className="eyebrow" variants={fadeUp}>Cost Estimation Guide</motion.p>
+              <motion.p className="eyebrow" variants={fadeUp}>Fabric Guide</motion.p>
               <motion.h2 variants={fadeUp} style={{ fontSize: "clamp(28px, 3.5vw, 46px)", fontFamily: "var(--serif)", fontWeight: 500, margin: "10px 0 16px" }}>
-                {city.name} Car Parking Shade &amp; Tensile Price per Sq Ft
+                Which Fabric Is Right for Your Shade in {city.name}?
               </motion.h2>
               <motion.p variants={fadeUp} style={{ color: "var(--ink-soft)", fontSize: "15px", lineHeight: 1.65 }}>
-                Transparent pricing backed by high-grade European and Australian architectural fabrics. Final cost depends on clear span width, foundation type, and cantilever reach.
+                The fabric decides how cool, dry and long-lasting your shade will be. The final quotation depends on the number of cars, the design, the fabric and the foundation, and we give it in writing after a free site survey.
               </motion.p>
             </div>
 
@@ -253,10 +253,8 @@ export default function LocationCityPage(props?: LocationCityProps) {
               <table style={{ width: "100%", borderCollapse: "collapse", background: "white", borderRadius: "8px", overflow: "hidden", boxShadow: "0 8px 30px rgba(0,0,0,0.05)" }}>
                 <thead>
                   <tr style={{ background: "var(--ink)", color: "white", textAlign: "left" }}>
-                    <th style={{ padding: "16px 20px", fontSize: "12px", textTransform: "uppercase", letterSpacing: "0.08em" }}>Tensile System / Fabric</th>
-                    <th style={{ padding: "16px 20px", fontSize: "12px", textTransform: "uppercase", letterSpacing: "0.08em" }}>Price Range (PKR)</th>
-                    <th style={{ padding: "16px 20px", fontSize: "12px", textTransform: "uppercase", letterSpacing: "0.08em" }}>Lifespan</th>
-                    <th style={{ padding: "16px 20px", fontSize: "12px", textTransform: "uppercase", letterSpacing: "0.08em" }}>Warranty</th>
+                    <th style={{ padding: "16px 20px", fontSize: "12px", textTransform: "uppercase", letterSpacing: "0.08em" }}>Fabric</th>
+                    <th style={{ padding: "16px 20px", fontSize: "12px", textTransform: "uppercase", letterSpacing: "0.08em" }}>Life &amp; Performance</th>
                     <th style={{ padding: "16px 20px", fontSize: "12px", textTransform: "uppercase", letterSpacing: "0.08em" }}>Ideal Usage</th>
                   </tr>
                 </thead>
@@ -266,14 +264,8 @@ export default function LocationCityPage(props?: LocationCityProps) {
                       <td style={{ padding: "18px 20px", fontWeight: 600, color: "var(--ink)", fontSize: "14px" }}>
                         {item.material}
                       </td>
-                      <td style={{ padding: "18px 20px", color: "var(--teal)", fontWeight: 700, fontSize: "15px" }}>
-                        {item.priceRange}
-                      </td>
                       <td style={{ padding: "18px 20px", color: "var(--ink-soft)", fontSize: "13.5px" }}>
                         {item.durability}
-                      </td>
-                      <td style={{ padding: "18px 20px", color: "var(--terra)", fontWeight: 600, fontSize: "13.5px" }}>
-                        {item.warranty}
                       </td>
                       <td style={{ padding: "18px 20px", color: "var(--ink-soft)", fontSize: "13px" }}>
                         {item.bestFor}
@@ -292,13 +284,13 @@ export default function LocationCityPage(props?: LocationCityProps) {
                 </span>
               </div>
               <a
-                href={`https://wa.me/${city.whatsapp}?text=Hello%20TSP%20Tensile,%20I'd%20like%20a%20price%20estimate%20for%20a%20car%20parking%20shade%20in%20${city.name}.`}
+                href={`https://wa.me/${city.whatsapp}?text=Hello%20TSP%20Tensile,%20I'd%20like%20a%20free%20site%20survey%20for%20a%20car%20parking%20shade%20in%20${city.name}.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="button button-solid"
                 style={{ fontSize: "12.5px" }}
               >
-                Get Exact Price on WhatsApp <ArrowUpRight size={15} />
+                Get a Free Quote on WhatsApp <ArrowUpRight size={15} />
               </a>
             </div>
           </motion.div>
@@ -311,13 +303,13 @@ export default function LocationCityPage(props?: LocationCityProps) {
           <motion.div variants={staggerContainer} initial="hidden" animate={iv2 ? "visible" : "hidden"}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", flexWrap: "wrap", gap: "16px", marginBottom: "45px" }}>
               <div>
-                <motion.p className="eyebrow" variants={fadeUp}>Proven Local Track Record</motion.p>
+                <motion.p className="eyebrow" variants={fadeUp}>Our Work</motion.p>
                 <motion.h2 variants={fadeUp} style={{ fontSize: "clamp(28px, 3.5vw, 46px)", fontFamily: "var(--serif)", fontWeight: 500, margin: "6px 0 0" }}>
-                  Featured Tensile Projects in {city.name}
+                  Shade Types We Build in {city.name}
                 </motion.h2>
               </div>
               <Link href="/projects" className="button button-outline-dark" style={{ border: "1px solid var(--ink)", padding: "10px 20px", fontSize: "13px" }}>
-                View All Nationwide Projects <ArrowUpRight size={15} />
+                View Projects <ArrowUpRight size={15} />
               </Link>
             </div>
 
@@ -444,9 +436,9 @@ export default function LocationCityPage(props?: LocationCityProps) {
               <ul style={{ listStyle: "none", padding: 0, margin: 0, fontSize: "12.5px", color: "var(--ink-soft)", display: "flex", flexDirection: "column", gap: "8px" }}>
                 <li>✓ Hyperbolic Paraboloid (Hypar) Shapes</li>
                 <li>✓ Conical, Barrel Vault &amp; Pyramid Tensile</li>
-                <li>✓ German Mehler Valmex 900 GSM PVDF</li>
+                <li>✓ international grade 900 GSM PVDF</li>
                 <li>✓ Australian HDPE Breathable Shade Cloth</li>
-                <li>✓ French Serge Ferrari Architectural Membrane</li>
+                <li>✓ international grade Architectural Membrane</li>
                 <li>✓ Hot-Dip Galvanized &amp; Powder Coated Steel</li>
               </ul>
             </div>

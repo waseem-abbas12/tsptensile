@@ -144,12 +144,9 @@ function generateLocalSmartResponse(query: string, content?: SiteContent): strin
     q.includes("qimat") ||
     q.includes("kharcha")
   ) {
-    return `**Tensile Structure & Car Parking Shade Rates (اندازہ لاگت):**
+    return `**Tensile Structure & Car Parking Shade Rates (کوٹیشن):**
 
-Tensile structures کا ریٹ ایریا (Square Feet / Meters)، ڈیزائن کی پیچیدگی، اور فیبرک کی قسم پر منحصر ہوتا ہے:
-- **HDPE Shade Cloth:** تقریباً PKR 250 – 450 فی مربع فٹ (مناسب قیمت، دھوپ سے 95% بچاؤ، رہائشی کار پارکنگ اور سوئمنگ پول کے لیے بہترین)۔
-- **PVC Membrane (Waterproof):** تقریباً PKR 650 – 1,200 فی مربع فٹ (100% واٹر پروف، کمرشل کار پارکنگ، ہوٹلز اور ہاسپٹلٹی کے لیے، 20+ سال لائف)۔
-- **PTFE / Premium Membrane:** پریمیم اور بڑے میگا پروجیکٹس کے لیے کسٹم کوٹیشن۔
+قیمت گاڑیوں کی تعداد، ڈیزائن، فیبرک اور فاؤنڈیشن پر منحصر ہے۔ ہم مفت سائٹ سروے کے بعد تحریری کوٹیشن دیتے ہیں۔
 
 🎯 **فوری درست کوٹیشن کے لیے:** آپ اپنی جگہ کی پیمائش یا تصاویر ہمارے واٹس ایپ **${phone}** پر بھیج سکتے ہیں، ہماری انجینئرنگ ٹیم 24 گھنٹے میں تخمینہ فراہم کر دے گی!`;
   }
