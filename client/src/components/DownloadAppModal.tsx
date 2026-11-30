@@ -161,7 +161,7 @@ export function DownloadAppModal({ isOpen, onClose, onOpenCalculator }: Download
                   TSP Tensile Structures
                 </h3>
                 <p style={{ margin: "2px 0 0", fontSize: "12px", color: "#94A3B8" }}>
-                  Pakistan&apos;s #1 Tensile Architecture Mobile App
+                  Pakistan&apos;s Tensile Architecture Mobile App
                 </p>
               </div>
             </div>

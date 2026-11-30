@@ -75,7 +75,7 @@ export function LocationsGridSection() {
                       fontSize: "11px",
                       fontWeight: 600
                     }}>
-                      {city.stats.projects} Delivered
+                      Free site survey
                     </div>
                   </div>
 
@@ -115,7 +115,7 @@ export function LocationsGridSection() {
 
                     <div style={{ display: "flex", gap: "10px", marginTop: "auto" }}>
                       <Link
-                        href={`/locations/${city.slug}`}
+                        href={`/car-parking-shades-${city.slug}`}
                         className="button button-solid"
                         style={{ flex: 1, display: "inline-flex", alignItems: "center", justifyContent: "center", gap: "6px", fontSize: "12.5px" }}
                       >

@@ -60,15 +60,14 @@ export default function AboutPage() {
               "The best shade structure is one you stop noticing — because it has become part of the place."
             </motion.blockquote>
             <motion.p variants={fadeUp}>
-              TSP Tensile Structures is a tensile architecture practice based in Lahore, with offices in Islamabad and Rawalpindi. We design, engineer, fabricate and install custom tensile shade and membrane structures for residential, commercial, hospitality and institutional clients across Pakistan.
+              TSP Tensile (Tensile Shed &amp; PVC Fabric) is led by Engr. Shaukat Rauf, with workshops on Ferozepur Road, Lahore and in G-12/4, Islamabad, and is open 24 hours. We design, engineer, fabricate and install custom tensile shade and membrane structures for residential, commercial, hospitality and institutional clients across Pakistan.
             </motion.p>
             <motion.p variants={fadeUp}>
               We are not a shade supplier with a catalogue. Every structure we build begins with a site visit, a conversation and a design that responds to the specific place. Our team carries the idea from the first sketch to the final bolt — without handovers.
             </motion.p>
             <motion.div variants={fadeUp} style={{ marginTop: "24px" }}>
               <a
-                href="/TSP_Tensile_Structures_Company_Profile.pdf"
-                download="TSP_Tensile_Structures_Company_Profile.pdf"
+                href="/contact"
                 className="btn btn-primary"
                 style={{
                   display: "inline-flex",
@@ -85,7 +84,7 @@ export default function AboutPage() {
                 }}
               >
                 <FileText size={18} style={{ color: "#F59E0B" }} />
-                <span>Download Official Company Profile (PDF) ⬇</span>
+                <span>Book a Free Site Survey</span>
               </a>
             </motion.div>
           </motion.div>

@@ -18,14 +18,14 @@ const solutions = [
     id: "01",
     slug: "cantilever",
     name: "Cantilever Car Parking Shades",
-    tagline: "Pakistan's #1 Zero Front-Column Vehicle Protection",
+    tagline: "Zero Front-Column Vehicle Protection",
     desc: "Engineered specifically for luxury residences, corporate office parks, and commercial plazas in Lahore, Islamabad, and Karachi. Cantilevered rear-support engineering leaves the entire vehicle entrance completely open — zero front poles to hit, zero door denting, and effortless multi-car maneuvering.",
     benefits: [
       "100% obstruction-free front entrance (rear cantilevered posts)",
-      "German Mehler / Serge Ferrari 900 GSM PVDF fabric",
+      "international grade 900 GSM PVDF fabric",
       "Calculated for 140 km/h wind shear & extreme monsoon downpours",
       "DHA Lahore, Bahria Town & CDA municipal guideline compliant",
-      "Price: PKR 450 - 1,150 / sq. ft installed"
+      "Quotation: in writing after a free site survey"
     ],
     image: "/images/hero.jpg",
     applications: ["Executive corporate parking", "DHA & Bahria luxury villas", "Commercial plaza car bays", "EV charging terminal stations"],
@@ -41,7 +41,7 @@ const solutions = [
       "Translucent membrane diffuses natural daylight while blocking 100% UV",
       "15 to 25-year structural design lifespan with Grade 316 stainless rigging",
       "Self-cleaning PVDF/PTFE lacquer coating rinses clean with rain",
-      "Price: PKR 650 - 1,450 / sq. ft"
+      "Quotation: in writing after a free site survey"
     ],
     image: "/images/hero_flagship.jpg",
     applications: ["Wedding marquee lawns & banquets", "School & university courtyards", "Hospitality & resort atriums", "Sports stadium grandstands"],
@@ -57,7 +57,7 @@ const solutions = [
       "Stops rapid chlorine evaporation caused by direct UV radiation",
       "Corrosion-proof marine epoxy painted steel framing (pool chemical resistant)",
       "High architectural sail shapes that elevate luxury farmhouses & clubs",
-      "Price: PKR 500 - 1,200 / sq. ft"
+      "Quotation: in writing after a free site survey"
     ],
     image: "/images/hero_luxury.jpg",
     applications: ["DHA & Golf club swimming pools", "Private farmhouse aquatic retreats", "Hotel & gym wellness centers", "Children splash pads & shallow pools"],
@@ -73,7 +73,7 @@ const solutions = [
       "Integrated concealed guttering and rainwater drainage pipes",
       "Modular design for rapid installation with minimal on-site disruption",
       "Pre-engineered connection points for security cameras & ambient lighting",
-      "Price: PKR 400 - 950 / sq. ft"
+      "Quotation: in writing after a free site survey"
     ],
     image: "/images/hero_canopy.jpg",
     applications: ["Hospital & medical campus corridors", "University pedestrian pathways", "Airport & transit interchange terminals", "Shopping mall external walkways"],
@@ -89,7 +89,7 @@ const solutions = [
       "Diffused daylight eliminates blinding sun glare for competitive athletes",
       "Open or semi-enclosed sides allow natural cross-ventilation",
       "Increases monthly club court rental bookings by over 300%",
-      "Price: Custom turnkey quotation per court"
+      "Quotation: in writing after a free site survey"
     ],
     image: "/images/commercial.jpg",
     applications: ["Padel clubs in Lahore & Islamabad", "Tennis & badminton facilities", "Futsal & cricket turf enclosures", "Gymnasium outdoor workout zones"],
@@ -105,7 +105,7 @@ const solutions = [
       "Engineered high-wind base plates anchor safely into existing RCC columns",
       "Provides substantial thermal insulation, reducing AC costs for the floor below",
       "Modern curved aesthetic that increases commercial property rental value",
-      "Price: PKR 450 - 1,050 / sq. ft"
+      "Quotation: in writing after a free site survey"
     ],
     image: "/images/walkway.jpg",
     applications: ["Rooftop cafes & restaurants", "Residential terrace gardens", "Penthouse entertainment decks", "Corporate rooftop break areas"],

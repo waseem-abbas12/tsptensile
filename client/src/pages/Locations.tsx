@@ -122,7 +122,7 @@ export default function LocationsPage() {
                       fontSize: "11px",
                       fontWeight: 600
                     }}>
-                      {city.stats.projects} Delivered
+                      Free site survey
                     </div>
                   </div>
 
@@ -162,7 +162,7 @@ export default function LocationsPage() {
 
                     <div style={{ display: "flex", gap: "10px", marginTop: "auto" }}>
                       <Link
-                        href={`/locations/${city.slug}`}
+                        href={`/car-parking-shades-${city.slug}`}
                         className="button button-solid"
                         style={{ flex: 1, display: "inline-flex", alignItems: "center", justifyContent: "center", gap: "6px", fontSize: "12.5px" }}
                       >
@@ -203,7 +203,7 @@ export default function LocationsPage() {
                 <ShieldCheck size={32} style={{ color: "var(--sage)", marginBottom: "16px" }} />
                 <h3 style={{ fontSize: "18px", color: "white", margin: "0 0 10px" }}>15-Year Weather Warranty</h3>
                 <p style={{ color: "rgba(255,255,255,0.7)", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
-                  Official manufacturer-backed guarantees on German Mehler and French Serge Ferrari PVDF fabrics against UV degradation, tearing, and fading.
+                  Official manufacturer-backed guarantees on international grade PVDF fabrics against UV degradation, tearing, and fading.
                 </p>
               </motion.div>
 

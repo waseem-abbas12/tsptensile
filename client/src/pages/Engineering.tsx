@@ -28,7 +28,7 @@ const principles = [
 export default function EngineeringPage() {
   useSEO({
     title: "Structural Engineering & PVDF Fabric Specifications | TSP Tensile",
-    description: "Detailed structural calculations, German Mehler & Serge Ferrari PVDF tensile membrane specifications, wind load resistance up to 140 km/h, and steel framing standards.",
+    description: "Detailed structural calculations, international grade & international grade PVDF tensile membrane specifications, wind load resistance up to 140 km/h, and steel framing standards.",
     path: "/engineering",
     keywords: "tensile membrane engineering, pvdf fabric specifications pakistan, wind load calculations tensile shade, steel canopy structural design",
     breadcrumbs: [

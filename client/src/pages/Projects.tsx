@@ -159,7 +159,7 @@ const cardVariants = {
 
 export default function ProjectsPage() {
   useSEO({
-    title: "100+ Completed Projects | Tensile Architecture & Parking Shades",
+    title: "Recent Projects | Tensile Architecture & Parking Shades",
     description: "Browse 100+ completed projects by TSP Tensile across Pakistan. Cantilever car parking shades, commercial canopies, hospital entrance shades, and military installations.",
     path: "/projects",
     keywords: "tensile shade projects pakistan, car parking sheds lahore projects, completed tensile structures islamabad, commercial shed portfolio pakistan",

@@ -34,7 +34,7 @@ const HERO_SLIDES: HeroSlide[] = [
     image: "/images/hero_canopy.jpg",
     project: "Institutional Plaza · Islamabad",
     title: "Architectural Entrance Arch & Walkway",
-    spec: "German Mehler PVDF Fabric",
+    spec: "international grade PVDF Fabric",
   },
 ];
 

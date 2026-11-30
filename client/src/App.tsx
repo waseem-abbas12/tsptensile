@@ -20,11 +20,10 @@ const LocationsPage = lazy(() => import("./pages/Locations"));
 const LocationCityPage = lazy(() => import("./pages/LocationCity"));
 const FaqPage = lazy(() => import("./pages/FAQ"));
 const ContactPage = lazy(() => import("./pages/Contact"));
-const CalculatorPage = lazy(() => import("./pages/Calculator"));
-const MobileAppPage = lazy(() => import("./pages/MobileApp"));
-const CompanyProfilePage = lazy(() => import("./pages/CompanyProfile"));
 const AdminPage = lazy(() => import("./pages/Admin"));
 const NotFound = lazy(() => import("./pages/NotFound"));
+const KeywordPage = lazy(() => import("./pages/KeywordPage"));
+import { KEYWORD_PAGES } from "./seo/site";
 
 export default function App() {
   return (
@@ -63,16 +62,11 @@ export default function App() {
                       <Route path="/engineering" component={EngineeringPage} />
                       <Route path="/about" component={AboutPage} />
                       <Route path="/about/ceo" component={CeoPage} />
-                      <Route path="/company-profile" component={CompanyProfilePage} />
-                      <Route path="/profile" component={CompanyProfilePage} />
-                      <Route path="/dossier" component={CompanyProfilePage} />
                       <Route path="/faq" component={FaqPage} />
-                      <Route path="/calculator" component={CalculatorPage} />
-                      <Route path="/estimate" component={CalculatorPage} />
-                      <Route path="/app" component={MobileAppPage} />
-                      <Route path="/download" component={MobileAppPage} />
-                      <Route path="/download-app" component={MobileAppPage} />
                       <Route path="/contact" component={ContactPage} />
+                      {KEYWORD_PAGES.map((r) => (
+                        <Route key={r.path} path={r.path}>{() => <KeywordPage route={r} />}</Route>
+                      ))}
                       <Route component={NotFound} />
                     </Switch>
                   </Layout>
