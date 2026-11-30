@@ -1,0 +1,32 @@
+# TSP content queue (top = next). Mark done as [x] YYYY-MM-DD.
+# Format: [ ] keyword(s) | path | angle
+[ ] car parking shade dha lahore | /car-parking-shade-dha-lahore | DHA phases, porch rules, wide driveways, cantilever look
+[ ] car parking shade bahria town lahore | /car-parking-shade-bahria-town-lahore | Bahria rules, sectors, villas vs homes
+[ ] car parking shade johar town lahore | /car-parking-shade-johar-town | 5–10 marla, wall mounted, narrow streets
+[ ] car parking shade gulberg lahore | /car-parking-shade-gulberg-lahore | offices, plazas, double-side, restaurants
+[ ] car parking shade dha islamabad | /car-parking-shade-dha-islamabad | wind, hail, society approvals
+[ ] car parking shade bahria town islamabad rawalpindi | /car-parking-shade-bahria-town-islamabad | phases 1–8, hillside wind
+[ ] car parking shade g-13 g-11 islamabad | /car-parking-shade-g-sectors-islamabad | G sectors, near G-12/4 workshop
+[ ] umbrella shade tensile | /umbrella-shade | cafés, lawns, single-post
+[ ] pyramid shade, dome shade | /pyramid-and-dome-shades | gate entries, kiosks, small spaces
+[ ] arch car parking shade | /arch-parking-shade | curved look, modern elevations
+[ ] walkway canopy, covered walkway | /walkway-canopy | schools, hospitals, offices
+[ ] entrance canopy | /entrance-canopy | plazas, hotels, drop-off
+[ ] restaurant rooftop shade lahore | /rooftop-restaurant-shade-lahore | MM Alam, Gulberg, wind, rain
+[ ] hospital parking shade | /hospital-parking-shade | drop-off, ambulances, walkways
+[ ] showroom car shade | /showroom-car-shade | display bays, look, branding colour
+[ ] motorcycle parking shade | /motorcycle-parking-shade | offices, universities, factories
+[ ] factory parking shade | /factory-parking-shade | staff parking, long rows
+[ ] shade net for nursery and poultry | /shade-net-hdpe | HDPE net vs PVC, air flow
+[ ] tensile fabric replacement, shade repair | /tensile-fabric-replacement | when to replace fabric, re-tension
+[ ] tensile shade vs fiberglass shade | /tensile-vs-fiberglass-shade | heat, look, life, rain
+[ ] pvc vs pvdf fabric | /pvc-vs-pvdf-fabric | top coat, dust, whiteness
+[ ] shade colours | /shade-fabric-colours | heat and elevation matching
+[ ] hail proof shade islamabad | /hail-proof-shade-islamabad | slope, tension
+[ ] monsoon waterproof shade lahore | /monsoon-waterproof-shade | ponding, gutters, slope
+[ ] marquee tensile shade, shadi hall canopy | /marquee-tensile-shade | event areas, GT Road venues
+[ ] petrol pump canopy | /petrol-pump-canopy | confirm service with owner first
+[ ] car porch shade islamabad | /car-porch-shade-islamabad | sector houses, wall checks
+[ ] car porch shade rawalpindi | /car-porch-shade-rawalpindi | narrow driveways
+[ ] tensile shade price factors (no prices) | /tensile-shade-cost-factors | what changes the quotation
+[ ] کار پارکنگ شیڈ لاہور (Urdu page) | /car-parking-shade-lahore-urdu | Urdu RTL, plain language
