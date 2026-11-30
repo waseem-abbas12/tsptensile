@@ -1,6 +1,25 @@
 /* Style reminder: Desert Modernism — the app shell stays light, editorial and image-led; no black/orange default theme. */
 import { Switch, Route } from "wouter";
-import { Suspense, lazy } from "react";
+import { Suspense, lazy as reactLazy, type ComponentType } from "react";
+
+// Retry a failed chunk load once, then reload once (handles stale chunks after a deploy
+// and flaky fetches in crawlers' renderers) instead of showing an error screen.
+function lazy<T extends ComponentType<any>>(factory: () => Promise<{ default: T }>) {
+  return reactLazy(() =>
+    factory().catch(() =>
+      new Promise<{ default: T }>((resolve, reject) =>
+        setTimeout(() => factory().then(resolve).catch((err) => {
+          const key = "tsp-chunk-reload";
+          if (typeof window !== "undefined" && !sessionStorage.getItem(key)) {
+            sessionStorage.setItem(key, "1");
+            window.location.reload();
+          }
+          reject(err);
+        }), 800)
+      )
+    )
+  );
+}
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import ErrorBoundary from "./components/ErrorBoundary";
@@ -9,7 +28,7 @@ import { ContentProvider } from "./contexts/ContentContext";
 import { Layout } from "./components/Layout";
 
 // Lazy load all pages — each becomes its own JS chunk (faster first load on mobile)
-const Home = lazy(() => import("./pages/Home"));
+import Home from "./pages/Home";
 const ProjectsPage = lazy(() => import("./pages/Projects"));
 const SolutionsPage = lazy(() => import("./pages/Solutions"));
 const ProcessPage = lazy(() => import("./pages/Process"));
@@ -17,12 +36,12 @@ const EngineeringPage = lazy(() => import("./pages/Engineering"));
 const AboutPage = lazy(() => import("./pages/About"));
 const CeoPage = lazy(() => import("./pages/CEO"));
 const LocationsPage = lazy(() => import("./pages/Locations"));
-const LocationCityPage = lazy(() => import("./pages/LocationCity"));
+import LocationCityPage from "./pages/LocationCity";
 const FaqPage = lazy(() => import("./pages/FAQ"));
 const ContactPage = lazy(() => import("./pages/Contact"));
 const AdminPage = lazy(() => import("./pages/Admin"));
 const NotFound = lazy(() => import("./pages/NotFound"));
-const KeywordPage = lazy(() => import("./pages/KeywordPage"));
+import KeywordPage from "./pages/KeywordPage";
 import { KEYWORD_PAGES } from "./seo/site";
 
 export default function App() {
