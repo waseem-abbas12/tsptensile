@@ -1,9 +1,9 @@
 # TSP content queue (top = next). Mark done as [x] YYYY-MM-DD.
 # Format: [ ] keyword(s) | path | angle
-[ ] car parking shade dha lahore | /car-parking-shade-dha-lahore | DHA phases, porch rules, wide driveways, cantilever look
-[ ] car parking shade bahria town lahore | /car-parking-shade-bahria-town-lahore | Bahria rules, sectors, villas vs homes
-[ ] car parking shade johar town lahore | /car-parking-shade-johar-town | 5–10 marla, wall mounted, narrow streets
-[ ] car parking shade gulberg lahore | /car-parking-shade-gulberg-lahore | offices, plazas, double-side, restaurants
+[x] 2026-11-30 car parking shade dha lahore | /car-parking-shade-dha-lahore | DHA phases, porch rules, wide driveways, cantilever look
+[x] 2026-11-30 car parking shade bahria town lahore | /car-parking-shade-bahria-town-lahore | Bahria rules, sectors, villas vs homes
+[x] 2026-11-30 car parking shade johar town lahore | /car-parking-shade-johar-town | 5–10 marla, wall mounted, narrow streets
+[x] 2026-11-30 car parking shade gulberg lahore | /car-parking-shade-gulberg-lahore | offices, plazas, double-side, restaurants
 [ ] car parking shade dha islamabad | /car-parking-shade-dha-islamabad | wind, hail, society approvals
 [ ] car parking shade bahria town islamabad rawalpindi | /car-parking-shade-bahria-town-islamabad | phases 1–8, hillside wind
 [ ] car parking shade g-13 g-11 islamabad | /car-parking-shade-g-sectors-islamabad | G sectors, near G-12/4 workshop
