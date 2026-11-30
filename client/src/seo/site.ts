@@ -5,6 +5,8 @@
 // House rules: no prices, no invented projects/clients/warranties/brands,
 // phone 0302 4001063 only, owner Engr. Shaukat Rauf, open 24 hours.
 
+import { CITIES_DATA } from "../data/locationsData";
+
 export const SITE = {
   url: "https://www.tsptensile.com",
   name: "TSP Tensile",
@@ -54,9 +56,9 @@ const CITY_LINKS: [string, string][] = [
 const KEYWORD_ROUTES: SeoRoute[] = [
   {
     path: "/car-parking-shades",
-    title: "Car Parking Shades in Pakistan | PVC Fabric & Tensile | TSP Tensile",
+    title: "Car Parking Shades in Pakistan | TSP Tensile",
     description:
-      "Car parking shades for homes, offices, plazas, schools and hospitals in Lahore, Islamabad and Rawalpindi. Cantilever, wall mounted, 4-pole and double-side designs in waterproof PVC fabric.",
+      "Car parking shades for homes, offices, plazas and schools in Lahore, Islamabad and Rawalpindi: cantilever, wall mounted, 4-pole and double-side designs.",
     priority: 0.9,
     page: {
       eyebrow: "Car parking shades · Pakistan",
@@ -97,7 +99,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
     path: "/tensile-shade-lahore",
     title: "Tensile Shade in Lahore | PVC Tensile Fabric Shades | TSP Tensile",
     description:
-      "Tensile shades in Lahore for car parking, porches, rooftops, cafés, schools and mosques. Waterproof, heat proof PVC tensile fabric, own workshop on Ferozepur Road. Call 0302 4001063.",
+      "Tensile shades in Lahore for car parking, porches, rooftops, cafés, schools and mosques. Waterproof PVC fabric, own Ferozepur Road workshop. 0302 4001063.",
     priority: 0.9,
     page: {
       city: "Lahore",
@@ -133,7 +135,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
     path: "/tensile-shade-islamabad",
     title: "Tensile Shade in Islamabad | Wind & Hail-Ready | TSP Tensile",
     description:
-      "Tensile shades in Islamabad for homes, offices, schools and restaurants, designed for wind, hail and monsoon rain. Workshop in G-12/4. Free site survey: 0302 4001063.",
+      "Tensile shades in Islamabad for homes, offices, schools and restaurants, built for wind, hail and rain. Workshop in G-12/4. Free survey: 0302 4001063.",
     priority: 0.9,
     page: {
       city: "Islamabad",
@@ -168,7 +170,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
     path: "/tensile-shade-rawalpindi",
     title: "Tensile Shade in Rawalpindi | Car Parking & Porch | TSP Tensile",
     description:
-      "Tensile shades in Rawalpindi for narrow driveways, porches, shops, schools and plazas: Bahria Town, DHA, Chaklala, Saddar. Waterproof PVC fabric. Call 0302 4001063.",
+      "Tensile shades in Rawalpindi for narrow driveways, porches, shops and schools: Bahria Town, DHA, Chaklala, Saddar. Waterproof PVC fabric. 0302 4001063.",
     priority: 0.8,
     page: {
       city: "Rawalpindi",
@@ -196,9 +198,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
   },
   {
     path: "/pvc-fabric-shade-lahore",
-    title: "PVC Fabric Shade in Lahore | Waterproof Tensile Fabric | TSP Tensile",
+    title: "PVC Fabric Shade in Lahore | TSP Tensile",
     description:
-      "PVC fabric shades in Lahore: waterproof, heat proof tensile fabric for car parking, porches, rooftops and walkways. Colours, care and how long it lasts. Call 0302 4001063.",
+      "PVC fabric shades in Lahore: waterproof, heat proof tensile fabric for car parking, porches and rooftops. Colours, care and life explained. 0302 4001063.",
     priority: 0.9,
     page: {
       city: "Lahore",
@@ -236,7 +238,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
     path: "/pvc-fabric-shades",
     title: "PVC Fabric Shades & Tensile Fabric Structures | TSP Tensile",
     description:
-      "PVC fabric shades and tensile fabric structures for car parking, porches, schools, mosques, pools and plazas in Lahore, Islamabad and Rawalpindi. Waterproof and heat proof.",
+      "PVC fabric shades and tensile fabric structures for parking, porches, schools, mosques, pools and plazas in Lahore, Islamabad and Rawalpindi.",
     priority: 0.85,
     page: {
       eyebrow: "PVC fabric · Tensile fabric",
@@ -273,7 +275,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
     path: "/car-porch-shade-lahore",
     title: "Car Porch Shade in Lahore | Porch & Garage Shades | TSP Tensile",
     description:
-      "Car porch and garage shades in Lahore for 5, 10 marla and 1 kanal houses: wall mounted, cantilever, arch and pyramid designs in waterproof PVC fabric. Call 0302 4001063.",
+      "Car porch and garage shades in Lahore for 5 marla to 1 kanal houses: wall mounted, cantilever, arch and pyramid designs. Call 0302 4001063.",
     priority: 0.85,
     page: {
       city: "Lahore",
@@ -307,7 +309,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
     path: "/wall-mounted-shade-lahore",
     title: "Wall Mounted Shade in Lahore | Wall Fixed Car Shade | TSP Tensile",
     description:
-      "Wall mounted car shades in Lahore for narrow driveways: no posts, fixed to a strong wall, waterproof PVC fabric. Wall check and design included in the free survey. 0302 4001063.",
+      "Wall mounted car shades in Lahore for narrow driveways: no posts, fixed to a strong wall, waterproof PVC fabric. Free survey and wall check: 0302 4001063.",
     priority: 0.85,
     page: {
       city: "Lahore",
@@ -335,9 +337,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
   },
   {
     path: "/waterproof-car-shade",
-    title: "Waterproof Car Roof Shade | Heat Proof Car Parking Shade | TSP Tensile",
+    title: "Waterproof Car Roof Shade | Heat Proof | TSP Tensile",
     description:
-      "Waterproof and heat proof car roof shades in PVC fabric for homes and parking lots in Lahore, Islamabad and Rawalpindi. Why cheap shades leak and how to avoid it. 0302 4001063.",
+      "Waterproof, heat proof car roof shades in PVC fabric for Lahore, Islamabad and Rawalpindi — and why cheap shades leak. Call 0302 4001063.",
     priority: 0.85,
     page: {
       eyebrow: "Waterproof · Heat proof",
@@ -368,9 +370,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
   },
   {
     path: "/double-side-parking-shade",
-    title: "Double Side Car Parking Shade | Offices, Plazas & Societies | TSP Tensile",
+    title: "Double Side Car Parking Shade | TSP Tensile",
     description:
-      "Double-side car parking shades: one row of posts in the middle, cars on both sides. For offices, plazas, hospitals, schools and housing societies in Lahore and Islamabad.",
+      "Double-side parking shades: one row of posts, cars on both sides. For offices, plazas, hospitals, schools and societies in Lahore and Islamabad.",
     priority: 0.8,
     page: {
       eyebrow: "Commercial parking",
@@ -399,7 +401,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
     path: "/cantilever-parking-shade",
     title: "Cantilever Car Parking Shade | No Front Columns | TSP Tensile",
     description:
-      "Cantilever car parking shades with posts on one side only: clear entry, no columns at the front. For homes, offices and lots in Lahore, Islamabad and Rawalpindi. 0302 4001063.",
+      "Cantilever car parking shades with posts on one side only: clear entry and no front columns. Lahore, Islamabad, Rawalpindi. Call 0302 4001063.",
     priority: 0.8,
     page: {
       eyebrow: "Cantilever shades",
@@ -428,7 +430,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
     path: "/tensile-structure-lahore",
     title: "Tensile Structures in Lahore | Membrane Canopies | TSP Tensile",
     description:
-      "Tensile structures in Lahore: membrane canopies, walkways, entrance roofs, rooftop and courtyard shades for commercial, school and mosque projects. Free survey: 0302 4001063.",
+      "Tensile structures in Lahore: entrance canopies, walkways, rooftop, school and mosque courtyard shades. Free site survey: 0302 4001063.",
     priority: 0.85,
     page: {
       city: "Lahore",
@@ -458,9 +460,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
   },
   {
     path: "/tensile-structure-islamabad",
-    title: "Tensile Structures in Islamabad | Canopies & Walkways | TSP Tensile",
+    title: "Tensile Structures in Islamabad | TSP Tensile",
     description:
-      "Tensile structures in Islamabad and Rawalpindi: entrance canopies, walkways, school and mosque shades, rooftop shades, designed for wind and hail. Workshop in G-12/4.",
+      "Tensile structures in Islamabad and Rawalpindi: entrance canopies, walkways, school, mosque and rooftop shades, built for wind and hail.",
     priority: 0.85,
     page: {
       city: "Islamabad",
@@ -488,9 +490,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
   },
   {
     path: "/industrial-shed-lahore",
-    title: "Industrial Shed in Lahore | Steel Sheds & Warehouse Sheds | TSP Tensile",
+    title: "Industrial Shed in Lahore | Steel Sheds | TSP Tensile",
     description:
-      "Industrial, warehouse and factory steel sheds in Lahore: Sundar, Quaid-e-Azam Industrial Estate, Kot Lakhpat, Raiwind Road. Design, fabrication and installation. 0302 4001063.",
+      "Industrial, warehouse and factory steel sheds in Lahore: Sundar, Quaid-e-Azam Industrial Estate, Kot Lakhpat, Raiwind Road. Call 0302 4001063.",
     priority: 0.8,
     page: {
       city: "Lahore",
@@ -520,9 +522,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
   },
   {
     path: "/sail-shade",
-    title: "Sail Shade & Hyper Shade in Pakistan | Modern Tensile Sails | TSP Tensile",
+    title: "Sail Shade & Hyper Shade | TSP Tensile",
     description:
-      "Sail shades and hyper (hypar) shades for cafés, rooftops, lawns and modern homes in Lahore and Islamabad: angled tensile fabric sails on steel posts. Call 0302 4001063.",
+      "Sail and hyper shades for cafés, rooftops, lawns and modern homes in Lahore and Islamabad: twisted tensile fabric sails on steel posts. 0302 4001063.",
     priority: 0.75,
     page: {
       eyebrow: "Sail & hyper shades",
@@ -549,9 +551,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
   },
   {
     path: "/swimming-pool-shade",
-    title: "Swimming Pool Shade | Pool Canopies in Lahore & Islamabad | TSP Tensile",
+    title: "Swimming Pool Shade | TSP Tensile",
     description:
-      "Swimming pool shades and canopies for homes, clubs, hotels and schools in Lahore and Islamabad: UV protection, privacy, and corrosion-protected frames. Call 0302 4001063.",
+      "Swimming pool shades and canopies for homes, clubs, hotels and schools in Lahore and Islamabad: UV protection, privacy, rust-protected frames.",
     priority: 0.7,
     page: {
       eyebrow: "Pool shades",
@@ -575,9 +577,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
   },
   {
     path: "/school-and-mosque-shades",
-    title: "School & Mosque Shades | Courtyard and Assembly Area Shades | TSP Tensile",
+    title: "School & Mosque Shades | TSP Tensile",
     description:
-      "Tensile shades for school assembly areas, playgrounds, walkways and mosque courtyards (sahn) in Lahore, Islamabad and Rawalpindi. Safe, cool and waterproof. 0302 4001063.",
+      "Tensile shades for school assembly areas, playgrounds, walkways and mosque courtyards in Lahore, Islamabad and Rawalpindi. Call 0302 4001063.",
     priority: 0.75,
     page: {
       eyebrow: "Schools · Mosques",
@@ -611,34 +613,42 @@ const KEYWORD_ROUTES: SeoRoute[] = [
 const APP_ROUTES: SeoRoute[] = [
   {
     path: "/",
-    title: "Car Parking Shades, Tensile Sheds & PVC Fabric Shades | TSP Tensile",
+    title: "Car Parking Shades, Tensile & PVC Fabric Shades | TSP Tensile",
     description:
-      "Tensile Shed & PVC Fabric: car parking shades, porch and wall mounted shades, tensile structures and steel sheds in Lahore, Islamabad and Rawalpindi. Open 24 hours. Call 0302 4001063.",
+      "Car parking shades, porch and wall mounted shades, tensile structures and PVC fabric shades in Lahore, Islamabad and Rawalpindi. Open 24 hours: 0302 4001063.",
     priority: 1,
     summary: {
       h1: "Car Parking Shades, Tensile Sheds & PVC Fabric Shades",
-      text: "TSP Tensile (Tensile Shed & PVC Fabric) designs, fabricates and installs car parking shades, porch and wall mounted shades, tensile structures and steel sheds in Lahore, Islamabad and Rawalpindi. Workshops on Ferozepur Road, Lahore and in G-12/4, Islamabad. Open 24 hours — call or WhatsApp 0302 4001063 for a free site survey.",
+      text: "TSP Tensile (Tensile Shed & PVC Fabric) designs, fabricates and installs car parking shades, porch and wall mounted shades, tensile structures and steel sheds in Lahore, Islamabad and Rawalpindi. Workshops on Ferozepur Road, Lahore and in G-12/4, Islamabad. We use international grade PVC coated tensile fabric that is waterproof, heat proof and UV-protected, on steel frames made in our own workshops. Choose from cantilever shades with no front columns, wall mounted shades for narrow driveways, 4-pole and double-side parking shades for offices and plazas, and sail, arch and pyramid shapes where the look matters. Every job starts with a free site survey by our engineer, led by Engr. Shaukat Rauf, followed by a written quotation. Open 24 hours — call or WhatsApp 0302 4001063.",
       links: [...CITY_LINKS, ["/car-parking-shades", "Car parking shades"], ["/tensile-shade-lahore", "Tensile shade Lahore"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/contact", "Free site survey"]],
     },
   },
-  { path: "/solutions", title: "Shade Solutions: Car Parking, Porch, Tensile & Sheds | TSP Tensile", description: "Car parking shades, porch shades, tensile canopies, walkways, pool and sail shades and steel sheds, in waterproof PVC fabric.", priority: 0.8, summary: { h1: "Our Shade Solutions", text: "Car parking shades, porch and garage shades, tensile canopies and walkways, pool and sail shades, school and mosque shades, and steel sheds.", links: [["/car-parking-shades", "Car parking shades"], ["/pvc-fabric-shades", "PVC fabric shades"]] } },
+  { path: "/solutions", title: "Shade Solutions: Parking, Porch, Tensile, Sheds | TSP Tensile", description: "Car parking shades, porch shades, tensile canopies, walkways, pool and sail shades and steel sheds, in waterproof PVC fabric.", priority: 0.8, summary: { h1: "Our Shade Solutions", text: "Car parking shades, porch and garage shades, tensile canopies and walkways, pool and sail shades, school and mosque shades, and steel sheds.", links: [["/car-parking-shades", "Car parking shades"], ["/pvc-fabric-shades", "PVC fabric shades"]] } },
   { path: "/projects", title: "Projects | Car Parking & Tensile Shades | TSP Tensile", description: "Photos of car parking shades, porch shades and tensile structures built by TSP Tensile.", priority: 0.7, summary: { h1: "Projects", text: "A look at car parking shades, porch shades and tensile structures we have built." } },
   { path: "/locations", title: "Areas We Serve: Lahore, Islamabad, Rawalpindi | TSP Tensile", description: "Car parking and tensile shades across Lahore, Islamabad and Rawalpindi, with Karachi projects on request.", priority: 0.7, summary: { h1: "Areas We Serve", text: "Workshops in Lahore (Ferozepur Road) and Islamabad (G-12/4). We serve Lahore, Islamabad and Rawalpindi, and take on Karachi projects on request.", links: [...CITY_LINKS, ["/car-parking-shades-karachi", "Karachi"]] } },
-  { path: "/car-parking-shades-lahore", title: "Car Parking Shades in Lahore | Tensile Shed & PVC Fabric | TSP Tensile", description: "Waterproof, heat proof PVC fabric car parking shades, porch and wall mounted shades and tensile sheds in Lahore. Own workshop on Ferozepur Road, open 24 hours. Call 0302 4001063.", priority: 0.95, summary: { h1: "Car Parking Shades & Tensile Sheds in Lahore", text: "Car parking shades, car porch and wall mounted shades, cantilever sheds and tensile canopies made in our own workshop on Ferozepur Road, Lahore. International grade PVC fabric: waterproof and heat proof.", links: [["/tensile-shade-lahore", "Tensile shade Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade Lahore"], ["/car-porch-shade-lahore", "Car porch shade Lahore"], ["/wall-mounted-shade-lahore", "Wall mounted shade Lahore"]] } },
-  { path: "/car-parking-shades-islamabad", title: "Car Parking Shades in Islamabad | Tensile Structures | TSP Tensile", description: "Car parking shades, tensile structures and PVC fabric canopies in Islamabad, designed for wind, hail and heavy rain. Workshop in G-12/4. Free site survey, call 0302 4001063.", priority: 0.95, summary: { h1: "Car Parking Shades & Tensile Structures in Islamabad", text: "Car parking shades, porch shades and tensile canopies for homes, offices and plazas across Islamabad, made at our G-12/4 workshop and designed for wind, hail and monsoon rain.", links: [["/tensile-shade-islamabad", "Tensile shade Islamabad"], ["/tensile-structure-islamabad", "Tensile structures Islamabad"]] } },
-  { path: "/car-parking-shades-rawalpindi", title: "Car Parking Shades in Rawalpindi | Tensile Sheds | TSP Tensile", description: "Car parking shades, porch shades, tensile sheds and PVC fabric canopies in Rawalpindi: Bahria Town, DHA, Saddar, Chaklala and more. Free site survey, call 0302 4001063.", priority: 0.9, summary: { h1: "Car Parking Shades & Tensile Sheds in Rawalpindi", text: "Car parking and porch shades for Rawalpindi homes, plus shades for schools, hospitals, showrooms and plazas, served from our Islamabad workshop in G-12/4.", links: [["/tensile-shade-rawalpindi", "Tensile shade Rawalpindi"]] } },
-  { path: "/car-parking-shades-karachi", title: "Car Parking Shades for Karachi | Tensile Structures | TSP Tensile", description: "Car parking shades and tensile structures for Karachi projects, with corrosion-protected frames for the coastal climate. Call 0302 4001063 to discuss your project.", priority: 0.6, summary: { h1: "Car Parking Shades & Tensile Structures for Karachi", text: "We take on Karachi projects on request, with corrosion-protected frames and UV-stable fabric for the coastal climate." } },
-  { path: "/process", title: "Our Process: Survey, Design, Fabrication, Installation | TSP Tensile", description: "How a TSP Tensile shade is made: free site survey, design and written quotation, workshop fabrication, installation and tensioning.", priority: 0.6, summary: { h1: "Our Process", text: "Free site survey, design and written quotation, fabrication in our workshop, then installation and tensioning on site." } },
+  { path: "/car-parking-shades-lahore", title: "Car Parking Shades in Lahore | TSP Tensile", description:
+      "Waterproof, heat proof PVC fabric car parking, porch and wall mounted shades in Lahore. Own workshop on Ferozepur Road, open 24 hours. Call 0302 4001063.", priority: 0.95, summary: { h1: "Car Parking Shades & Tensile Sheds in Lahore", text: "Car parking shades, car porch and wall mounted shades, cantilever sheds and tensile canopies made in our own workshop on Ferozepur Road, Lahore. International grade PVC fabric: waterproof and heat proof.", links: [["/tensile-shade-lahore", "Tensile shade Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade Lahore"], ["/car-porch-shade-lahore", "Car porch shade Lahore"], ["/wall-mounted-shade-lahore", "Wall mounted shade Lahore"]] } },
+  { path: "/car-parking-shades-islamabad", title: "Car Parking Shades in Islamabad | TSP Tensile", description:
+      "Car parking shades and tensile structures in Islamabad, built for wind, hail and monsoon rain. Workshop in G-12/4. Free site survey: 0302 4001063.", priority: 0.95, summary: { h1: "Car Parking Shades & Tensile Structures in Islamabad", text: "Car parking shades, porch shades and tensile canopies for homes, offices and plazas across Islamabad, made at our G-12/4 workshop and designed for wind, hail and monsoon rain.", links: [["/tensile-shade-islamabad", "Tensile shade Islamabad"], ["/tensile-structure-islamabad", "Tensile structures Islamabad"]] } },
+  { path: "/car-parking-shades-rawalpindi", title: "Car Parking Shades in Rawalpindi | Tensile Sheds | TSP Tensile", description:
+      "Car parking and porch shades in Rawalpindi: Bahria Town, DHA, Saddar, Chaklala. Waterproof PVC fabric, free site survey. Call 0302 4001063.", priority: 0.9, summary: { h1: "Car Parking Shades & Tensile Sheds in Rawalpindi", text: "Car parking and porch shades for Rawalpindi homes, plus shades for schools, hospitals, showrooms and plazas, served from our Islamabad workshop in G-12/4.", links: [["/tensile-shade-rawalpindi", "Tensile shade Rawalpindi"]] } },
+  { path: "/car-parking-shades-karachi", title: "Car Parking Shades for Karachi | Tensile Structures | TSP Tensile", description: "Car parking shades and tensile structures for Karachi projects, with rust-protected frames for the coastal climate. Call 0302 4001063 to discuss.", priority: 0.6, summary: { h1: "Car Parking Shades & Tensile Structures for Karachi", text: "We take on Karachi projects on request, with corrosion-protected frames and UV-stable fabric for the coastal climate." } },
+  { path: "/process", title: "Our Process: Survey to Installation | TSP Tensile", description: "How a TSP Tensile shade is made: free site survey, design and written quotation, workshop fabrication, installation and tensioning.", priority: 0.6, summary: { h1: "Our Process", text: "Free site survey, design and written quotation, fabrication in our workshop, then installation and tensioning on site." } },
   { path: "/engineering", title: "Engineering: Steel Frames, Foundations & Fabric | TSP Tensile", description: "How we engineer tensile shades: steel frames, foundations and anchor bolts, fabric tension, slope and wind design.", priority: 0.6, summary: { h1: "Engineering", text: "Steel frames, foundations and anchor bolts, fabric tension, slope and wind design — checked by our engineer for every site." } },
-  { path: "/about", title: "About TSP Tensile — Tensile Shed & PVC Fabric | Engr. Shaukat Rauf", description: "TSP Tensile (Tensile Shed & PVC Fabric) is led by Engr. Shaukat Rauf, with workshops in Lahore and Islamabad, open 24 hours.", priority: 0.6, summary: { h1: "About TSP Tensile", text: "Tensile Shed & PVC Fabric, led by Engr. Shaukat Rauf, with workshops on Ferozepur Road, Lahore and in G-12/4, Islamabad." } },
+  { path: "/about", title: "About TSP Tensile — Tensile Shed & PVC Fabric", description: "TSP Tensile (Tensile Shed & PVC Fabric) is led by Engr. Shaukat Rauf, with workshops in Lahore and Islamabad, open 24 hours.", priority: 0.6, summary: { h1: "About TSP Tensile", text: "Tensile Shed & PVC Fabric, led by Engr. Shaukat Rauf, with workshops on Ferozepur Road, Lahore and in G-12/4, Islamabad." } },
   { path: "/about/ceo", title: "Engr. Shaukat Rauf | TSP Tensile", description: "Engr. Shaukat Rauf leads design and engineering at TSP Tensile (Tensile Shed & PVC Fabric).", priority: 0.4, summary: { h1: "Engr. Shaukat Rauf", text: "Engr. Shaukat Rauf leads design and engineering at TSP Tensile." } },
   { path: "/faq", title: "FAQs: Car Parking & Tensile Shades | TSP Tensile", description: "Answers about car parking and tensile shades: fabric, waterproofing, heat, life, approvals, surveys and installation time.", priority: 0.6, summary: { h1: "Frequently Asked Questions", text: "Answers about fabric, waterproofing, heat, life, approvals, surveys and installation." } },
-  { path: "/contact", title: "Contact TSP Tensile | Free Site Survey | 0302 4001063", description: "Call or WhatsApp 0302 4001063 (open 24 hours) for a free site survey in Lahore, Islamabad or Rawalpindi. Workshops on Ferozepur Road, Lahore and G-12/4, Islamabad.", priority: 0.7, summary: { h1: "Contact TSP Tensile", text: "Call or WhatsApp 0302 4001063 — open 24 hours. Lahore workshop: Ferozepur Road. Islamabad workshop: G-12/4, near Suzuki Stop." } },
+  { path: "/contact", title: "Contact TSP Tensile | Free Site Survey | 0302 4001063", description: "Call or WhatsApp 0302 4001063 (open 24 hours) for a free site survey in Lahore, Islamabad or Rawalpindi. Workshops: Ferozepur Road and G-12/4.", priority: 0.7, summary: { h1: "Contact TSP Tensile", text: "Call or WhatsApp 0302 4001063 — open 24 hours. Lahore workshop: Ferozepur Road. Islamabad workshop: G-12/4, near Suzuki Stop." } },
 ];
 
 export const ROUTES: SeoRoute[] = [...APP_ROUTES, ...KEYWORD_ROUTES];
 export const KEYWORD_PAGES = KEYWORD_ROUTES;
 export const routeFor = (path: string) => ROUTES.find((r) => r.path === path);
+
+const cityFor = (path: string) => {
+  const m = path.match(/^\/car-parking-shades-(lahore|islamabad|rawalpindi|karachi)$/);
+  return m ? CITIES_DATA[m[1]] : undefined;
+};
 
 // ─── JSON-LD ────────────────────────────────────────────────────────────────
 export function businessNode() {
@@ -678,7 +688,11 @@ export function jsonLd(route: SeoRoute) {
       description: route.description,
     });
   }
-  const faqs = route.page?.faqs || route.faqs;
+  const city = cityFor(route.path);
+  if (city) {
+    graph.push({ "@type": "Service", name: city.h1, serviceType: "Car parking shades", provider: { "@id": `${SITE.url}/#business` }, areaServed: { "@type": "City", name: city.name }, url, description: route.description });
+  }
+  const faqs = route.page?.faqs || route.faqs || city?.faqs.map((f) => ({ q: f.question, a: f.answer }));
   if (faqs?.length) {
     graph.push({ "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) });
   }
@@ -719,6 +733,17 @@ export function bodyHtml(route: SeoRoute) {
     const secs = p.sections.map((s) => `<h2>${esc(s.h2)}</h2>${(s.paras || []).map((x) => `<p>${esc(x)}</p>`).join("")}${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}`).join("");
     const faqs = p.faqs.length ? `<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}` : "";
     return `${nav}<main><p>${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lead)}</p>${secs}${faqs}<h2>Related</h2><ul>${p.links.map(link).join("")}</ul></main>`;
+  }
+  const city = cityFor(route.path);
+  if (city) {
+    const li = (x: string) => `<li>${esc(x)}</li>`;
+    return `${nav}<main><p>${esc(city.tagline)}</p><h1>${esc(city.h1)}</h1><p>${esc(city.heroSub)}</p>` +
+      `<h2>Built for ${esc(city.name)}’s weather</h2><p>${esc(city.climateChallenge)}</p>` +
+      `<h2>Why TSP Tensile in ${esc(city.name)}</h2><ul>${city.whyChoosePoints.map((w) => `<li><strong>${esc(w.title)}:</strong> ${esc(w.desc)}</li>`).join("")}</ul>` +
+      `<h2>Areas we serve in ${esc(city.name)}</h2><ul>${city.serviceAreas.map(li).join("")}</ul>` +
+      `<h2>Which fabric is right for your shade?</h2><ul>${city.pricingGuide.map((f) => `<li><strong>${esc(f.material)}</strong> — ${esc(f.durability)}. Best for: ${esc(f.bestFor)}.</li>`).join("")}</ul>` +
+      `<h2>Frequently asked questions</h2>${city.faqs.map((f) => `<h3>${esc(f.question)}</h3><p>${esc(f.answer)}</p>`).join("")}` +
+      `<p>${esc(CALL)}</p>${route.summary?.links ? `<ul>${route.summary.links.map(link).join("")}</ul>` : ""}</main>`;
   }
   const s = route.summary;
   if (!s) return nav;
