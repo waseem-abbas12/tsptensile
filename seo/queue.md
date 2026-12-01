@@ -4,10 +4,10 @@
 [x] 2026-11-30 car parking shade bahria town lahore | /car-parking-shade-bahria-town-lahore | Bahria rules, sectors, villas vs homes
 [x] 2026-11-30 car parking shade johar town lahore | /car-parking-shade-johar-town | 5–10 marla, wall mounted, narrow streets
 [x] 2026-11-30 car parking shade gulberg lahore | /car-parking-shade-gulberg-lahore | offices, plazas, double-side, restaurants
-[ ] car parking shade dha islamabad | /car-parking-shade-dha-islamabad | wind, hail, society approvals
-[ ] car parking shade bahria town islamabad rawalpindi | /car-parking-shade-bahria-town-islamabad | phases 1–8, hillside wind
-[ ] car parking shade g-13 g-11 islamabad | /car-parking-shade-g-sectors-islamabad | G sectors, near G-12/4 workshop
-[ ] umbrella shade tensile | /umbrella-shade | cafés, lawns, single-post
+[x] 2026-12-01 car parking shade dha islamabad | /car-parking-shade-dha-islamabad | wind, hail, society approvals
+[x] 2026-12-01 car parking shade bahria town islamabad rawalpindi | /car-parking-shade-bahria-town-islamabad | phases 1–8, hillside wind
+[x] 2026-12-01 car parking shade g-13 g-11 islamabad | /car-parking-shade-g-sectors-islamabad | G sectors, near G-12/4 workshop
+[x] 2026-12-01 umbrella shade tensile | /umbrella-shade | cafés, lawns, single-post
 [ ] pyramid shade, dome shade | /pyramid-and-dome-shades | gate entries, kiosks, small spaces
 [ ] arch car parking shade | /arch-parking-shade | curved look, modern elevations
 [ ] walkway canopy, covered walkway | /walkway-canopy | schools, hospitals, offices

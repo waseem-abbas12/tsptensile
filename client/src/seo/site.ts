@@ -163,7 +163,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Where is your Islamabad workshop?", a: "G-12/4, near Suzuki Stop. Please call 0302 4001063 before visiting." },
         { q: "Do you cover farmhouses on Park Road and Chak Shahzad?", a: "Yes, along with all sectors, DHA, Bahria Town and Gulberg Greens." },
       ],
-      links: [["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"]],
+      links: [["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/car-parking-shade-dha-islamabad", "Car parking shade in DHA Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"]],
     },
   },
   {
@@ -546,7 +546,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       faqs: [
         { q: "Hyper shade kya hota hai?", a: "Ye aisa fabric sail hai jis ke kone alag alag unchai par hote hain, is liye fabric mur kar mazboot shape leta hai aur barish ka paani beh jata hai." },
       ],
-      links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/swimming-pool-shade", "Swimming pool shades"], ["/pvc-fabric-shades", "PVC fabric shades"]],
+      links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/umbrella-shade", "Umbrella shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/pvc-fabric-shades", "PVC fabric shades"]],
     },
   },
   {
@@ -747,6 +747,141 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       links: [["/double-side-parking-shade", "Double-side parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
     },
   },
+  {
+    path: "/car-parking-shade-dha-islamabad",
+    title: "Car Parking Shade in DHA Islamabad | TSP Tensile",
+    description:
+      "Car parking and porch shades for DHA Islamabad homes, built for Margalla wind, spring hail and heavy rain. Society rules checked first. Call 0302 4001063.",
+    priority: 0.8,
+    page: {
+      city: "Islamabad",
+      eyebrow: "Car parking shades · DHA Islamabad",
+      h1: "Car Parking Shade in DHA Islamabad",
+      lead: "DHA Islamabad sits on open, rolling ground along GT Road, so many plots catch more wind than houses in the older sectors. A porch or parking shade here needs proper tension, a firm foundation and enough slope for hail and monsoon rain. We survey and install across the DHA Islamabad phases from our G-12/4 workshop.",
+      image: "/images/project_villa_driveway.jpg",
+      sections: [
+        { h2: "What matters on a DHA Islamabad plot", items: [
+          "Wind exposure: corner and open plots need heavier footings and tighter fabric.",
+          "Hail: a clear slope so hailstones bounce and slide off instead of sitting on the fabric.",
+          "Drainage: rain should fall into your own lawn or drain, never onto the street or the neighbour’s wall.",
+          "Look: light grey, off-white and beige suit most DHA elevations and stay coolest.",
+        ] },
+        { h2: "Designs that work well here", items: [
+          "Cantilever shade for two or three cars with a clear front.",
+          "Wall mounted shade where the boundary or house wall is solid RCC or brick.",
+          "Arch or sail shape for a modern front elevation.",
+        ] },
+        { h2: "Society rules", paras: [
+          "DHA has its own rules on height, projection and colour for structures inside the plot. We go through these with you before fabrication so nothing has to be changed later.",
+        ] },
+        { h2: "Free site survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "DHA Islamabad mein shade lagwane ke liye kya ijazat chahiye?", a: "Plot ke andar halka porch shade aam tor par allowed hota hai, lekin DHA ke height aur projection ke rules hain. Kaam shuru karne se pehle hum ye aap ke saath check karte hain." },
+        { q: "Will the shade handle the wind on an open DHA plot?", a: "Yes, when footings are sized for the exposure and the fabric is properly tensioned. Our engineer checks this on site before design." },
+        { q: "How quickly can you survey in DHA Islamabad?", a: "Our workshop is in G-12/4, so surveys in DHA Islamabad are usually quick to arrange. Call or WhatsApp 0302 4001063." },
+      ],
+      links: [["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-shade-islamabad", "Tensile shade in Islamabad"], ["/car-parking-shade-bahria-town-islamabad", "Bahria Town Islamabad"], ["/cantilever-parking-shade", "Cantilever parking shade"]],
+    },
+  },
+  {
+    path: "/car-parking-shade-bahria-town-islamabad",
+    title: "Car Parking Shade Bahria Town Islamabad & Rawalpindi | TSP",
+    description:
+      "Car parking and porch shades for all Bahria Town Islamabad and Rawalpindi phases: wall mounted, cantilever and double-car designs. Call 0302 4001063.",
+    priority: 0.8,
+    page: {
+      city: "Rawalpindi",
+      eyebrow: "Car parking shades · Bahria Town",
+      h1: "Car Parking Shade in Bahria Town Islamabad & Rawalpindi",
+      lead: "Bahria Town spreads across the Islamabad–Rawalpindi border, from the flat early phases to the hilly newer ones. House sizes, driveway widths and wind change a lot from phase to phase, so we design every porch and parking shade for its own plot rather than using one standard size.",
+      image: "/images/project_dha_street_villas.jpg",
+      sections: [
+        { h2: "Phase by phase", items: [
+          "Older, flatter phases: compact driveways where a wall mounted shade keeps the space clear.",
+          "Hilly and open phases: stronger wind, so footings and fabric tension are increased.",
+          "Overseas and villa blocks: wider fronts that suit cantilever, arch or sail designs.",
+          "Commercial areas: double-side parking shades for shops and offices.",
+        ] },
+        { h2: "Fabric and frame", paras: [
+          "International grade PVC coated fabric: waterproof, heat proof and UV-protected. Frames are made at our G-12/4 workshop and primed and painted against rust before installation.",
+        ] },
+        { h2: "Bahria Town rules", paras: [
+          "Bahria Town has rules on structures inside the plot. Share your plot details and we will help you check height and projection limits before work starts.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Kya aap Bahria Town ke har phase mein kaam karte hain?", a: "Ji haan, Bahria Town Islamabad aur Rawalpindi ke tamam phases mein. Har plot ka alag survey hota hai kyun ke hawa aur jagah phase ke hisaab se badalti hai." },
+        { q: "Which design suits a Bahria Town villa?", a: "Usually a cantilever, arch or sail shade that covers two or three cars and matches the elevation. The engineer recommends one after the survey." },
+      ],
+      links: [["/car-parking-shades-rawalpindi", "Car parking shades in Rawalpindi"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/car-parking-shade-dha-islamabad", "DHA Islamabad"], ["/double-side-parking-shade", "Double-side parking shade"]],
+    },
+  },
+  {
+    path: "/car-parking-shade-g-sectors-islamabad",
+    title: "Car Parking Shade in G-11, G-13, G-10 Islamabad | TSP Tensile",
+    description:
+      "Car porch and parking shades for houses in Islamabad’s G sectors (G-9 to G-15), close to our G-12/4 workshop. Quick survey, waterproof PVC fabric. 0302 4001063.",
+    priority: 0.75,
+    page: {
+      city: "Islamabad",
+      eyebrow: "Car parking shades · G sectors",
+      h1: "Car Parking Shade in Islamabad’s G Sectors",
+      lead: "Our Islamabad workshop is in G-12/4, so the G sectors — G-9, G-10, G-11, G-13, G-14 and G-15 — are right next door. Houses here often have compact driveways and a car parked close to the gate, which makes wall mounted and slim cantilever shades the most common choice.",
+      image: "/images/project_residential_gate.jpg",
+      sections: [
+        { h2: "Typical G-sector porches", items: [
+          "Compact driveways: wall mounted shade with no posts in the way.",
+          "One car plus a motorbike: a slightly deeper shade that covers both.",
+          "Corner houses: a cantilever along the side wall to keep the gate clear.",
+        ] },
+        { h2: "Why being nearby helps", paras: [
+          "Short travel means quick surveys, faster fitting and easy follow-up visits for re-tensioning or any adjustment later on.",
+        ] },
+        { h2: "Book a survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "G-13 mein survey kitni jaldi ho sakta hai?", a: "Hamari workshop G-12/4 mein hai, is liye G sectors mein survey aam tor par jaldi ho jata hai. 0302 4001063 par call ya WhatsApp karein." },
+        { q: "Can a shade cover my car and motorbike together?", a: "Yes. We size the shade to the space you actually use, including a bike or a second car." },
+      ],
+      links: [["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/wall-mounted-shade-lahore", "Wall mounted shades"], ["/tensile-shade-islamabad", "Tensile shade in Islamabad"]],
+    },
+  },
+  {
+    path: "/umbrella-shade",
+    title: "Tensile Umbrella Shade | Cafés, Lawns & Rooftops | TSP Tensile",
+    description:
+      "Tensile umbrella shades on one central post for cafés, lawns, rooftops, schools and kiosks in Lahore and Islamabad. Waterproof PVC fabric. 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Umbrella shades",
+      h1: "Tensile Umbrella Shade",
+      lead: "An umbrella shade is a fabric canopy held up by one central post, like a large, permanent umbrella. With nothing at the edges, people can sit and walk freely underneath, which is why umbrellas are popular for café seating, lawns, rooftops, school grounds and small kiosks.",
+      image: "/images/hero_luxury.jpg",
+      sections: [
+        { h2: "Where umbrella shades work", items: [
+          "Café and restaurant outdoor seating.",
+          "Lawns, farmhouses and poolside areas.",
+          "Rooftop terraces.",
+          "School grounds and waiting areas.",
+          "Kiosks, gate cabins and small stalls.",
+        ] },
+        { h2: "Shapes and layouts", paras: [
+          "Square, hexagonal and round tops are possible, and several umbrellas can be set in a row or cluster to cover a larger area while keeping a light, open look.",
+        ] },
+        { h2: "Engineering", paras: [
+          "Because one post carries the whole canopy, the base and footing are sized for wind. On rooftops we check the slab and the fixing method before anything is made.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Umbrella shade aur sail shade mein kya farq hai?", a: "Umbrella shade ek beech wale column par khara hota hai aur kinare khule rehte hain. Sail shade kai posts ya deewaron se khincha hota hai aur us ki shape murri hui hoti hai." },
+        { q: "Can umbrella shades be installed on a rooftop?", a: "Often yes, after our engineer checks the slab and the fixing method." },
+      ],
+      links: [["/sail-shade", "Sail & hyper shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/tensile-shade-lahore", "Tensile shade in Lahore"]],
+    },
+  },
 ];
 
 // ─── Existing app pages (meta + short prerendered summary) ──────────────────
@@ -769,7 +904,7 @@ const APP_ROUTES: SeoRoute[] = [
   { path: "/car-parking-shades-lahore", title: "Car Parking Shades in Lahore | TSP Tensile", description:
       "Waterproof, heat proof PVC fabric car parking, porch and wall mounted shades in Lahore. Own workshop on Ferozepur Road, open 24 hours. Call 0302 4001063.", priority: 0.95, summary: { h1: "Car Parking Shades & Tensile Sheds in Lahore", text: "Car parking shades, car porch and wall mounted shades, cantilever sheds and tensile canopies made in our own workshop on Ferozepur Road, Lahore. International grade PVC fabric: waterproof and heat proof.", links: [["/tensile-shade-lahore", "Tensile shade Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade Lahore"], ["/car-porch-shade-lahore", "Car porch shade Lahore"], ["/wall-mounted-shade-lahore", "Wall mounted shade Lahore"], ["/car-parking-shade-dha-lahore", "DHA Lahore"], ["/car-parking-shade-bahria-town-lahore", "Bahria Town Lahore"], ["/car-parking-shade-johar-town", "Johar Town"], ["/car-parking-shade-gulberg-lahore", "Gulberg"]] } },
   { path: "/car-parking-shades-islamabad", title: "Car Parking Shades in Islamabad | TSP Tensile", description:
-      "Car parking shades and tensile structures in Islamabad, built for wind, hail and monsoon rain. Workshop in G-12/4. Free site survey: 0302 4001063.", priority: 0.95, summary: { h1: "Car Parking Shades & Tensile Structures in Islamabad", text: "Car parking shades, porch shades and tensile canopies for homes, offices and plazas across Islamabad, made at our G-12/4 workshop and designed for wind, hail and monsoon rain.", links: [["/tensile-shade-islamabad", "Tensile shade Islamabad"], ["/tensile-structure-islamabad", "Tensile structures Islamabad"]] } },
+      "Car parking shades and tensile structures in Islamabad, built for wind, hail and monsoon rain. Workshop in G-12/4. Free site survey: 0302 4001063.", priority: 0.95, summary: { h1: "Car Parking Shades & Tensile Structures in Islamabad", text: "Car parking shades, porch shades and tensile canopies for homes, offices and plazas across Islamabad, made at our G-12/4 workshop and designed for wind, hail and monsoon rain.", links: [["/tensile-shade-islamabad", "Tensile shade Islamabad"], ["/tensile-structure-islamabad", "Tensile structures Islamabad"], ["/car-parking-shade-dha-islamabad", "DHA Islamabad"], ["/car-parking-shade-bahria-town-islamabad", "Bahria Town"], ["/car-parking-shade-g-sectors-islamabad", "G sectors"]] } },
   { path: "/car-parking-shades-rawalpindi", title: "Car Parking Shades in Rawalpindi | Tensile Sheds | TSP Tensile", description:
       "Car parking and porch shades in Rawalpindi: Bahria Town, DHA, Saddar, Chaklala. Waterproof PVC fabric, free site survey. Call 0302 4001063.", priority: 0.9, summary: { h1: "Car Parking Shades & Tensile Sheds in Rawalpindi", text: "Car parking and porch shades for Rawalpindi homes, plus shades for schools, hospitals, showrooms and plazas, served from our Islamabad workshop in G-12/4.", links: [["/tensile-shade-rawalpindi", "Tensile shade Rawalpindi"]] } },
   { path: "/car-parking-shades-karachi", title: "Car Parking Shades for Karachi | Tensile Structures | TSP Tensile", description: "Car parking shades and tensile structures for Karachi projects, with rust-protected frames for the coastal climate. Call 0302 4001063 to discuss.", priority: 0.6, summary: { h1: "Car Parking Shades & Tensile Structures for Karachi", text: "We take on Karachi projects on request, with corrosion-protected frames and UV-stable fabric for the coastal climate." } },
