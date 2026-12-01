@@ -474,12 +474,8 @@ export const DEFAULT_CONTENT: SiteContent = {
       description: "Custom-designed shading and architectural tensile structures installed at Governor House, Lahore — fabricated and installed to exacting government specifications with premium-grade materials."
     },
   ],
-  testimonials: [
-    { quote: "We'd used other shade contractors before. The difference with TSP Tensile was immediate — they came to site, asked questions nobody else had asked, and came back with something that genuinely fitted the space.", author: "Tariq Mahmood", designation: "Director, Gulberg Commercial Properties", project: "Corporate Canopy · Lahore 2024" },
-    { quote: "The pool canopy has changed how we use the house. We're outside from morning to evening now. The fact that it looks considered — not like an afterthought — is what I'm most pleased about.", author: "Sana Mirza", designation: "Homeowner", project: "Residential Pool Shade · Islamabad 2023" },
-    { quote: "From the first site visit to handover, I knew exactly what was happening and why. The team stayed on site until the tensioning was right. That level of care is rare in Pakistan.", author: "Usman Farooqi", designation: "Managing Director, The Jasmine Hotel", project: "Terrace Walkway · Rawalpindi 2024" },
-    { quote: "They solved a drainage problem three other contractors had ignored for two years. The membrane channels water exactly where we needed it. No complaints since day one.", author: "Rabia Chaudhry", designation: "Estate Manager, DHA Villa Complex", project: "Entry Canopy · Lahore 2023" },
-  ],
+  // No invented testimonials: real reviews live on Google.
+  testimonials: [],
   faqCategories: [
     {
       name: "Getting started",
@@ -562,6 +558,9 @@ function cleanText(t: string): string {
   return out;
 }
 export function sanitizeContent<T>(v: T): T {
+  if (v && typeof v === "object" && !Array.isArray(v) && "testimonials" in (v as Record<string, unknown>)) {
+    v = { ...(v as Record<string, unknown>), testimonials: [] } as T;
+  }
   if (typeof v === "string") return cleanText(v) as unknown as T;
   if (Array.isArray(v)) return v.map((x) => sanitizeContent(x)) as unknown as T;
   if (v && typeof v === "object") {
