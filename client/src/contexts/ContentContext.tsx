@@ -160,7 +160,7 @@ export const DEFAULT_CALCULATOR_CONFIG: CalculatorConfig = {
       origin: "internationaly",
       gsm: "900 GSM",
       ratePerSqFt: 680,
-      warranty: "As per written quotation",
+      warranty: "Up to 15 years (terms in quotation)",
       lifespan: "20–25 Years",
       desc: "Premium international tensile fabric with self-cleaning PVDF lacquer and UV deflection.",
       recommended: true
@@ -171,7 +171,7 @@ export const DEFAULT_CALCULATOR_CONFIG: CalculatorConfig = {
       origin: "France",
       gsm: "1050 GSM",
       ratePerSqFt: 890,
-      warranty: "As per written quotation",
+      warranty: "Up to 15 years (terms in quotation)",
       lifespan: "25–30 Years",
       desc: "Heavy-duty Précontraint architectural membrane for extreme wind and storm stability."
     },
@@ -181,7 +181,7 @@ export const DEFAULT_CALCULATOR_CONFIG: CalculatorConfig = {
       origin: "Japan / internationaly",
       gsm: "1250 GSM",
       ratePerSqFt: 1650,
-      warranty: "As per written quotation",
+      warranty: "Up to 15 years (terms in quotation)",
       lifespan: "35+ Years",
       desc: "Permanent Class A1 non-combustible landmark membrane with diffused natural daylight."
     },
@@ -191,7 +191,7 @@ export const DEFAULT_CALCULATOR_CONFIG: CalculatorConfig = {
       origin: "Korea / UAE",
       gsm: "340 GSM",
       ratePerSqFt: 340,
-      warranty: "As per written quotation",
+      warranty: "Up to 15 years (terms in quotation)",
       lifespan: "10–12 Years",
       desc: "95% shade density, micro-perforated breathable mesh for rapid air circulation."
     },
@@ -201,7 +201,7 @@ export const DEFAULT_CALCULATOR_CONFIG: CalculatorConfig = {
       origin: "South Korea",
       gsm: "750 GSM",
       ratePerSqFt: 490,
-      warranty: "As per written quotation",
+      warranty: "Up to 15 years (terms in quotation)",
       lifespan: "12–15 Years",
       desc: "Economical 100% waterproof lacquer membrane for residential car porches and plazas."
     }
@@ -507,7 +507,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       name: "Maintenance & Warranty",
       faqs: [
         { question: "What maintenance does a tensile structure require?", answer: "PVC and PTFE membranes are largely self-cleaning with rainfall. An annual inspection of cable tensions, connection hardware and drainage is recommended. HDPE shade cloth should be checked annually for UV degradation." },
-        { question: "Do you offer a warranty?", answer: "Yes. Warranty terms are written into your quotation, so you know exactly what is covered before work starts." },
+        { question: "Do you offer a warranty?", answer: "Yes. We give a structural warranty of up to 15 years on our steel fabrication, and the exact warranty terms for frame and fabric are written into your quotation before work starts." },
         { question: "Can you repair an existing structure?", answer: "We assess existing structures from other installers on a case-by-case basis. Repairs, re-tensioning and fabric replacement are all services we offer." },
       ],
     },

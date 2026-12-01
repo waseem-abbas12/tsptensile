@@ -3,8 +3,8 @@
 Site: https://www.tsptensile.com  Repo: waseem-abbas12/tsptensile (Vite + React + wouter, pnpm, prerendered by scripts/prerender.mjs)
 Brand: TSP Tensile — "Tensile Shed & PVC Fabric". Owner/engineer Engr. Shaukat Rauf. Phone/WhatsApp 0302 4001063 only. Open 24 hours.
 Workshops: Ferozepur Road, Lahore; G-12/4 (near Suzuki Stop), Islamabad. Serves Lahore, Islamabad, Rawalpindi; Karachi on request.
-Fabric: international grade PVC coated tensile fabric (PVDF top coat option), heat proof, waterproof, about 20 years life with correct tension and care. Free site survey; written quotation after survey.
-HARD RULES: no prices anywhere (no PKR, no per sq ft); no invented projects, clients, numbers, reviews, warranties or brand names; no "#1"; never mention Muzzayan/MTE or copy text from muzzayantensileengineering.com (separate site — every page here must be written fresh); plain human English with Roman Urdu FAQs; every page links to 2–4 related pages.
+Fabric: international grade PVC coated tensile fabric (PVDF top coat option), heat proof, waterproof, about 20 years life with correct tension and care. Free site survey; written quotation after survey. Structural warranty up to 15 years (confirmed by owner; exact terms in the quotation). Engr. Shaukat Rauf: 18+ years in structural steel and tensile work in Saudi Arabia and Pakistan (Haif Trading & Contracting Riyadh, SAJCO, Sarwar & Company, FWO, Descon) — confirmed by owner.
+HARD RULES: no prices anywhere (no PKR, no per sq ft); no invented projects, clients, numbers, reviews or brand names (warranty: only 'up to 15 years structural, terms in quotation'); no "#1"; never mention Muzzayan/MTE or copy text from muzzayantensileengineering.com (separate site — every page here must be written fresh); plain human English with Roman Urdu FAQs; every page links to 2–4 related pages.
 
 ## Where things live
 - All SEO pages: client/src/seo/site.ts. New landing page = add a SeoRoute object to KEYWORD_ROUTES (copy the shape of '/tensile-shade-lahore': path, title ≤ 65 chars, description ≤ 160 chars, priority, page {eyebrow, h1, lead, image from client/public/images, sections, faqs, links, city?}).
