@@ -8,10 +8,10 @@
 [x] 2026-12-01 car parking shade bahria town islamabad rawalpindi | /car-parking-shade-bahria-town-islamabad | phases 1–8, hillside wind
 [x] 2026-12-01 car parking shade g-13 g-11 islamabad | /car-parking-shade-g-sectors-islamabad | G sectors, near G-12/4 workshop
 [x] 2026-12-01 umbrella shade tensile | /umbrella-shade | cafés, lawns, single-post
-[ ] pyramid shade, dome shade | /pyramid-and-dome-shades | gate entries, kiosks, small spaces
-[ ] arch car parking shade | /arch-parking-shade | curved look, modern elevations
-[ ] walkway canopy, covered walkway | /walkway-canopy | schools, hospitals, offices
-[ ] entrance canopy | /entrance-canopy | plazas, hotels, drop-off
+[x] 2026-12-01 pyramid shade, dome shade | /pyramid-and-dome-shades | gate entries, kiosks, small spaces
+[x] 2026-12-01 arch car parking shade | /arch-parking-shade | curved look, modern elevations
+[x] 2026-12-01 walkway canopy, covered walkway | /walkway-canopy | schools, hospitals, offices
+[x] 2026-12-01 entrance canopy | /entrance-canopy | plazas, hotels, drop-off
 [ ] restaurant rooftop shade lahore | /rooftop-restaurant-shade-lahore | MM Alam, Gulberg, wind, rain
 [ ] hospital parking shade | /hospital-parking-shade | drop-off, ambulances, walkways
 [ ] showroom car shade | /showroom-car-shade | display bays, look, branding colour
