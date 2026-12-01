@@ -12,7 +12,6 @@ import { BlueprintBand } from "@/sections/BlueprintBand";
 import { ProjectsMarquee } from "@/components/ProjectsMarquee";
 import { ProjectsSection } from "@/sections/ProjectsSection";
 import { VideoGallerySection } from "@/sections/VideoGallerySection";
-import { TestimonialsSection } from "@/sections/TestimonialsSection";
 import { ProcessSection } from "@/sections/ProcessSection";
 import { EngineeringSection } from "@/sections/EngineeringSection";
 import { FaqSection } from "@/sections/FaqSection";
@@ -52,7 +51,6 @@ export default function Home() {
       <ProjectsMarquee onQuoteOpen={() => setQuoteOpen(true)} />
       <ProjectsSection onQuoteOpen={() => setQuoteOpen(true)} />
       <VideoGallerySection />
-      <TestimonialsSection />
       <ProcessSection onQuoteOpen={() => setQuoteOpen(true)} />
       <EngineeringSection onQuoteOpen={() => setQuoteOpen(true)} />
       <FaqSection />
