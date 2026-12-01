@@ -20,3 +20,7 @@ HARD RULES: no prices anywhere (no PKR, no per sq ft); no invented projects, cli
 5. Mark queue lines [x] with date; add 1 line to seo/log.md. Same PR.
 6. If the queue has < 10 open items, append 10 new long-tail items (Lahore/Islamabad/Rawalpindi areas, shade types, OLX words like "car roof shade", "waterproof shade", "pvc car porch", "double side parking").
 Token rules: read only site.ts and the queue; no browsing unless a fact must be checked; finish with a 3-line Roman Urdu summary.
+
+
+## SEO guard (automatic)
+`npm run build` ends with scripts/seo-guard.mjs. It fails the build on: title > 65 chars, description outside 70–160, any price, any phone other than 0302 4001063, '#1'/'best in Pakistan'/'guarantee', fabric brand names, or any mention of Muzzayan/MTE. If it fails, fix the text and rebuild — never weaken the guard.
