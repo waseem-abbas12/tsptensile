@@ -423,7 +423,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Cantilever shade aur 4 pole shade mein kya farq hai?", a: "Cantilever mein column sirf peeche ek taraf hote hain aur aage sab khula rehta hai. 4 pole mein chaaron konon par column hote hain." },
         { q: "How far can a cantilever shade reach?", a: "It depends on the design and site; our engineer confirms the reach after the survey." },
       ],
-      links: [["/double-side-parking-shade", "Double-side parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-porch-shade-lahore", "Car porch shade"]],
+      links: [["/double-side-parking-shade", "Double-side parking shade"], ["/arch-parking-shade", "Arch parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-porch-shade-lahore", "Car porch shade"]],
     },
   },
   {
@@ -455,7 +455,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Bade ilaqe ke liye tensile structure behtar kyun hai?", a: "Kyun ke ye kam steel mein bari jagah dhak leta hai, roshni andar aane deta hai aur sheet roof jitna garam nahi hota." },
         { q: "Do you build mosque and school shades in Lahore?", a: "Yes, including courtyards, assembly areas and walkways." },
       ],
-      links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/school-and-mosque-shades", "School & mosque shades"], ["/sail-shade", "Sail & hyper shades"]],
+      links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/school-and-mosque-shades", "School & mosque shades"], ["/walkway-canopy", "Walkway canopies"], ["/sail-shade", "Sail & hyper shades"]],
     },
   },
   {
@@ -485,7 +485,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       faqs: [
         { q: "Islamabad mein tensile structure ke liye survey kaise hota hai?", a: "0302 4001063 par call ya WhatsApp karein. Engineer site par aa kar naap leta hai aur design batata hai." },
       ],
-      links: [["/tensile-shade-islamabad", "Tensile shade in Islamabad"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"]],
+      links: [["/tensile-shade-islamabad", "Tensile shade in Islamabad"], ["/entrance-canopy", "Entrance canopies"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"]],
     },
   },
   {
@@ -604,7 +604,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Masjid ke sahn ke liye shade kaise design hota hai?", a: "Koshish hoti hai ke safon ke beech column na aayen, is liye wide span design kiya jata hai aur barish ke paani ka nikaas pehle se plan hota hai." },
         { q: "Are your school shades safe for children?", a: "We design with rounded edges, protected posts and secure fixings, and keep the structure clear of play equipment." },
       ],
-      links: [["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"]],
+      links: [["/walkway-canopy", "Walkway canopies"], ["/entrance-canopy", "Entrance canopies"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"]],
     },
   },
   {
@@ -879,7 +879,145 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Umbrella shade aur sail shade mein kya farq hai?", a: "Umbrella shade ek beech wale column par khara hota hai aur kinare khule rehte hain. Sail shade kai posts ya deewaron se khincha hota hai aur us ki shape murri hui hoti hai." },
         { q: "Can umbrella shades be installed on a rooftop?", a: "Often yes, after our engineer checks the slab and the fixing method." },
       ],
-      links: [["/sail-shade", "Sail & hyper shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/tensile-shade-lahore", "Tensile shade in Lahore"]],
+      links: [["/sail-shade", "Sail & hyper shades"], ["/pyramid-and-dome-shades", "Pyramid & dome shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/tensile-shade-lahore", "Tensile shade in Lahore"]],
+    },
+  },
+  {
+    path: "/pyramid-and-dome-shades",
+    title: "Pyramid & Dome Tensile Shades | Gates & Kiosks | TSP Tensile",
+    description:
+      "Pyramid and dome tensile shades for gate entries, guard cabins, kiosks, seating spots and small courtyards in Lahore and Islamabad. Call 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Pyramid & dome shades",
+      h1: "Pyramid & Dome Tensile Shades",
+      lead: "Some spaces are too small for a full parking shade but still need cover: a gate entry, a guard cabin, a ticket kiosk or a seating spot in a garden. A pyramid shade rises to a single peak, while a dome shade curves gently over ribbed arches. Both give a neat, finished look on a small footprint and shed rain in every direction.",
+      image: "/images/project_residential_gate.jpg",
+      sections: [
+        { h2: "Pyramid or dome: which suits you?", items: [
+          "Pyramid: a sharp, symmetrical peak that reads well from the road — good for gate entries and kiosks.",
+          "Dome: softer, rounded lines that sit nicely in lawns, courtyards and play areas.",
+          "Both can be square, hexagonal or round in plan, depending on the space.",
+        ] },
+        { h2: "Common places we cover", items: [
+          "Main gates and guard cabins of houses, societies and factories.",
+          "Ticket counters, food kiosks and small stalls.",
+          "Seating spots in lawns, farmhouses and parks.",
+          "Courtyard centres and fountain areas.",
+        ] },
+        { h2: "Why the shape helps", paras: [
+          "A raised centre means water never sits on the fabric, and the steep slope keeps dust from settling for long. The fabric is pulled tight between the ribs or edge cables, so it stays quiet in wind instead of flapping.",
+          "Because the shades are small, they are often mounted on four posts or on a single frame bolted to an existing slab or wall. Our engineer checks the base before anything is fabricated.",
+        ] },
+        { h2: "Free site survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "Pyramid shade aur dome shade mein kya farq hai?", a: "Pyramid shade ki chhat beech mein ek nok par milti hai, jab ke dome shade gol aur narm curve wali hoti hai. Dono mein barish ka paani har taraf beh jata hai." },
+        { q: "Can a pyramid shade be fitted over an existing gate cabin?", a: "Often yes. Our engineer checks the cabin walls or slab during the free survey and suggests posts or a frame fixing to suit." },
+      ],
+      links: [["/umbrella-shade", "Umbrella shades"], ["/sail-shade", "Sail & hyper shades"], ["/entrance-canopy", "Entrance canopies"], ["/pvc-fabric-shades", "PVC fabric shades"]],
+    },
+  },
+  {
+    path: "/arch-parking-shade",
+    title: "Arch Car Parking Shade | Curved Tensile Shades | TSP Tensile",
+    description:
+      "Arch car parking shades with curved steel frames and tensioned PVC fabric for modern homes, offices and plazas in Lahore, Islamabad and Rawalpindi.",
+    priority: 0.75,
+    page: {
+      eyebrow: "Arch parking shades",
+      h1: "Arch Car Parking Shade",
+      lead: "An arch shade uses curved steel members so the fabric rises in a smooth bow over the cars instead of sitting flat or peaked. The curve suits modern house elevations, glass-fronted offices and plazas, and it gives the fabric a natural shape for tension and rain run-off. It can be built as a single bay, a long row or a double-side layout.",
+      image: "/images/luxury_car_parking.jpg",
+      sections: [
+        { h2: "Why people choose an arch", items: [
+          "A soft, modern line that matches curved balconies, glass and cladding.",
+          "Better headroom in the middle of the bay for SUVs and vans.",
+          "Rain runs to the sides along the curve, so water does not pond.",
+          "Looks tidy in a long row, where flat roofs can look heavy.",
+        ] },
+        { h2: "Layouts", paras: [
+          "Arches can stand on posts at both ends, reach out from one side like a cantilever, or run back to back over two rows of cars. On homes they are often fixed to a boundary wall at one end after our engineer checks the wall.",
+        ] },
+        { h2: "Making the curve right", paras: [
+          "The steel is bent to a planned radius in our workshop so every arch in a row matches. The fabric panels are cut to that curve and tensioned on site, which keeps the surface smooth and free of wrinkles that would hold dust or water.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Arch shade flat shade se behtar kyun hai?", a: "Arch mein fabric ka curve paani ko kinaron par bhej deta hai, beech mein unchai zyada milti hai aur modern ghar ke saath dekhne mein bhi acha lagta hai." },
+        { q: "Can an arch shade cover two rows of cars?", a: "Yes. Arches can be set back to back for double-side parking; the layout is fixed after the site survey." },
+      ],
+      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/car-parking-shades", "Car parking shades"]],
+    },
+  },
+  {
+    path: "/walkway-canopy",
+    title: "Walkway Canopy & Covered Walkways | TSP Tensile",
+    description:
+      "Covered walkway canopies for schools, hospitals, offices and housing societies in Lahore, Islamabad and Rawalpindi. Waterproof PVC fabric. 0302 4001063.",
+    priority: 0.75,
+    page: {
+      eyebrow: "Walkway canopies",
+      h1: "Walkway Canopy & Covered Walkways",
+      lead: "A covered walkway keeps people dry and out of the sun on the short walks they make every day: gate to classroom, car park to hospital ward, office block to canteen. A tensile walkway canopy does this with slim steel posts and a tensioned fabric roof, so the path stays bright and open rather than dark like a tin-roofed corridor.",
+      image: "/images/walkway.jpg",
+      sections: [
+        { h2: "Where covered walkways help most", items: [
+          "Schools and colleges: gate to blocks, and between buildings.",
+          "Hospitals and clinics: drop-off to entrance, and between wards.",
+          "Offices and factories: car park to reception or canteen.",
+          "Housing societies, clubs and mosques: gate to main hall.",
+        ] },
+        { h2: "Design points", items: [
+          "Posts on one side or both sides, depending on path width and traffic.",
+          "Enough height for wheelchairs, stretchers and people with umbrellas.",
+          "A planned slope and gutter line so rain does not pour onto the path edge.",
+          "Joins and bends that follow the path, including around corners.",
+        ] },
+        { h2: "Why tensile fabric", paras: [
+          "Coated PVC fabric is waterproof and blocks harsh sun but lets soft daylight through, so walkways do not need lights in the daytime. It is also quieter than metal sheet in heavy rain, which matters next to classrooms and wards.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "School ke walkway ke liye shade kitna uncha hona chahiye?", a: "Unchai raste ki chaurai aur istemal ke hisaab se rakhi jati hai. Hamara engineer survey ke baad unchai aur column ki jagah tay karta hai." },
+        { q: "Can a walkway canopy turn corners?", a: "Yes. The frame is made in sections that follow the path, including bends and junctions." },
+      ],
+      links: [["/school-and-mosque-shades", "School & mosque shades"], ["/entrance-canopy", "Entrance canopies"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"]],
+    },
+  },
+  {
+    path: "/entrance-canopy",
+    title: "Entrance Canopy & Drop-off Shades | TSP Tensile",
+    description:
+      "Tensile entrance and drop-off canopies for plazas, hotels, hospitals, offices and homes in Lahore, Islamabad and Rawalpindi. Free site survey: 0302 4001063.",
+    priority: 0.75,
+    page: {
+      eyebrow: "Entrance canopies",
+      h1: "Entrance Canopy & Drop-off Shade",
+      lead: "The entrance is the first thing visitors see and the place they wait for a car in the rain. A tensile entrance canopy gives a building a clear, welcoming front and a dry drop-off zone, without the heavy look of a concrete porch. It suits plazas, hotels, hospitals, offices, marriage halls and larger homes.",
+      image: "/images/hero_canopy.jpg",
+      sections: [
+        { h2: "Types of entrance canopy", items: [
+          "Wall-fixed canopy over a door or reception, with no posts in front.",
+          "Drop-off canopy that covers a car lane, so passengers step out dry.",
+          "Free-standing feature canopy in front of a plaza or hotel lobby.",
+          "Gate canopy at the main entry of a society, school or factory.",
+        ] },
+        { h2: "Look and branding", paras: [
+          "The fabric shape — sail, arch, cone or flat panel — is chosen to match the building front. Fabric colour can be matched to the elevation, and the canopy can be lit at night so the entrance stands out from the road.",
+        ] },
+        { h2: "Engineering at the entrance", paras: [
+          "Entrance canopies are often fixed to a building face, so our engineer checks the wall, beam or column before deciding on the fixing. Drop-off canopies are set high enough for vans and planned so rainwater is led away from the doorway.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Plaza ke entrance par canopy deewar se lag sakti hai?", a: "Haan, agar deewar ya beam mazboot ho. Hamara engineer survey mein fixing check karta hai, warna aage posts lagaye jate hain." },
+        { q: "Can a drop-off canopy take vans and coasters?", a: "The height is set for the vehicles you expect; tell us during the survey and the design is made to suit." },
+      ],
+      links: [["/walkway-canopy", "Walkway canopies"], ["/pyramid-and-dome-shades", "Pyramid & dome shades"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"]],
     },
   },
 ];
@@ -898,7 +1036,7 @@ const APP_ROUTES: SeoRoute[] = [
       links: [...CITY_LINKS, ["/car-parking-shades", "Car parking shades"], ["/tensile-shade-lahore", "Tensile shade Lahore"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/contact", "Free site survey"]],
     },
   },
-  { path: "/solutions", title: "Shade Solutions: Parking, Porch, Tensile, Sheds | TSP Tensile", description: "Car parking shades, porch shades, tensile canopies, walkways, pool and sail shades and steel sheds, in waterproof PVC fabric.", priority: 0.8, summary: { h1: "Our Shade Solutions", text: "Car parking shades, porch and garage shades, tensile canopies and walkways, pool and sail shades, school and mosque shades, and steel sheds.", links: [["/car-parking-shades", "Car parking shades"], ["/pvc-fabric-shades", "PVC fabric shades"]] } },
+  { path: "/solutions", title: "Shade Solutions: Parking, Porch, Tensile, Sheds | TSP Tensile", description: "Car parking shades, porch shades, tensile canopies, walkways, pool and sail shades and steel sheds, in waterproof PVC fabric.", priority: 0.8, summary: { h1: "Our Shade Solutions", text: "Car parking shades, porch and garage shades, tensile canopies and walkways, pool and sail shades, school and mosque shades, and steel sheds.", links: [["/car-parking-shades", "Car parking shades"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/walkway-canopy", "Walkway canopies"], ["/entrance-canopy", "Entrance canopies"]] } },
   { path: "/projects", title: "Projects | Car Parking & Tensile Shades | TSP Tensile", description: "Photos of car parking shades, porch shades and tensile structures built by TSP Tensile.", priority: 0.7, summary: { h1: "Projects", text: "A look at car parking shades, porch shades and tensile structures we have built." } },
   { path: "/locations", title: "Areas We Serve: Lahore, Islamabad, Rawalpindi | TSP Tensile", description: "Car parking and tensile shades across Lahore, Islamabad and Rawalpindi, with Karachi projects on request.", priority: 0.7, summary: { h1: "Areas We Serve", text: "Workshops in Lahore (Ferozepur Road) and Islamabad (G-12/4). We serve Lahore, Islamabad and Rawalpindi, and take on Karachi projects on request.", links: [...CITY_LINKS, ["/car-parking-shades-karachi", "Karachi"]] } },
   { path: "/car-parking-shades-lahore", title: "Car Parking Shades in Lahore | TSP Tensile", description:
