@@ -1,0 +1,36 @@
+# TSP Tensile off-page tracker (directories + own-profile publishing)
+
+Rules: same NAP everywhere. No prices, no fake reviews, no "#1"/guarantee claims. Never mention the other company or copy its text. Passwords, email codes and CAPTCHAs are done by Waseem himself.
+
+NAP (copy exactly):
+- Name: TSP Tensile
+- Address: Ferozepur Road, Lahore
+- Phone/WhatsApp: 0302 4001063
+- Website: https://www.tsptensile.com
+- Hours: Open 24 hours
+- Category: Tensile shade / PVC fabric shed contractor
+
+## A. Directories / listings
+
+| # | Site | Status | Next step | Who |
+|---|------|--------|-----------|-----|
+| 1 | Google Business Profile | BLOCKED | listing shows old Ladhkay Bhullar address and no website; it is not in the waseem000094 account. Get owner/manager access, then fix address + add website | Waseem |
+| 2 | Bing Webmaster Tools | DONE (verified, sitemap sent) | - | - |
+| 3 | Bing Places | TODO | import/add listing after GBP is fixed | Claude (browser) |
+| 4 | Brownbook.net | TODO | add listing | Claude (browser) |
+| 5 | Cybo.com | TODO | add listing | Claude (browser) |
+| 6 | Foursquare | TODO | add place | Claude (browser) |
+| 7 | Facebook Page | CHECK | About: NAP + website + 24h | Waseem/Claude |
+| 8 | Pinterest business | TODO | pin project photos to keyword pages | Claude (browser) |
+| 9 | OLX ads | TODO | real photos + keyword titles | Waseem |
+| 10 | Admin password | URGENT | change ADMIN_PASSWORD in Vercel (old one is public in the repo) | Waseem |
+
+## B. Own-profile publishing ("parasite" pages)
+Ready-to-paste articles are in seo/offpage/. Each is unique.
+
+| Platform | File | Status |
+|----------|------|--------|
+| Blogger (blogspot) | offpage/blogger-pvc-fabric-shades-guide.md | READY to post |
+| Tumblr / Medium (2nd account) | offpage/tumblr-tensile-shed-types.md | READY to post |
+| Google Sites | offpage/google-sites-tsp.md | READY to post |
+| Quora answers (4) | offpage/quora-answers.md | READY to post |
