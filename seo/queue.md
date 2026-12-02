@@ -12,10 +12,10 @@
 [x] 2026-12-01 arch car parking shade | /arch-parking-shade | curved look, modern elevations
 [x] 2026-12-01 walkway canopy, covered walkway | /walkway-canopy | schools, hospitals, offices
 [x] 2026-12-01 entrance canopy | /entrance-canopy | plazas, hotels, drop-off
-[ ] restaurant rooftop shade lahore | /rooftop-restaurant-shade-lahore | MM Alam, Gulberg, wind, rain
-[ ] hospital parking shade | /hospital-parking-shade | drop-off, ambulances, walkways
-[ ] showroom car shade | /showroom-car-shade | display bays, look, branding colour
-[ ] motorcycle parking shade | /motorcycle-parking-shade | offices, universities, factories
+[x] 2026-12-02 restaurant rooftop shade lahore | /rooftop-restaurant-shade-lahore | MM Alam, Gulberg, wind, rain
+[x] 2026-12-02 hospital parking shade | /hospital-parking-shade | drop-off, ambulances, walkways
+[x] 2026-12-02 showroom car shade | /showroom-car-shade | display bays, look, branding colour
+[x] 2026-12-02 motorcycle parking shade | /motorcycle-parking-shade | offices, universities, factories
 [ ] factory parking shade | /factory-parking-shade | staff parking, long rows
 [ ] shade net for nursery and poultry | /shade-net-hdpe | HDPE net vs PVC, air flow
 [ ] tensile fabric replacement, shade repair | /tensile-fabric-replacement | when to replace fabric, re-tension
