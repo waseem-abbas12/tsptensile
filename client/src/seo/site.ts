@@ -231,7 +231,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Is PVC fabric the same as tarpaulin?", a: "No. Tensile PVC fabric has a strong woven base and a much thicker, UV-stabilised coating, and it is stretched tight on a frame. Ordinary tarpaulin sags, fades and tears quickly." },
         { q: "Kya PVC fabric mein garmi neeche aati hai?", a: "Halke rang ka coated fabric zyada tar dhoop wapas kar deta hai, is liye sheet ya fiber ke muqable mein neeche kaafi thanda rehta hai." },
       ],
-      links: [["/pvc-fabric-shades", "PVC fabric shades across Pakistan"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/waterproof-car-shade", "Waterproof car roof shade"]],
+      links: [["/pvc-fabric-shades", "PVC fabric shades across Pakistan"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/rooftop-restaurant-shade-lahore", "Rooftop restaurant shade in Lahore"]],
     },
   },
   {
@@ -365,7 +365,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Mera purana shade barish mein tapakta hai, kya karoon?", a: "Aksar wajah fabric ka purana hona, slope na hona ya dheela tension hota hai. Hum survey kar ke batate hain ke sirf fabric badalna kaafi hai ya frame bhi theek karna hoga." },
         { q: "Is a shade net waterproof?", a: "No. Shade net gives shade and air flow but lets rain through. For rain cover you need coated PVC fabric." },
       ],
-      links: [["/car-parking-shades", "Car parking shades"], ["/pvc-fabric-shade-lahore", "PVC fabric shade"], ["/double-side-parking-shade", "Double-side parking shade"]],
+      links: [["/car-parking-shades", "Car parking shades"], ["/pvc-fabric-shade-lahore", "PVC fabric shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/showroom-car-shade", "Showroom car shade"]],
     },
   },
   {
@@ -394,7 +394,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Double side parking shade kahan sab se behtar hai?", a: "Daftaron, plazas, hospitals, schools aur society parking mein, jahan do qataron mein gaariyan khari hoti hain." },
         { q: "Can it be extended later?", a: "Yes. New bays can be added in line with the existing ones." },
       ],
-      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-parking-shades", "Car parking shades"], ["/car-parking-shade-gulberg-lahore", "Car parking shade in Gulberg Lahore"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"]],
+      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-parking-shades", "Car parking shades"], ["/car-parking-shade-gulberg-lahore", "Car parking shade in Gulberg Lahore"], ["/hospital-parking-shade", "Hospital parking shade"]],
     },
   },
   {
@@ -517,7 +517,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Industrial shed ki qeemat kis cheez par depend karti hai?", a: "Span, height, roof ki qisam, darwazon aur foundation par. Survey ke baad likhit quotation di jati hai." },
         { q: "Can an existing shed be extended?", a: "Usually yes, after our engineer checks the existing frame and foundations." },
       ],
-      links: [["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
+      links: [["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/motorcycle-parking-shade", "Motorcycle parking shade"]],
     },
   },
   {
@@ -572,7 +572,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       faqs: [
         { q: "Pool ke upar kaun sa fabric behtar hai?", a: "Halke rang ka coated PVC ya PVDF fabric, aur frame par achi zang-rok coating." },
       ],
-      links: [["/sail-shade", "Sail & hyper shades"], ["/pvc-fabric-shades", "PVC fabric shades"]],
+      links: [["/sail-shade", "Sail & hyper shades"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/rooftop-restaurant-shade-lahore", "Rooftop restaurant shade in Lahore"]],
     },
   },
   {
@@ -604,7 +604,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Masjid ke sahn ke liye shade kaise design hota hai?", a: "Koshish hoti hai ke safon ke beech column na aayen, is liye wide span design kiya jata hai aur barish ke paani ka nikaas pehle se plan hota hai." },
         { q: "Are your school shades safe for children?", a: "We design with rounded edges, protected posts and secure fixings, and keep the structure clear of play equipment." },
       ],
-      links: [["/walkway-canopy", "Walkway canopies"], ["/entrance-canopy", "Entrance canopies"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"]],
+      links: [["/walkway-canopy", "Walkway canopies"], ["/entrance-canopy", "Entrance canopies"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/motorcycle-parking-shade", "Motorcycle parking shade"]],
     },
   },
   {
@@ -1017,7 +1017,156 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Plaza ke entrance par canopy deewar se lag sakti hai?", a: "Haan, agar deewar ya beam mazboot ho. Hamara engineer survey mein fixing check karta hai, warna aage posts lagaye jate hain." },
         { q: "Can a drop-off canopy take vans and coasters?", a: "The height is set for the vehicles you expect; tell us during the survey and the design is made to suit." },
       ],
-      links: [["/walkway-canopy", "Walkway canopies"], ["/pyramid-and-dome-shades", "Pyramid & dome shades"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"]],
+      links: [["/walkway-canopy", "Walkway canopies"], ["/pyramid-and-dome-shades", "Pyramid & dome shades"], ["/hospital-parking-shade", "Hospital parking shade"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"]],
+    },
+  },
+  {
+    path: "/rooftop-restaurant-shade-lahore",
+    title: "Rooftop Restaurant Shade in Lahore | TSP Tensile",
+    description:
+      "Tensile shades for rooftop restaurants and cafés in Lahore: Gulberg, MM Alam Road, DHA. Built for wind and monsoon rain. Free site survey: 0302 4001063.",
+    priority: 0.75,
+    page: {
+      eyebrow: "Rooftop restaurants · Lahore",
+      h1: "Rooftop Restaurant Shade in Lahore",
+      lead: "A rooftop seating area earns money only when guests can sit there. In Lahore that means shade from the afternoon sun in May and June, and cover from sudden monsoon showers in July and August. A tensile fabric roof lets a restaurant on MM Alam Road, in Gulberg or in DHA use its terrace for lunch, dinner and events, while keeping the open-air feel that people go up there for.",
+      image: "/images/project_night_illuminated_canopy.jpg",
+      sections: [
+        { h2: "Why rooftops need a different design", paras: [
+          "Wind is stronger on a roof than at street level, and a loose fabric quickly starts to flap and tear. A rooftop shade is designed with tighter tension, a firm steel frame and fixings planned for the higher wind load. The fabric is shaped with enough slope that rain runs off instead of sitting in the middle.",
+          "Many restaurant roofs were not built to carry extra weight, so our engineer looks at the slab, columns and parapet walls before deciding where the posts and base plates go.",
+        ] },
+        { h2: "Shapes that suit restaurants", items: [
+          "Large sail or hyper shades over the main seating, for a modern skyline look.",
+          "Umbrella-style canopies on single posts that keep tables flexible.",
+          "Wall-fixed canopies along the stair core or kitchen block, with no posts in the dining area.",
+          "Covered pathway from the lift or stairs to the seating, so guests stay dry on arrival.",
+        ] },
+        { h2: "Rain, drainage and night use", paras: [
+          "In the monsoon a fabric roof collects a lot of water in a short time. We plan the low points of the fabric over the existing roof drains, or add a gutter, so water does not fall on guests or the kitchen entrance. Lights can be mounted on the frame, and a white or light fabric glows softly in the evening, which helps the terrace stand out from the road.",
+        ] },
+        { h2: "Working around a running business", paras: [
+          "Steel is cut and welded in our Ferozepur Road workshop, so time on your roof is mostly fixing and tensioning. Installation can be planned for hours when the restaurant is closed.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Rooftop restaurant par shade lagane se chhat par bojh to nahi parega?", a: "Hamara engineer survey mein slab, columns aur parapet check karta hai, phir posts aur base plates wahan rakhe jate hain jahan structure bojh utha sake." },
+        { q: "Will the fabric survive strong wind on a high roof?", a: "The shade is designed for rooftop wind with higher tension and a firm frame. Correct tension is what keeps the fabric from flapping, so we re-check it after installation." },
+        { q: "Baarish ka paani kahan jayega?", a: "Fabric ka dhalaan chhat ki nali ki taraf rakha jata hai, ya gutter lagaya jata hai, taa ke paani mehmanon par na gire." },
+      ],
+      links: [["/sail-shade", "Sail & hyper shades"], ["/umbrella-shade", "Umbrella shades"], ["/car-parking-shade-gulberg-lahore", "Car parking shade in Gulberg Lahore"], ["/tensile-shade-lahore", "Tensile shade in Lahore"]],
+      city: "Lahore",
+    },
+  },
+  {
+    path: "/hospital-parking-shade",
+    title: "Hospital Parking Shade & Drop-off Canopy | TSP Tensile",
+    description:
+      "Parking shades, drop-off canopies and covered walkways for hospitals and clinics in Lahore, Islamabad and Rawalpindi. Free site survey: 0302 4001063.",
+    priority: 0.75,
+    page: {
+      eyebrow: "Hospitals & clinics",
+      h1: "Hospital Parking Shade & Drop-off Canopy",
+      lead: "At a hospital, shade is not about looks first. Patients are helped out of cars, elderly visitors wait for a ride, and ambulances need a clear, covered bay at emergency. A tensile shade over the parking, the drop-off point and the path to the door keeps people out of the sun and rain at the moment they are least able to cope with it.",
+      image: "/images/walkway.jpg",
+      sections: [
+        { h2: "Areas we cover at hospitals", items: [
+          "Patient drop-off and pick-up lane in front of the main entrance.",
+          "Emergency and ambulance bay, with height for the vehicle and a clear turning path.",
+          "Staff and visitor car parking in long rows.",
+          "Covered walkway from parking to OPD, emergency or the pharmacy.",
+          "Waiting areas outside OPD or lab counters where people queue.",
+        ] },
+        { h2: "Planning for patients and ambulances", paras: [
+          "Posts are placed so that they do not block stretchers, wheelchairs or car doors, and the drop-off canopy is set high enough for ambulances and vans. Where the canopy meets the building, the fabric is shaped so rainwater runs away from the doorway and ramps, not onto them.",
+        ] },
+        { h2: "Easy to keep clean", paras: [
+          "PVC coated fabric is smooth and can be washed down, and the optional PVDF top coat helps it resist dust and stay lighter in colour for longer. Steel frames are coated to resist rust, which matters in parking areas that are washed often.",
+        ] },
+        { h2: "Built while the hospital stays open", paras: [
+          "A hospital cannot close its entrance. We fabricate the steel in our workshops and install in phases, so one lane or one row of parking stays open while the next is being fitted.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Hospital ke emergency gate par ambulance ke liye canopy kitni oonchi honi chahiye?", a: "Oonchai aapki ambulance aur gaariyon ke hisaab se rakhi jati hai. Survey mein hamein batayen, design usi ke mutabiq banta hai." },
+        { q: "Can the work be done without closing the entrance?", a: "Yes. Steel is made in our workshop and fitted in phases, so part of the entrance and parking stays in use during installation." },
+      ],
+      links: [["/walkway-canopy", "Walkway canopies"], ["/entrance-canopy", "Entrance canopies"], ["/double-side-parking-shade", "Double-side parking shade"], ["/car-parking-shades", "Car parking shades"]],
+    },
+  },
+  {
+    path: "/showroom-car-shade",
+    title: "Showroom Car Shade for Display Bays | TSP Tensile",
+    description:
+      "Tensile car shades for showrooms and dealers: open display bays, brand colour fabric, no-front-post designs. Lahore, Islamabad, Rawalpindi. Call 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Car showrooms & dealers",
+      h1: "Showroom Car Shade for Display Bays",
+      lead: "Cars parked outside a showroom sell better when the paint shines and the seats are cool to sit in. Hours of direct sun fade paint, crack dashboards and leave a thin layer of dust on every car. A tensile shade over the outdoor display area protects the stock and also works as a sign for the business, because a clean fabric roof is seen from the main road.",
+      image: "/images/luxury_car_parking.jpg",
+      sections: [
+        { h2: "Keep the cars visible", paras: [
+          "A showroom shade should not hide the cars. Cantilever designs carry the fabric from posts at the back, so there are no columns at the front edge and buyers see the whole line of cars from the road. Bay widths are planned so that cars can be moved in and out for test drives without moving the others.",
+        ] },
+        { h2: "Colour and branding", paras: [
+          "Fabric comes in a range of colours, so the shade can follow the showroom's own colours or stay white for a clean look. Steel frames can be painted to match. Lights fixed under the frame keep the display bright in the evening, which is when many families come to see cars.",
+        ] },
+        { h2: "Options for dealers", items: [
+          "Cantilever shade along the road front for the main display line.",
+          "Double-side shade for a deeper yard with cars on both sides of a lane.",
+          "Separate covered bay for delivery handover and photos.",
+          "Shade over service reception or the waiting area outside the workshop.",
+        ] },
+        { h2: "Rain and dust", paras: [
+          "PVC coated fabric is waterproof, so cars stay dry in the monsoon. The PVDF top coat option sheds dust more easily, which helps for showrooms on busy roads.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Showroom ke aage shade lagane se gaariyan road se nazar aayengi?", a: "Ji haan. Cantilever design mein aage koi pole nahi hota, is liye poori line road se saaf nazar aati hai." },
+        { q: "Can the fabric match our brand colour?", a: "Fabric is available in several colours. We show you the options during the survey and pick the closest match to your brand." },
+      ],
+      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/car-parking-shades", "Car parking shades"]],
+    },
+  },
+  {
+    path: "/motorcycle-parking-shade",
+    title: "Motorcycle Parking Shade for Offices & Campuses | TSP Tensile",
+    description:
+      "Bike and motorcycle parking shades for offices, universities, factories and plazas in Lahore, Islamabad and Rawalpindi. Free site survey: 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Motorcycle & bike parking",
+      h1: "Motorcycle Parking Shade",
+      lead: "In most offices, factories and universities, more people arrive on motorcycles than in cars, yet the bike stand is often the last place to get a roof. After a day in the sun, seats are too hot to sit on and fuel tanks and plastic parts fade. A long tensile shade over the motorcycle area is simple to build, uses little ground space and makes a daily difference to staff and students.",
+      image: "/images/project_factory_canopy.jpg",
+      sections: [
+        { h2: "Where motorcycle shades are needed", items: [
+          "Staff bike parking at factories and industrial units.",
+          "Student parking at universities, colleges and schools.",
+          "Office and bank parking in plazas and commercial areas.",
+          "Hospital and market parking where visitors stay for hours.",
+        ] },
+        { h2: "Designed for long rows", paras: [
+          "Bikes park close together, so the shade is usually a long, narrow run. A single line of posts down the middle, or posts along a back wall, leaves the front open so riders can turn in and out easily. The run can be extended later as the number of bikes grows.",
+          "Because motorcycles are low, the roof can sit lower than a car shade, which means less steel and better cover from slanting rain.",
+        ] },
+        { h2: "Rain and wind", paras: [
+          "The fabric is shaped with a steady slope and water is led to one side, away from where riders stand. Correct tension keeps the fabric quiet and tight in wind, which matters on open campuses and factory yards.",
+        ] },
+        { h2: "Survey and planning", paras: [
+          "We measure the space, count the bikes you expect and check where gates and walkways are, then propose a layout that keeps the flow simple at shift start and closing time.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Factory mein 200 motorcycles ke liye shade ban sakta hai?", a: "Ji haan. Lambi line mein shade banaya jata hai aur zaroorat ho to baad mein aage barhaya ja sakta hai. Survey mein jagah aur bikes ki tadaad dekh kar layout diya jata hai." },
+        { q: "Is a motorcycle shade lower than a car shade?", a: "Usually yes. A lower roof needs less steel and gives better cover from slanting rain, while still leaving comfortable head room." },
+      ],
+      links: [["/industrial-shed-lahore", "Industrial sheds in Lahore"], ["/school-and-mosque-shades", "School & mosque shades"], ["/double-side-parking-shade", "Double-side parking shade"], ["/walkway-canopy", "Walkway canopies"]],
     },
   },
 ];
