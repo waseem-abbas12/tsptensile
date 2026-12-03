@@ -1426,8 +1426,28 @@ const APP_ROUTES: SeoRoute[] = [
   { path: "/contact", title: "Contact TSP Tensile | Free Site Survey | 0302 4001063", description: "Call or WhatsApp 0302 4001063 (open 24 hours) for a free site survey in Lahore, Islamabad or Rawalpindi. Workshops: Ferozepur Road and G-12/4.", priority: 0.7, summary: { h1: "Contact TSP Tensile", text: "Call or WhatsApp 0302 4001063 at any time — we are open 24 hours. Tell us your city and area, roughly how many cars or how much space you want to cover, and send a photo of the space if you can. We will book a free site survey, where our engineer measures, checks the wall or ground, and discusses designs and colours, and then send a written quotation. Lahore workshop: Ferozepur Road, Lahore. Islamabad workshop: G-12/4, near Suzuki Stop, Islamabad. We serve Lahore, Islamabad and Rawalpindi, and take on Karachi projects on request." } },
 ];
 
-export const ROUTES: SeoRoute[] = [...APP_ROUTES, ...KEYWORD_ROUTES];
-export const KEYWORD_PAGES = KEYWORD_ROUTES;
+// Phone number in the Google result itself (title / meta description), so a searcher
+// can call before opening the site. Keeps guard limits: title <= 65, description 70-160.
+function withSerpPhone(r: SeoRoute): SeoRoute {
+  let title = r.title;
+  if (!title.includes(SITE.phone) && (title + " | " + SITE.phone).length <= 65) title = `${title} | ${SITE.phone}`;
+  let description = r.description;
+  if (description.indexOf(SITE.phone) < 0 || description.indexOf(SITE.phone) > 60) {
+    // drop a trailing sentence that only carries the phone, then lead with it
+    const base = description.includes(SITE.phone)
+      ? description.replace(/[^.]*\d{4} \d{7}\.?\s*$/, "").trim()
+      : description;
+    let d = `Call ${SITE.phone} (24/7). ${base}`;
+    if (d.length > 160) {
+      const cut = d.slice(0, 157);
+      d = cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:\-–—\s]+$/, "") + "…";
+    }
+    description = d;
+  }
+  return { ...r, title, description };
+}
+export const ROUTES: SeoRoute[] = [...APP_ROUTES, ...KEYWORD_ROUTES].map(withSerpPhone);
+export const KEYWORD_PAGES = ROUTES.filter((r) => r.page);
 export const routeFor = (path: string) => ROUTES.find((r) => r.path === path);
 
 const cityFor = (path: string) => {
