@@ -268,7 +268,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Kya aap sirf fabric bhi dete hain?", a: "Hum mukammal shade banate hain: design, steel frame, fabric aur installation. Sirf fabric ya purane shade ka fabric badalne ke liye bhi call karke pooch lein: 0302 4001063." },
         { q: "Which fabric is best for car parking?", a: "PVC coated tensile fabric in a light colour: it is waterproof, reflects heat and protects paint from UV." },
       ],
-      links: [["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/sail-shade", "Sail & hyper shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/school-and-mosque-shades", "School & mosque shades"]],
+      links: [["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/sail-shade", "Sail & hyper shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/school-and-mosque-shades", "School & mosque shades"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
     },
   },
   {
@@ -302,7 +302,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "5 marla ghar ke porch ke liye kaun sa shade behtar hai?", a: "Wall mounted shade, kyun ke is mein driveway ke beech column nahi aata aur gaari ke darwaze aaram se khulte hain." },
         { q: "Can the porch shade match my house colour?", a: "Yes. We offer white, off-white, beige, grey and other colours; light colours stay coolest." },
       ],
-      links: [["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-johar-town", "Car parking shade in Johar Town"]],
+      links: [["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-johar-town", "Car parking shade in Johar Town"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"]],
     },
   },
   {
@@ -365,7 +365,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Mera purana shade barish mein tapakta hai, kya karoon?", a: "Aksar wajah fabric ka purana hona, slope na hona ya dheela tension hota hai. Hum survey kar ke batate hain ke sirf fabric badalna kaafi hai ya frame bhi theek karna hoga." },
         { q: "Is a shade net waterproof?", a: "No. Shade net gives shade and air flow but lets rain through. For rain cover you need coated PVC fabric." },
       ],
-      links: [["/car-parking-shades", "Car parking shades"], ["/pvc-fabric-shade-lahore", "PVC fabric shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/showroom-car-shade", "Showroom car shade"]],
+      links: [["/car-parking-shades", "Car parking shades"], ["/pvc-fabric-shade-lahore", "PVC fabric shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/showroom-car-shade", "Showroom car shade"], ["/tensile-fabric-replacement", "Tensile fabric replacement & repair"]],
     },
   },
   {
@@ -517,7 +517,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Industrial shed ki qeemat kis cheez par depend karti hai?", a: "Span, height, roof ki qisam, darwazon aur foundation par. Survey ke baad likhit quotation di jati hai." },
         { q: "Can an existing shed be extended?", a: "Usually yes, after our engineer checks the existing frame and foundations." },
       ],
-      links: [["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/motorcycle-parking-shade", "Motorcycle parking shade"]],
+      links: [["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/motorcycle-parking-shade", "Motorcycle parking shade"], ["/factory-parking-shade", "Factory parking shade"]],
     },
   },
   {
@@ -572,7 +572,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       faqs: [
         { q: "Pool ke upar kaun sa fabric behtar hai?", a: "Halke rang ka coated PVC ya PVDF fabric, aur frame par achi zang-rok coating." },
       ],
-      links: [["/sail-shade", "Sail & hyper shades"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/rooftop-restaurant-shade-lahore", "Rooftop restaurant shade in Lahore"]],
+      links: [["/sail-shade", "Sail & hyper shades"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/rooftop-restaurant-shade-lahore", "Rooftop restaurant shade in Lahore"], ["/shade-fabric-colours", "Shade fabric colours"]],
     },
   },
   {
@@ -1166,7 +1166,230 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Factory mein 200 motorcycles ke liye shade ban sakta hai?", a: "Ji haan. Lambi line mein shade banaya jata hai aur zaroorat ho to baad mein aage barhaya ja sakta hai. Survey mein jagah aur bikes ki tadaad dekh kar layout diya jata hai." },
         { q: "Is a motorcycle shade lower than a car shade?", a: "Usually yes. A lower roof needs less steel and gives better cover from slanting rain, while still leaving comfortable head room." },
       ],
-      links: [["/industrial-shed-lahore", "Industrial sheds in Lahore"], ["/school-and-mosque-shades", "School & mosque shades"], ["/double-side-parking-shade", "Double-side parking shade"], ["/walkway-canopy", "Walkway canopies"]],
+      links: [["/industrial-shed-lahore", "Industrial sheds in Lahore"], ["/school-and-mosque-shades", "School & mosque shades"], ["/double-side-parking-shade", "Double-side parking shade"], ["/walkway-canopy", "Walkway canopies"], ["/factory-parking-shade", "Factory parking shade"]],
+    },
+  },
+  {
+    path: "/factory-parking-shade",
+    title: "Factory Parking Shade for Staff Cars & Bikes | TSP Tensile",
+    description:
+      "Long-row tensile parking shades for factory staff cars, bikes and visitor bays in Lahore, Islamabad and Rawalpindi industrial areas. Survey: 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Factory & industrial parking",
+      h1: "Factory Parking Shade",
+      lead: "At a factory, staff park in the morning and come back to their cars and bikes after an eight or twelve hour shift in full sun. A covered staff parking area is one of the cheapest ways to show workers they are looked after, and it protects visitor and management cars too. We plan factory parking shades as long, simple rows that fit around gates, loading bays and truck routes without blocking them.",
+      image: "/images/project_industrial_warehouse.jpg",
+      sections: [
+        { h2: "Planning around the factory yard", items: [
+          "Keep truck turning circles, loading docks and fire routes completely clear.",
+          "Put staff parking near the gate so shift changes do not cross the production area.",
+          "Separate rows for cars, motorcycles and visitor bays, each at the right height.",
+          "Leave room to add more bays later as staff numbers grow.",
+        ] },
+        { h2: "Long rows, fewer posts", paras: [
+          "A double-side layout with one line of posts down the middle covers two rows of cars at once, so the yard stays open and easy to sweep. Where parking runs along a boundary wall, a cantilever row with posts at the back leaves the front completely free for vehicles to swing in.",
+        ] },
+        { h2: "Built for dust and heavy use", paras: [
+          "Industrial estates are dusty, so we suggest light, easy-to-clean fabric and a slope steep enough for rain to wash the surface. Frames are primed and painted against rust, and footings are sized for the open, windy ground common around industrial areas on the edges of Lahore and Islamabad.",
+        ] },
+        { h2: "Working without stopping production", paras: [
+          "Frames are fabricated in our own workshop and brought to site ready to erect, so the work in your yard is short and can be scheduled around shifts or weekly off days.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Can you work while the factory is running?", a: "Yes. Most fabrication happens in our workshop. On site we fence off the work area and can plan the noisy and lifting work around shift timings or holidays." },
+        { q: "Factory ki parking mein trucks ka rasta band to nahi hoga?", a: "Nahi. Survey mein trucks ke morne ki jagah, loading bay aur gate naap kar layout banaya jata hai, aur posts sirf wahan lagte hain jahan rasta khula rahe." },
+      ],
+      links: [["/industrial-shed-lahore", "Industrial sheds in Lahore"], ["/double-side-parking-shade", "Double-side parking shade"], ["/motorcycle-parking-shade", "Motorcycle parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"]],
+    },
+  },
+  {
+    path: "/shade-net-hdpe",
+    title: "HDPE Shade Net vs PVC Fabric for Nursery & Poultry | TSP Tensile",
+    description:
+      "Shade net or PVC tensile fabric for nurseries, poultry and farm sheds? How HDPE net and coated fabric differ on airflow, rain and life. Advice: 0302 4001063.",
+    priority: 0.6,
+    page: {
+      eyebrow: "Nursery, poultry & farm shade",
+      h1: "Shade Net vs PVC Fabric for Nursery and Poultry",
+      lead: "Plant nurseries, poultry farms and cattle sheds often ask us for a shade, but the right cover is not always the same as for a car. Knitted HDPE shade net lets air and some light through, which plants and birds may need. PVC coated tensile fabric blocks rain and nearly all direct sun. This page explains the difference so you can choose honestly before spending money on either.",
+      image: "/images/project_factory_canopy.jpg",
+      sections: [
+        { h2: "What shade net does well", items: [
+          "Lets air move freely, so heat does not build up under the cover.",
+          "Passes filtered light, which many nursery plants need to grow.",
+          "Is light, so it needs a lighter frame than solid fabric.",
+          "Does not stop rain; water falls through the net.",
+        ] },
+        { h2: "What PVC tensile fabric does well", items: [
+          "Keeps out rain completely and sheds it to a chosen side.",
+          "Reflects most of the sun, keeping the ground and anything under it cooler.",
+          "Lasts far longer when correctly tensioned, about 20 years with basic care.",
+          "Needs a properly engineered steel frame because it catches more wind.",
+        ] },
+        { h2: "Which one for your farm or nursery", paras: [
+          "For seedlings and plants that need light and air, net is usually the better match. For feed stores, sale counters, vehicle and machinery cover, worker rest areas and anything that must stay dry, coated fabric is the stronger choice. Many farms use both: net over growing beds and a fabric shade over the areas people and stock use.",
+        ] },
+        { h2: "Our part", paras: [
+          "Our own work is PVC coated tensile fabric on steel frames made in our workshops in Lahore and Islamabad. At the free site survey Engr. Shaukat Rauf will tell you plainly where fabric makes sense on your site and where net would serve you better.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Nursery ke liye net behtar hai ya PVC fabric?", a: "Jin paudon ko roshni aur hawa chahiye un ke liye net aam tor par behtar hai. Jo jagah barish se bilkul sookhi rakhni ho, jaise store ya counter, wahan PVC fabric shade behtar rehta hai." },
+        { q: "Does shade net stop rain?", a: "No. Shade net is a knitted mesh, so rain passes through it. If an area must stay dry, it needs a coated fabric or another solid roof." },
+      ],
+      links: [["/pvc-fabric-shades", "PVC fabric shades"], ["/industrial-shed-lahore", "Industrial sheds in Lahore"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
+    },
+  },
+  {
+    path: "/tensile-fabric-replacement",
+    title: "Tensile Fabric Replacement & Shade Repair | TSP Tensile",
+    description:
+      "Old shade sagging, torn or holding water? When to re-tension, repair or replace tensile fabric on an existing frame in Lahore and Islamabad. 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Repair, re-tension & replacement",
+      h1: "Tensile Fabric Replacement and Shade Repair",
+      lead: "Many car shades in Lahore and Islamabad were put up years ago and now sag, flap in the wind or hold pools of rain water. Often the steel frame is still sound and only the fabric needs attention. Before you pull everything down, it is worth having the shade checked: a loose fabric can sometimes be re-tensioned, a small tear repaired, and a worn-out cover replaced on the same frame.",
+      image: "/images/detail_structure.jpg",
+      sections: [
+        { h2: "Signs your shade needs attention", items: [
+          "Water collects in a dip instead of running off after rain.",
+          "The fabric flaps or drums loudly in wind.",
+          "Tears near corners, edges or fixing points.",
+          "The coating has gone chalky, cracked or stiff, and light shows through.",
+          "Rust at the base of posts, joints or fixing plates.",
+        ] },
+        { h2: "Re-tension, repair or replace", paras: [
+          "If the fabric is in good condition but loose, re-tensioning the corners and edge cables can bring back a tight, rain-shedding shape. A small, clean tear away from the edges may be repairable. When the coating is worn out, the fabric is badly stretched or tears are spreading, a new fabric made to fit the frame is the lasting fix.",
+        ] },
+        { h2: "Checking the frame first", paras: [
+          "New fabric pulls hard on the steel, so our engineer first checks the posts, welds, base plates and footings. Surface rust can be cleaned and repainted; a weak post or cracked weld is fixed before any new fabric goes on. If the frame is not worth saving, we will say so plainly.",
+        ] },
+        { h2: "Book an inspection", paras: [
+          "Send a photo of the shade on WhatsApp so we can give you an early idea, then we visit to measure and confirm.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Purane frame par naya fabric lag sakta hai?", a: "Aksar haan, agar frame mazboot ho. Pehle posts, welding aur foundation check ki jati hai, zaroorat ho to marammat hoti hai, phir frame ke naap se naya fabric banaya jata hai." },
+        { q: "Why does water collect on my shade?", a: "Usually the fabric has lost tension or the slope is too flat. Re-tensioning can fix a loose fabric; if the shape itself is too flat, the fabric pattern or frame may need changing." },
+        { q: "Do you repair shades you did not build?", a: "We can inspect them. After checking the frame and fabric we tell you whether re-tensioning, repair or replacement makes sense, and give a written quotation." },
+      ],
+      links: [["/waterproof-car-shade", "Waterproof car roof shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"]],
+    },
+  },
+  {
+    path: "/tensile-vs-fiberglass-shade",
+    title: "Tensile Shade vs Fiberglass Shade: Which Is Better? | TSP Tensile",
+    description:
+      "Tensile fabric or fiberglass sheet for your car porch? An honest comparison of heat, rain noise, look, upkeep and life for homes in Pakistan. 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Comparison guide",
+      h1: "Tensile Shade vs Fiberglass Shade",
+      lead: "Fiberglass sheet shades have been common on Pakistani car porches for years, and many owners now ask whether a tensile fabric shade is worth the switch. Both keep rain off a car, but they behave very differently in the June heat, in a monsoon downpour and after ten summers of sun. Here is a straight comparison, so you can decide what suits your house and how long you plan to keep the shade.",
+      image: "/images/project_residence_porch.jpg",
+      sections: [
+        { h2: "Heat under the shade", paras: [
+          "Light-coloured PVC tensile fabric reflects most of the sun and lets warm air escape at the edges, so the space under it stays noticeably cooler. Translucent fiberglass sheets let more light and heat through, and the area under a flat sheet roof can feel like an oven by afternoon.",
+        ] },
+        { h2: "Rain, hail and noise", paras: [
+          "A tensioned fabric is curved, so water runs off to one side and hail tends to bounce. Rain on fabric is quiet. Rigid sheets are noisy in heavy rain and hail, and flat sheet roofs can leak at overlaps and screw holes as they age.",
+        ] },
+        { h2: "Look and shape", paras: [
+          "Fabric can be shaped into cantilever, arch, sail or pyramid forms with no front posts, which suits modern elevations. Sheet shades are usually flat or simply sloped on a box frame.",
+        ] },
+        { h2: "Upkeep and life", items: [
+          "Tensile fabric: about 20 years with correct tension and basic care; occasional washing.",
+          "Fiberglass sheets: tend to yellow, turn brittle and crack with years of strong sun, and screws loosen.",
+          "Both need a rust-protected steel frame and sound footings.",
+        ] },
+        { h2: "Get advice for your porch", paras: [
+          "If you already have a sheet shade, we can check whether the frame can be reused or needs to change for a fabric cover.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Fiberglass shade behtar hai ya tensile shade?", a: "Garmi, barish ki awaz aur lambi umar ke hisaab se tensile fabric shade aam tor par behtar rehta hai. Fiberglass sheet dhoop mein waqt ke saath peeli aur kamzor ho sakti hai." },
+        { q: "Can my old fiberglass frame be used for fabric?", a: "Sometimes. Fabric pulls on the frame in a different way, so our engineer has to check the posts and footings before saying yes." },
+      ],
+      links: [["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/tensile-fabric-replacement", "Tensile fabric replacement"]],
+    },
+  },
+  {
+    path: "/pvc-vs-pvdf-fabric",
+    title: "PVC vs PVDF Tensile Fabric: What Is the Difference? | TSP Tensile",
+    description:
+      "PVC coated vs PVDF top-coated tensile fabric explained: dust, whiteness, cleaning and where each suits shades in Lahore, Islamabad and Rawalpindi.",
+    priority: 0.65,
+    page: {
+      eyebrow: "Fabric guide",
+      h1: "PVC vs PVDF Tensile Fabric",
+      lead: "When you ask for a quotation you may hear two names: PVC fabric and PVDF fabric. Both are the same kind of strong polyester base cloth coated with PVC; the difference is the thin top coat on the surface. That top coat decides how quickly dust sticks, how white the shade stays and how easy it is to clean. Here is what the choice means in plain words for a shade in Pakistan.",
+      image: "/images/detail.jpg",
+      sections: [
+        { h2: "Standard PVC coated fabric", paras: [
+          "Our standard fabric is international grade PVC coated tensile fabric: waterproof, heat proof and UV-protected. It suits most car parking, porch and walkway shades and lasts about 20 years with correct tension and basic care.",
+        ] },
+        { h2: "What a PVDF top coat adds", items: [
+          "A smoother, harder surface that dust and smog stick to less.",
+          "Rain washes the surface cleaner on its own.",
+          "White and light colours stay brighter for longer.",
+          "Easier cleaning when a wash is needed.",
+        ] },
+        { h2: "When PVDF is worth it", paras: [
+          "PVDF top-coated fabric makes most sense where the shade is in full view and must keep looking fresh: plaza and hotel entrances, showrooms, school frontages, or homes near busy roads and dusty construction. For a back-yard or factory shade, standard PVC fabric usually does the job well.",
+        ] },
+        { h2: "Ask at the survey", paras: [
+          "We show both fabric options at the free site survey and write the chosen fabric clearly into your quotation.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "PVDF fabric zyada der safaid rehta hai?", a: "Ji haan, PVDF top coat ki wajah se mitti kam chipakti hai aur barish se surface saaf ho jata hai, is liye safaid ya halka rang zyada der tak saaf nazar aata hai." },
+        { q: "Is PVDF fabric more waterproof than PVC?", a: "Both are fully waterproof. The PVDF top coat mainly helps with dirt resistance, cleaning and keeping the colour bright." },
+      ],
+      links: [["/pvc-fabric-shades", "PVC fabric shades"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/shade-fabric-colours", "Shade fabric colours"], ["/tensile-fabric-replacement", "Tensile fabric replacement"]],
+    },
+  },
+  {
+    path: "/shade-fabric-colours",
+    title: "Shade Fabric Colours: Heat, Dust & House Elevation | TSP Tensile",
+    description:
+      "How to choose a tensile shade colour: which colours stay coolest, which hide dust, and how to match your house elevation in Lahore or Islamabad.",
+    priority: 0.6,
+    page: {
+      eyebrow: "Colour guide",
+      h1: "Choosing a Shade Fabric Colour",
+      lead: "The colour of a shade is not only about looks. In a Lahore summer it changes how hot the car and porch feel underneath, how quickly the fabric shows dust, and whether the shade looks like part of the house or an add-on. Most customers decide colour in a few minutes at the survey, but a little thought beforehand gives a result you will be happy with for many years.",
+      image: "/images/project_villa_driveway.jpg",
+      sections: [
+        { h2: "Colour and heat", paras: [
+          "Light colours such as white, off-white, beige and light grey reflect the most sun and keep the space below cooler. Dark colours absorb more heat and make the fabric itself warmer, though they still give good shade. For car parking in Lahore, Rawalpindi or Islamabad summers, a light colour is the cooler choice.",
+        ] },
+        { h2: "Colour and dust", paras: [
+          "Pure white looks crisp but shows dust and smog marks sooner. Beige, sand and light grey hide everyday dust better while staying cool. A PVDF top-coated fabric also helps light colours stay cleaner.",
+        ] },
+        { h2: "Matching the house", items: [
+          "Pick up one colour already on the elevation: window frames, stone cladding or gate.",
+          "Grey and charcoal suit modern houses with glass and dark frames.",
+          "Beige and sand blend with brick, stone and traditional elevations.",
+          "Offices and showrooms can use a brand colour on a small canopy, with a light colour over parking.",
+        ] },
+        { h2: "See samples at your site", paras: [
+          "Colours look different in strong daylight, so we bring fabric samples to the free site survey and you choose standing in front of your own house.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Garmi mein kaun sa rang sab se thanda rehta hai?", a: "Safaid, off-white, beige aur halka grey dhoop ko sab se zyada wapas karte hain, is liye neeche jagah thandi rehti hai." },
+        { q: "Can I get a dark colour for my car shade?", a: "Yes. Dark colours still shade the car well, but the fabric gets warmer. Many people use a darker frame with a lighter fabric to get a modern look and a cooler shade." },
+      ],
+      links: [["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/showroom-car-shade", "Showroom car shade"], ["/pvc-fabric-shades", "PVC fabric shades"]],
     },
   },
 ];
