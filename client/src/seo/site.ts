@@ -1518,11 +1518,13 @@ export function bodyHtml(route: SeoRoute) {
     ["/tensile-shade-lahore", "Tensile shade Lahore"], ["/tensile-shade-islamabad", "Tensile shade Islamabad"], ["/industrial-shed-lahore", "Industrial shed Lahore"],
     ["/process", "Our process"], ["/engineering", "Engineering"], ["/about", "About TSP Tensile"], ["/about/ceo", "Engr. Shaukat Rauf"], ["/faq", "FAQs"],
   ] as [string, string][]).map(link).join("")}</ul></footer>`;
+  const cta = route.path === "/contact" ? "" : `<section aria-label="Call TSP Tensile"><h2>Want a shade that fits your space? Call us now.</h2><p>Free site visit and written quotation. Open 24 hours. Structural warranty up to 15 years.</p><p><a href="tel:${SITE.phoneIntl}">Call now: ${SITE.phone}</a> · <a href="https://wa.me/${SITE.whatsapp}">WhatsApp for a quotation</a> · <a href="/contact">Book a free site visit</a></p></section>`;
+  const footerWithCta = cta + footer;
   if (route.page) {
     const p = route.page;
     const secs = p.sections.map((s) => `<h2>${esc(s.h2)}</h2>${(s.paras || []).map((x) => `<p>${esc(x)}</p>`).join("")}${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}`).join("");
     const faqs = p.faqs.length ? `<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}` : "";
-    return `${nav}<main><p>${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lead)}</p>${secs}${faqs}<h2>Related</h2><ul>${p.links.map(link).join("")}</ul></main>${footer}`;
+    return `${nav}<main><p>${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lead)}</p>${secs}${faqs}<h2>Related</h2><ul>${p.links.map(link).join("")}</ul></main>${footerWithCta}`;
   }
   const city = cityFor(route.path);
   if (city) {
@@ -1533,11 +1535,11 @@ export function bodyHtml(route: SeoRoute) {
       `<h2>Areas we serve in ${esc(city.name)}</h2><ul>${city.serviceAreas.map(li).join("")}</ul>` +
       `<h2>Which fabric is right for your shade?</h2><ul>${city.pricingGuide.map((f) => `<li><strong>${esc(f.material)}</strong> — ${esc(f.durability)}. Best for: ${esc(f.bestFor)}.</li>`).join("")}</ul>` +
       `<h2>Frequently asked questions</h2>${city.faqs.map((f) => `<h3>${esc(f.question)}</h3><p>${esc(f.answer)}</p>`).join("")}` +
-      `<p>${esc(CALL)}</p>${route.summary?.links ? `<ul>${route.summary.links.map(link).join("")}</ul>` : ""}</main>${footer}`;
+      `<p>${esc(CALL)}</p>${route.summary?.links ? `<ul>${route.summary.links.map(link).join("")}</ul>` : ""}</main>${footerWithCta}`;
   }
   const s = route.summary;
-  if (!s) return nav + footer;
-  return `${nav}<main><h1>${esc(s.h1)}</h1><p>${esc(s.text)}</p>${s.links ? `<ul>${s.links.map(link).join("")}</ul>` : ""}</main>${footer}`;
+  if (!s) return nav + footerWithCta;
+  return `${nav}<main><h1>${esc(s.h1)}</h1><p>${esc(s.text)}</p>${s.links ? `<ul>${s.links.map(link).join("")}</ul>` : ""}</main>${footerWithCta}`;
 }
 
 export function sitemapXml(today: string) {

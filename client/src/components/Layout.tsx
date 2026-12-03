@@ -1,13 +1,15 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation } from "wouter";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowUpRight, Menu, X, MessageCircle, Smartphone, Download, Calculator, Home, Layers } from "lucide-react";
+import { ArrowUpRight, Menu, X, MessageCircle, Smartphone, Download, Calculator, Home, Layers, Phone } from "lucide-react";
 import { ScrollProgress } from "@/components/ScrollProgress";
 import { QuotePanel } from "@/components/QuotePanel";
 import { AiAssistant } from "@/components/AiAssistant";
 import { SocialIconsRow, FloatingWhatsAppButton } from "@/components/SocialIcons";
 import { useContent } from "@/contexts/ContentContext";
 import { DownloadAppModal } from "@/components/DownloadAppModal";
+import { CallCtaBand } from "@/components/CallCtaBand";
+import { routeFor } from "@/seo/site";
 
 function BrandMark({ className }: { className?: string }) {
   return (
@@ -313,6 +315,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
       {/* ── Page content ── */}
       <main>{children}</main>
 
+      {/* ── Hard call-to-action on every page except /contact ── */}
+      {location !== "/contact" && <CallCtaBand topic={routeFor(location)?.page?.h1 ?? routeFor(location)?.summary?.h1} />}
+
       {/* ── Footer ── */}
       <footer className="site-footer">
         <div className="container footer-grid">
@@ -424,10 +429,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Layers size={18} />
             <span>Projects</span>
           </Link>
-          <button type="button" onClick={() => setAppModalOpen(true)}>
-            <Smartphone size={18} style={{ color: "#F59E0B" }} />
-            <span style={{ color: "#F59E0B" }}>App</span>
-          </button>
+          <a href="tel:+923024001063" className="mbar-call">
+            <Phone size={18} />
+            <span>Call now</span>
+          </a>
           <a
             href={`https://wa.me/${whatsappRaw}?text=Hello%20TSP%20Tensile,%20I'd%20like%20to%20inquire%20about%20a%20tensile%20structure.`}
             target="_blank"
