@@ -1,6 +1,7 @@
 import { createRoot } from "react-dom/client";
 import App from "./App";
 import "./index.css";
+import { initAnalytics } from "./lib/analytics";
 
 // Register Service Worker for PWA Mobile App Support
 if (typeof window !== "undefined" && "serviceWorker" in navigator) {
@@ -12,3 +13,5 @@ if (typeof window !== "undefined" && "serviceWorker" in navigator) {
 }
 
 createRoot(document.getElementById("root")!).render(<App />);
+
+initAnalytics();
