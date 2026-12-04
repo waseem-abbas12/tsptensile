@@ -358,6 +358,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Link href="/factory-parking-shade">Factory Parking Shade</Link>
             <Link href="/tensile-fabric-replacement">Shade Fabric Replacement</Link>
             <Link href="/tensile-vs-fiberglass-shade">Tensile vs Fiberglass Shade</Link>
+            <Link href="/marquee-tensile-shade">Marquee &amp; Shadi Hall Canopy</Link>
+            <Link href="/monsoon-waterproof-shade">Monsoon Waterproof Shade</Link>
+            <Link href="/tensile-shade-cost-factors">What Changes Shade Cost</Link>
             <Link href="/projects">View Projects ↗</Link>
           </div>
           <div>
@@ -371,8 +374,11 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Link href="/car-parking-shades-islamabad">Car Parking Shades Islamabad</Link>
             <Link href="/tensile-shade-islamabad">Tensile Shade Islamabad</Link>
             <Link href="/tensile-structure-islamabad">Tensile Structures Islamabad</Link>
+            <Link href="/car-porch-shade-islamabad">Car Porch Shade Islamabad</Link>
+            <Link href="/hail-proof-shade-islamabad">Hail Proof Shade Islamabad</Link>
             <Link href="/car-parking-shades-rawalpindi">Car Parking Shades Rawalpindi</Link>
             <Link href="/tensile-shade-rawalpindi">Tensile Shade Rawalpindi</Link>
+            <Link href="/car-porch-shade-rawalpindi">Car Porch Shade Rawalpindi</Link>
             <Link href="/car-parking-shades-karachi">Karachi (on request)</Link>
             <Link href="/locations" style={{ color: "var(--accent)", fontWeight: 600 }}>All Cities & Site Survey ↗</Link>
           </div>
