@@ -1,4 +1,6 @@
 # TSP content queue (top = next). Mark done as [x] YYYY-MM-DD.
+- [ ] (research 2026-12-04) TOP PRIORITY REFRESH of the page that ranks for 'tensile shade' (880 searches/month in Pakistan, low difficulty): answer 'what is a tensile shade' in the first 2 sentences, add sections on shapes, fabric grades (PVC vs PVDF vs HDPE net), where it is used, how it is installed, lifespan and care, plus 4 FAQs (one Roman Urdu); exact phrase 'Tensile Shade' in H1 and title. Competitor apextensileshade.com ranks #1 mainly on brand-name match.
+- [ ] (research 2026-12-04) REFRESH /car-parking-shades: add buyer wording 'car parking shed' (170/mo) in lead, an H2 and an FAQ.
 # Format: [ ] keyword(s) | path | angle
 [x] 2026-11-30 car parking shade dha lahore | /car-parking-shade-dha-lahore | DHA phases, porch rules, wide driveways, cantilever look
 [x] 2026-11-30 car parking shade bahria town lahore | /car-parking-shade-bahria-town-lahore | Bahria rules, sectors, villas vs homes
