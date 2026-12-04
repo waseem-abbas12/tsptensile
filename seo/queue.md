@@ -22,13 +22,13 @@
 [x] 2026-12-03 tensile shade vs fiberglass shade | /tensile-vs-fiberglass-shade | heat, look, life, rain
 [x] 2026-12-03 pvc vs pvdf fabric | /pvc-vs-pvdf-fabric | top coat, dust, whiteness
 [x] 2026-12-03 shade colours | /shade-fabric-colours | heat and elevation matching
-[ ] hail proof shade islamabad | /hail-proof-shade-islamabad | slope, tension
-[ ] monsoon waterproof shade lahore | /monsoon-waterproof-shade | ponding, gutters, slope
-[ ] marquee tensile shade, shadi hall canopy | /marquee-tensile-shade | event areas, GT Road venues
-[ ] petrol pump canopy | /petrol-pump-canopy | confirm service with owner first
-[ ] car porch shade islamabad | /car-porch-shade-islamabad | sector houses, wall checks
-[ ] car porch shade rawalpindi | /car-porch-shade-rawalpindi | narrow driveways
-[ ] tensile shade price factors (no prices) | /tensile-shade-cost-factors | what changes the quotation
+[x] 2026-12-04 hail proof shade islamabad | /hail-proof-shade-islamabad | slope, tension
+[x] 2026-12-04 monsoon waterproof shade lahore | /monsoon-waterproof-shade | ponding, gutters, slope
+[x] 2026-12-04 marquee tensile shade, shadi hall canopy | /marquee-tensile-shade | event areas, GT Road venues
+[ ] petrol pump canopy | /petrol-pump-canopy | confirm service with owner first (skipped 2026-12-04: waiting for owner confirmation)
+[x] 2026-12-04 car porch shade islamabad | /car-porch-shade-islamabad | sector houses, wall checks
+[x] 2026-12-04 car porch shade rawalpindi | /car-porch-shade-rawalpindi | narrow driveways
+[x] 2026-12-04 tensile shade price factors (no prices) | /tensile-shade-cost-factors | what changes the quotation
 [ ] کار پارکنگ شیڈ لاہور (Urdu page) | /car-parking-shade-lahore-urdu | Urdu RTL, plain language
 [ ] car parking shade model town lahore | /car-parking-shade-model-town-lahore | older big houses, wide lawns, tree cover
 [ ] car parking shade wapda town lahore | /car-parking-shade-wapda-town | 10 marla–1 kanal, front porch, street parking
