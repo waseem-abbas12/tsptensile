@@ -8,7 +8,7 @@
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const env = (import.meta as any).env ?? {};
-const GTAG_IDS: string[] = String(env.VITE_GTAG_IDS ?? '').split(',').map((s: string) => s.trim()).filter(Boolean);
+const GTAG_IDS: string[] = String(env.VITE_GTAG_IDS || 'G-L5L8JQVT4P').split(',').map((s: string) => s.trim()).filter(Boolean);
 const CALL_SEND_TO: string = env.VITE_GADS_CALL_SEND_TO ?? '';
 const FORM_SEND_TO: string = env.VITE_GADS_FORM_SEND_TO ?? '';
 const PIXEL_ID: string = env.VITE_META_PIXEL_ID ?? '';
