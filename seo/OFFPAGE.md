@@ -24,6 +24,12 @@ NAP (copy exactly):
 | 8 | Pinterest business | TODO | pin project photos to keyword pages | Claude (browser) |
 | 9 | OLX ads | TODO | real photos + keyword titles | Waseem |
 | 10 | Admin password | URGENT | change ADMIN_PASSWORD in Vercel (old one is public in the repo) | Waseem |
+| 11 | LocalePak (localepak.com) | TODO | free Pakistan directory, Lahore listing | Claude (browser) |
+| 12 | EzKarobar | TODO | free Pakistan listing | Claude (browser) |
+| 13 | Expat.com pro listing | TODO | free simple listing | Claude (browser) |
+| 14 | Clutch | TODO | free company profile | Claude (browser) |
+| 15 | Hotfrog Pakistan | TODO | free listing | Claude (browser) |
+| 16 | Blogger tsptensile-lahore | LIVE | 1 original article/day (daily task) | auto |
 
 ## B. Own-profile publishing ("parasite" pages)
 Ready-to-paste articles are in seo/offpage/. Each is unique.
