@@ -364,6 +364,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Link href="/two-car-parking-shade">2 &amp; 3 Car Parking Shade</Link>
             <Link href="/farmhouse-parking-shade">Farmhouse Parking Shade</Link>
             <Link href="/padel-court-shade">Padel Court Shade</Link>
+            <Link href="/shade-selector">Which Shade Do I Need?</Link>
             <Link href="/projects">View Projects ↗</Link>
           </div>
           <div>

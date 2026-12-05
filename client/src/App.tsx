@@ -39,6 +39,7 @@ const LocationsPage = lazy(() => import("./pages/Locations"));
 import LocationCityPage from "./pages/LocationCity";
 const FaqPage = lazy(() => import("./pages/FAQ"));
 const ContactPage = lazy(() => import("./pages/Contact"));
+import ShadeSelectorPage from "./pages/ShadeSelector";
 const AdminPage = lazy(() => import("./pages/Admin"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 import KeywordPage from "./pages/KeywordPage";
@@ -83,6 +84,7 @@ export default function App() {
                       <Route path="/about/ceo" component={CeoPage} />
                       <Route path="/faq" component={FaqPage} />
                       <Route path="/contact" component={ContactPage} />
+                      <Route path="/shade-selector" component={ShadeSelectorPage} />
                       {KEYWORD_PAGES.map((r) => (
                         <Route key={r.path} path={r.path}>{() => <KeywordPage route={r} />}</Route>
                       ))}
