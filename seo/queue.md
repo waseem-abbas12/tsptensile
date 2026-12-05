@@ -1,10 +1,10 @@
 # TSP content queue (top = next). Mark done as [x] YYYY-MM-DD.
-- [ ] (research 2026-12-05) /tensile-shade-lahore (seo/site.ts): expand from ~350 to ~900 words. Add H2s on shapes used in Lahore (cantilever, pyramid, sail, umbrella; link the existing pages), fabric choice for Lahore heat, smog and monsoon, and survey-to-install steps from the Ferozepur Road workshop; add 2-4 real Lahore project photos already in /images with true captions; add 3 FAQs (one Roman Urdu). No prices. Target 'tensile shade lahore' (avg pos 9.6).
+- [x] 2026-12-05 (research 2026-12-05) /tensile-shade-lahore (seo/site.ts): expand from ~350 to ~900 words. Add H2s on shapes used in Lahore (cantilever, pyramid, sail, umbrella; link the existing pages), fabric choice for Lahore heat, smog and monsoon, and survey-to-install steps from the Ferozepur Road workshop; add 2-4 real Lahore project photos already in /images with true captions; add 3 FAQs (one Roman Urdu). No prices. Target 'tensile shade lahore' (avg pos 9.6).
 - [ ] (research 2026-12-05) /car-parking-shades-islamabad (data/locationsData.ts): add an Islamabad-only section with real Islamabad/Rawalpindi job photos (true captions only), hail and wind design notes linking /hail-proof-shade-islamabad, /car-parking-shade-dha-islamabad, /car-parking-shade-bahria-town-islamabad and /car-parking-shade-g-sectors-islamabad; add 2 Islamabad-specific FAQs (CDA/society approval, survey time from G-12/4). Target 'car parking shades islamabad' (not in top 10).
 - [ ] (research 2026-12-05) /industrial-shed-lahore (seo/site.ts): expand from ~250 to ~800 words: span and eave-height choices, plain sheet vs insulated panel roof for Lahore summers, steps and timeline, extending an existing shed; real warehouse photos with true captions; grow FAQs from 2 to 5. No prices. Target 'industrial shed lahore' (#6 today).
 - [ ] (research 2026-12-05) Home page: add one contextual internal link with anchor 'tensile shade in Lahore' to /tensile-shade-lahore.
-- [ ] (research 2026-12-04) TOP PRIORITY REFRESH of the page that ranks for 'tensile shade' (880 searches/month in Pakistan, low difficulty): answer 'what is a tensile shade' in the first 2 sentences, add sections on shapes, fabric grades (PVC vs PVDF vs HDPE net), where it is used, how it is installed, lifespan and care, plus 4 FAQs (one Roman Urdu); exact phrase 'Tensile Shade' in H1 and title. Competitor apextensileshade.com ranks #1 mainly on brand-name match.
-- [ ] (research 2026-12-04) REFRESH /car-parking-shades: add buyer wording 'car parking shed' (170/mo) in lead, an H2 and an FAQ.
+- [x] 2026-12-05 (research 2026-12-04) TOP PRIORITY REFRESH of the page that ranks for 'tensile shade' (880 searches/month in Pakistan, low difficulty): answer 'what is a tensile shade' in the first 2 sentences, add sections on shapes, fabric grades (PVC vs PVDF vs HDPE net), where it is used, how it is installed, lifespan and care, plus 4 FAQs (one Roman Urdu); exact phrase 'Tensile Shade' in H1 and title. Competitor apextensileshade.com ranks #1 mainly on brand-name match.
+- [x] 2026-12-05 (research 2026-12-04) REFRESH /car-parking-shades: add buyer wording 'car parking shed' (170/mo) in lead, an H2 and an FAQ.
 # Format: [ ] keyword(s) | path | angle
 [x] 2026-11-30 car parking shade dha lahore | /car-parking-shade-dha-lahore | DHA phases, porch rules, wide driveways, cantilever look
 [x] 2026-11-30 car parking shade bahria town lahore | /car-parking-shade-bahria-town-lahore | Bahria rules, sectors, villas vs homes
@@ -35,16 +35,28 @@
 [x] 2026-12-04 car porch shade islamabad | /car-porch-shade-islamabad | sector houses, wall checks
 [x] 2026-12-04 car porch shade rawalpindi | /car-porch-shade-rawalpindi | narrow driveways
 [x] 2026-12-04 tensile shade price factors (no prices) | /tensile-shade-cost-factors | what changes the quotation
-[ ] کار پارکنگ شیڈ لاہور (Urdu page) | /car-parking-shade-lahore-urdu | Urdu RTL, plain language
-[ ] car parking shade model town lahore | /car-parking-shade-model-town-lahore | older big houses, wide lawns, tree cover
-[ ] car parking shade wapda town lahore | /car-parking-shade-wapda-town | 10 marla–1 kanal, front porch, street parking
-[ ] car parking shade valencia lahore | /car-parking-shade-valencia | gated society rules, near Ferozepur Road workshop
-[ ] car parking shade dha rawalpindi | /car-parking-shade-dha-rawalpindi | sloped plots, wind, society approval
-[ ] car parking shade gulberg greens islamabad | /car-parking-shade-gulberg-greens | farmhouses, open ground, long driveways
-[ ] car parking shade f-6 f-7 f-10 f-11 islamabad | /car-parking-shade-f-sectors-islamabad | old CDA houses, mature trees, wall checks
-[ ] car roof shade (OLX term) | /car-roof-shade | plain-language buyer guide, what to ask a seller
-[ ] 2 car / 3 car parking shade | /two-car-parking-shade | sizes by number of cars, post spacing
-[ ] farmhouse parking shade islamabad park road | /farmhouse-parking-shade | many cars, open wind, guest parking
-[ ] padel court shade canopy | /padel-court-shade | cover over courts, height, rain, lighting
+[skipped: templated] کار پارکنگ شیڈ لاہور (Urdu page) | /car-parking-shade-lahore-urdu | Urdu RTL, plain language
+[skipped: templated] car parking shade model town lahore | /car-parking-shade-model-town-lahore | older big houses, wide lawns, tree cover
+[skipped: templated] car parking shade wapda town lahore | /car-parking-shade-wapda-town | 10 marla–1 kanal, front porch, street parking
+[skipped: templated] car parking shade valencia lahore | /car-parking-shade-valencia | gated society rules, near Ferozepur Road workshop
+[skipped: templated] car parking shade dha rawalpindi | /car-parking-shade-dha-rawalpindi | sloped plots, wind, society approval
+[skipped: templated] car parking shade gulberg greens islamabad | /car-parking-shade-gulberg-greens | farmhouses, open ground, long driveways
+[skipped: templated] car parking shade f-6 f-7 f-10 f-11 islamabad | /car-parking-shade-f-sectors-islamabad | old CDA houses, mature trees, wall checks
+[skipped: templated — duplicates /waterproof-car-shade] car roof shade (OLX term) | /car-roof-shade | plain-language buyer guide, what to ask a seller
+[x] 2026-12-05 2 car / 3 car parking shade | /two-car-parking-shade | sizes by number of cars, post spacing
+[x] 2026-12-05 farmhouse parking shade islamabad park road | /farmhouse-parking-shade | many cars, open wind, guest parking
+[x] 2026-12-05 padel court shade canopy | /padel-court-shade | cover over courts, height, rain, lighting
 [ ] rooftop gazebo tensile shade | /rooftop-gazebo-shade | homes, terraces, roof slab fixing checks
 [ ] plaza parking shade lahore | /plaza-parking-shade-lahore | tenants, visitor bays, double-side rows
+[ ] 2026-12-05 shade for sloping driveway / ramp parking | /sloping-driveway-shade | posts on a ramp, level roof vs following slope, basement ramps in DHA
+[ ] 2026-12-05 shade over solar panels or under solar roof | /solar-carport-shade | can fabric and solar share a frame; confirm service scope with owner first
+[ ] 2026-12-05 how to clean tensile fabric shade | /clean-tensile-shade | smog and dust, what not to use, care before monsoon
+[ ] 2026-12-05 shade height for SUV, Hiace, Coaster | /high-vehicle-parking-shade | clear height for vans, school buses, delivery vehicles
+[ ] 2026-12-05 society approval for car shade (DHA, Bahria, CDA) | /car-shade-society-approval | what to ask the society, drawings, height and projection limits (no invented rules)
+[ ] 2026-12-05 shade over front gate and boundary wall | /gate-entrance-shade | wall strength, gate swing, rain onto street
+[ ] 2026-12-05 school bus and van parking shade | /school-bus-parking-shade | long bays, morning drop-off, height
+[ ] 2026-12-05 shade for EV charging point | /ev-charging-shade | cable routing, charger placement, lighting (image project_ev_charging_canopy.jpg)
+[ ] 2026-12-05 tensile shade with lights at night | /illuminated-tensile-shade | uplighting through fabric, conduit in frame (image project_night_illuminated_canopy.jpg)
+[ ] 2026-12-05 shade installation time / how many days | /shade-installation-time | survey to handover steps and what delays a job (no invented day counts)
+[ ] 2026-12-05 shade for terrace / roof slab fixing | /roof-slab-shade-fixing | checking slab, waterproofing around bolts, parapet fixing
+[ ] 2026-12-05 cricket net / sports ground shade | /sports-ground-shade | spectator seating, dugouts, nets (confirm scope with owner)
