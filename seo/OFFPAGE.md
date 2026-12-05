@@ -16,12 +16,12 @@ NAP (copy exactly):
 |---|------|--------|-----------|-----|
 | 1 | Google Business Profile | BLOCKED | listing shows old Ladhkay Bhullar address and no website; it is not in the waseem000094 account. Get owner/manager access, then fix address + add website | Waseem |
 | 2 | Bing Webmaster Tools | DONE (verified, sitemap sent) | - | - |
-| 3 | Bing Places | TODO | import/add listing after GBP is fixed | Claude (browser) |
-| 4 | Brownbook.net | TODO | add listing | Claude (browser) |
+| 3 | Bing Places | NEEDS WASEEM: https://www.bing.com/forbusiness/genericLogin (built-in browser mein Google/Microsoft se khud sign in karein) (2026-12-05) | import/add listing after GBP is fixed | Claude (browser) |
+| 4 | Brownbook.net | NEEDS WASEEM: https://www.brownbook.net/add-business/ (Cloudflare bot-check khud pass karein) (2026-12-05) | add listing | Claude (browser) |
 | 5 | Cybo.com | TODO | add listing | Claude (browser) |
 | 6 | Foursquare | TODO | add place | Claude (browser) |
 | 7 | Facebook Page | CHECK | About: NAP + website + 24h | Waseem/Claude |
-| 8 | Pinterest business | TODO | pin project photos to keyword pages | Claude (browser) |
+| 8 | Pinterest business | NEEDS WASEEM: https://www.pinterest.com/login/ (sign in karein; pins Claude karega) (2026-12-05) | pin project photos to keyword pages | Claude (browser) |
 | 9 | OLX ads | TODO | real photos + keyword titles | Waseem |
 | 10 | Admin password | URGENT | change ADMIN_PASSWORD in Vercel (old one is public in the repo) | Waseem |
 | 11 | LocalePak (localepak.com) | TODO | free Pakistan directory, Lahore listing | Claude (browser) |
