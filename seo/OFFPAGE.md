@@ -36,6 +36,11 @@ NAP (copy exactly):
 | 20 | Houzz free pro profile | TODO | free basic profile with project photos (no paid trial) | Claude (browser) |
 | 21 | Source of Sources / Qwoted (expert quotes) | TODO | Engr. Shaukat Rauf expert profile; answer relevant journalist requests on shade/heat/construction | Waseem login, then Claude |
 | 22 | Client & partner mentions | TODO | ask real clients (schools, plazas, societies, architects) for a project mention with link; no link swaps | Waseem login, then Claude |
+| 23 | lookup.pk (phonebook.com.pk) | TODO | free basic listing; Cloudflare check needs Waseem once | Claude (browser) |
+| 24 | pakbd.com | TODO | free Pakistan business directory | Claude (browser) |
+| 25 | directpk.com | TODO | free Pakistan directory | Claude (browser) |
+| 26 | Tuugo | TODO | free international directory with Pakistan section | Claude (browser) |
+| 27 | bizpages.org Pakistan | TODO | free company listing | Claude (browser) |
 
 ## B. Own-profile publishing ("parasite" pages)
 Ready-to-paste articles are in seo/offpage/. Each is unique.
