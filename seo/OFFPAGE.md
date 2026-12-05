@@ -30,6 +30,12 @@ NAP (copy exactly):
 | 14 | Clutch | TODO | free company profile | Claude (browser) |
 | 15 | Hotfrog Pakistan | TODO | free listing | Claude (browser) |
 | 16 | Blogger tsptensile-lahore | LIVE | 1 original article/day (daily task) | auto |
+| 17 | Jamal's Yellow Pages (jamals.com) | TODO | free basic listing, category tensile/shade structures | Claude (browser) |
+| 18 | b2bpakistan.com | TODO | free company listing | Claude (browser) |
+| 19 | findpk.com | TODO | free listing | Claude (browser) |
+| 20 | Houzz free pro profile | TODO | free basic profile with project photos (no paid trial) | Claude (browser) |
+| 21 | Source of Sources / Qwoted (expert quotes) | TODO | Engr. Shaukat Rauf expert profile; answer relevant journalist requests on shade/heat/construction | Waseem login, then Claude |
+| 22 | Client & partner mentions | TODO | ask real clients (schools, plazas, societies, architects) for a project mention with link; no link swaps | Waseem login, then Claude |
 
 ## B. Own-profile publishing ("parasite" pages)
 Ready-to-paste articles are in seo/offpage/. Each is unique.
