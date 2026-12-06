@@ -18,8 +18,8 @@ NAP (copy exactly):
 | 2 | Bing Webmaster Tools | DONE (verified, sitemap sent) | - | - |
 | 3 | Bing Places | NEEDS WASEEM: https://www.bing.com/forbusiness/genericLogin (built-in browser mein Google/Microsoft se khud sign in karein) (2026-12-05) | import/add listing after GBP is fixed | Claude (browser) |
 | 4 | Brownbook.net | NEEDS WASEEM: https://www.brownbook.net/add-business/ (Cloudflare bot-check khud pass karein) (2026-12-05) | add listing | Claude (browser) |
-| 5 | Cybo.com | TODO | add listing | Claude (browser) |
-| 6 | Foursquare | TODO | add place | Claude (browser) |
+| 5 | Cybo.com | NEEDS WASEEM: https://www.cybo.com/add-business/ (security check/CAPTCHA khud pass karein, phir Claude listing bharega) (2026-12-06) | add listing | Claude (browser) |
+| 6 | Foursquare | NEEDS WASEEM: https://foursquare.com/add-place (Swarm app se account bana kar sign in karein, phir Claude place add karega) (2026-12-06) | add place | Claude (browser) |
 | 7 | Facebook Page | CHECK | About: NAP + website + 24h | Waseem/Claude |
 | 8 | Pinterest business | NEEDS WASEEM: https://www.pinterest.com/login/ (sign in karein; pins Claude karega) (2026-12-05) | pin project photos to keyword pages | Claude (browser) |
 | 9 | OLX ads | TODO | real photos + keyword titles | Waseem |
