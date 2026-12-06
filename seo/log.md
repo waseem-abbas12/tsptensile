@@ -8,3 +8,7 @@
 2026-12-04: Added /hail-proof-shade-islamabad, /monsoon-waterproof-shade, /marquee-tensile-shade, /car-porch-shade-islamabad, /car-porch-shade-rawalpindi, /tensile-shade-cost-factors (linked from tensile Islamabad/Rawalpindi, waterproof car, porch Lahore, entrance canopy, car parking shades, Islamabad/Rawalpindi city pages + footer). Petrol pump canopy skipped pending owner confirmation.
 2026-12-05: Added /two-car-parking-shade, /farmhouse-parking-shade, /padel-court-shade (linked from car parking shades, porch Lahore, double-side, hail proof Islamabad, pool, tensile structure Lahore pages + footer). refreshed: /tensile-shade-lahore (what-is answer in lead, shapes, Lahore fabric choice, survey-to-install, care, +2 FAQs), /car-parking-shades ('car parking shed' wording, sizing by cars, +1 FAQ). Skipped 7 area pages + Urdu duplicate + /car-roof-shade as templated/duplicate (Nov 2026 core update). Queue +12.
 2026-12-04: Added /shade-selector (free 'which shade do I need' tool; footer link).
+2026-12-06: https://www.tsptensile.com/apartment-parking-shade
+2026-12-06: https://www.tsptensile.com/bus-shelter-shade
+2026-12-06: refreshed: https://www.tsptensile.com/tensile-shade-lahore (shade-type chooser section, FAQ, selector link)
+2026-12-06: refreshed: https://www.tsptensile.com/tensile-shade-islamabad (site-type section, timeline FAQ, selector link)

@@ -3,8 +3,8 @@
 - [ ] (research 2026-12-06) /tensile-shade-cost-factors: add H2 'Car parking shed cost' (depends on cars covered, span, fabric, foundation, site access) linking /two-car-parking-shade and /shade-selector; 1 FAQ. No prices. Target 'parking shed price in pakistan'.
 - [ ] (research 2026-12-06) /car-parking-shades: add H2 'Parking shades for offices, plazas and factories' linking /double-side-parking-shade, /factory-parking-shade, /cantilever-parking-shade; use 'parking shade' once in the description. Also /two-car-parking-shade: 'For homes' section (driveway width, gate clearance, column away from gate swing), one real home photo with true caption, 1 FAQ. Target 'parking shade'.
 - [ ] (live 2026-12-05, TOP) REFRESH Islamabad car parking page (/car-parking-shades-islamabad or the Islamabad city page): not in top 10 for 'car parking shades islamabad' / 'car parking sheds islamabad'. Put 'Car Parking Sheds & Shades in Islamabad' in H1, answer-first lead, sizes-by-cars table, Islamabad sectors served, 2 FAQs, links from hail-proof and porch Islamabad pages.
-- [ ] (live 2026-12-05, TOP) REFRESH /tensile-shade-islamabad: dropped #1 -> #2 behind vectorsnscalars.com. Add a project-type section (homes, schools, plazas), Islamabad weather (hail, wind) design notes, 1 FAQ, fresher updated date.
-- [ ] (live 2026-12-05) REFRESH /tensile-shade-lahore further: not in top 10 for 'tensile shade lahore' (apextensileshade #1). Strengthen H1/title with exact phrase and add real photo gallery section.
+- [x] (live 2026-12-05, TOP) REFRESH /tensile-shade-islamabad: dropped #1 -> #2 behind vectorsnscalars.com. Add a project-type section (homes, schools, plazas), Islamabad weather (hail, wind) design notes, 1 FAQ, fresher updated date.
+- [x] (live 2026-12-05) REFRESH /tensile-shade-lahore further: not in top 10 for 'tensile shade lahore' (apextensileshade #1). Strengthen H1/title with exact phrase and add real photo gallery section.
 - [x] 2026-12-05 (research 2026-12-05) /tensile-shade-lahore (seo/site.ts): expand from ~350 to ~900 words. Add H2s on shapes used in Lahore (cantilever, pyramid, sail, umbrella; link the existing pages), fabric choice for Lahore heat, smog and monsoon, and survey-to-install steps from the Ferozepur Road workshop; add 2-4 real Lahore project photos already in /images with true captions; add 3 FAQs (one Roman Urdu). No prices. Target 'tensile shade lahore' (avg pos 9.6).
 - [ ] (research 2026-12-05) /car-parking-shades-islamabad (data/locationsData.ts): add an Islamabad-only section with real Islamabad/Rawalpindi job photos (true captions only), hail and wind design notes linking /hail-proof-shade-islamabad, /car-parking-shade-dha-islamabad, /car-parking-shade-bahria-town-islamabad and /car-parking-shade-g-sectors-islamabad; add 2 Islamabad-specific FAQs (CDA/society approval, survey time from G-12/4). Target 'car parking shades islamabad' (not in top 10).
 - [ ] (research 2026-12-05) /industrial-shed-lahore (seo/site.ts): expand from ~250 to ~800 words: span and eave-height choices, plain sheet vs insulated panel roof for Lahore summers, steps and timeline, extending an existing shed; real warehouse photos with true captions; grow FAQs from 2 to 5. No prices. Target 'industrial shed lahore' (#6 today).
@@ -66,3 +66,15 @@
 [ ] 2026-12-05 shade installation time / how many days | /shade-installation-time | survey to handover steps and what delays a job (no invented day counts)
 [ ] 2026-12-05 shade for terrace / roof slab fixing | /roof-slab-shade-fixing | checking slab, waterproofing around bolts, parapet fixing
 [ ] 2026-12-05 cricket net / sports ground shade | /sports-ground-shade | spectator seating, dugouts, nets (confirm scope with owner)
+- [ ] Page: hotel and guest house drop-off canopy plus guest parking shade
+- [ ] Page: nursery and plant sales shade (shade net percentages vs PVC, airflow)
+- [ ] Page: wedding lawn permanent tensile shade (spans, drainage, lighting)
+- [ ] Page: rooftop water tank and solar inverter shade (heat, wind, maintenance access)
+- [ ] Page: cricket nets and sports academy shade (net vs fabric, heights)
+- [ ] Page: livestock and cattle shade for farms (open sides, ventilation, cleaning)
+- [ ] Page: loading bay canopy for factories and warehouses (truck heights, rain)
+- [ ] Page: petrol pump and service station parking shade (clearances, columns)
+- [ ] Page: shop front awning shade for markets and plazas (projection, fixing to cladding)
+- [ ] Page: car shade for corner plots and double-road houses (two entrances, posts)
+- [ ] Page: what happens on installation day (timeline, site prep, safety)
+- [ ] Page: shade for madrassa and mosque courtyards in Rawalpindi (wudu areas, drainage)
