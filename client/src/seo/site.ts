@@ -104,7 +104,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
   },
   {
     path: "/tensile-shade-lahore",
-    title: "Tensile Shade in Lahore | PVC Tensile Fabric Shades | TSP Tensile",
+    title: "Tensile Shade in Lahore | PVC Fabric Shades | TSP Tensile",
     description:
       "Tensile shades in Lahore for car parking, porches, rooftops, cafés, schools and mosques. Waterproof PVC fabric, own Ferozepur Road workshop. 0302 4001063.",
     priority: 0.9,
@@ -2025,12 +2025,14 @@ export function bodyHtml(route: SeoRoute) {
     const p = route.page;
     const secs = p.sections.map((s) => `<h2>${esc(s.h2)}</h2>${(s.paras || []).map((x) => `<p>${esc(x)}</p>`).join("")}${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}`).join("");
     const faqs = p.faqs.length ? `<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}` : "";
-    return `${nav}<main><p>${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lead)}</p>${secs}${faqs}<h2>Related</h2><ul>${p.links.map(link).join("")}</ul></main>${footerWithCta}`;
+    const img = p.image ? `<img src="${p.image}" alt="${esc(p.h1)}" width="1200" height="800" loading="eager">` : "";
+    return `${nav}<main><p>${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lead)}</p>${img}${secs}${faqs}<h2>Related</h2><ul>${p.links.map(link).join("")}</ul></main>${footerWithCta}`;
   }
   const city = cityFor(route.path);
   if (city) {
     const li = (x: string) => `<li>${esc(x)}</li>`;
     return `${nav}<main><p>${esc(city.tagline)}</p><h1>${esc(city.h1)}</h1><p>${esc(city.heroSub)}</p>` +
+      `<img src="/images/project_cantilever_parking.jpg" alt="Cantilever car parking shade" width="1200" height="800" loading="eager">` +
       `<h2>Built for ${esc(city.name)}’s weather</h2><p>${esc(city.climateChallenge)}</p>` +
       `<h2>Why TSP Tensile in ${esc(city.name)}</h2><ul>${city.whyChoosePoints.map((w) => `<li><strong>${esc(w.title)}:</strong> ${esc(w.desc)}</li>`).join("")}</ul>` +
       `<h2>Areas we serve in ${esc(city.name)}</h2><ul>${city.serviceAreas.map(li).join("")}</ul>` +
