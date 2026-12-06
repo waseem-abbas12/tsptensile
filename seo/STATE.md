@@ -1,0 +1,27 @@
+# TSP state (read this instead of re-discovering anything)
+
+Site: https://www.tsptensile.com · Vercel · repo waseem-abbas12/tsptensile
+Owner: Waseem Abbas (replies in Roman Urdu, never Hindi script). Engineer: Engr. Shaukat Rauf.
+Facts (only these): phone 0302 4001063 · open 24h · Ferozepur Road, Lahore · international grade PVC fabric · structural warranty up to 15 years · free site survey.
+Hard rules: no prices · no invented projects/reviews/facts · no "#1"/guarantee · no other brands/phones · never mention any other website of the owner · Google spam policies (no doorway/templated area pages, no generic "X vs Y", no link buying/exchanges/automation).
+
+## IDs
+GA4 G-L5L8JQVT4P (default in client/src/lib/analytics.ts) · Clarity: not set yet · IndexNow key 1cdc39b2d253128a56442371706bc434 · Blogger blog tsptensile-lahore.blogspot.com (id 3566820923659116839, account waseem000094).
+Search Console on waseem000094@gmail.com. GSC request-indexing quota ~10/day shared.
+
+## Code map
+All routes + page content + static HTML: client/src/seo/site.ts (2k lines — never read whole; grep the path, patch with python). KEYWORD_ROUTES = landing pages, APP_ROUTES = app pages. React pages: client/src/pages/*.tsx; footer links in client/src/components/Layout.tsx.
+Install: npx -y pnpm@10.4.1 install --frozen-lockfile · Check: npx tsc --noEmit -p . && npm run build (ends with SEO guard). Fix text, never the guard.
+Tools live: /shade-selector. (client/src/pages/Calculator.tsx is an old unrouted price calculator: never route it.)
+
+## Workflow
+Branch → commit (git -c user.name="Waseem Abbas" -c user.email="waseem-abbas12@users.noreply.github.com") → push with git -c push.negotiate=true → PR via gh api → wait Vercel status success → squash merge (standing approval). Log every new/refreshed URL in seo/log.md.
+
+## Token rules (every run)
+- Read only: this file, the task file, the top 15 open items of seo/queue.md, the last 10 lines of seo/log.md.
+- Never print or read whole big files; use grep -n and sed -n ranges; edit with python/str-replace.
+- No narration; final message ≤8 lines Roman Urdu.
+
+## Status (update when it changes)
+- 2026-12-05 live: #1 car parking shades Lahore, parking sheds in Lahore, car porch shade Lahore; #2 tensile shade Islamabad; not top 10 for Islamabad car parking and tensile shade Lahore. Referring domains ~22.
+- Off-page tracker: seo/OFFPAGE.md. GBP "Tensile Shed & PVC Fabric" not in the owner's main account (blocked). Admin password in Vercel must be changed by owner.
