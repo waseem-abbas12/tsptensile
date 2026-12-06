@@ -23,5 +23,6 @@ Branch → commit (git -c user.name="Waseem Abbas" -c user.email="waseem-abbas12
 - No narration; final message ≤8 lines Roman Urdu.
 
 ## Status (update when it changes)
+- 2026-12-06 scan: images now in prerendered HTML (were 0 for crawlers); titles capped at 60 with phone; home + Islamabad tensile page thin (queued TOP).
 - 2026-12-05 live: #1 car parking shades Lahore, parking sheds in Lahore, car porch shade Lahore; #2 tensile shade Islamabad; not top 10 for Islamabad car parking and tensile shade Lahore. Referring domains ~22.
 - Off-page tracker: seo/OFFPAGE.md. GBP "Tensile Shed & PVC Fabric" not in the owner's main account (blocked). Admin password in Vercel must be changed by owner.
