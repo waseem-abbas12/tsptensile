@@ -63,3 +63,15 @@
 [ ] 2026-12-05 shade installation time / how many days | /shade-installation-time | survey to handover steps and what delays a job (no invented day counts)
 [ ] 2026-12-05 shade for terrace / roof slab fixing | /roof-slab-shade-fixing | checking slab, waterproofing around bolts, parapet fixing
 [ ] 2026-12-05 cricket net / sports ground shade | /sports-ground-shade | spectator seating, dugouts, nets (confirm scope with owner)
+- [ ] Page: hotel and guest house drop-off canopy plus guest parking shade
+- [ ] Page: nursery and plant sales shade (shade net percentages vs PVC, airflow)
+- [ ] Page: wedding lawn permanent tensile shade (spans, drainage, lighting)
+- [ ] Page: rooftop water tank and solar inverter shade (heat, wind, maintenance access)
+- [ ] Page: cricket nets and sports academy shade (net vs fabric, heights)
+- [ ] Page: livestock and cattle shade for farms (open sides, ventilation, cleaning)
+- [ ] Page: loading bay canopy for factories and warehouses (truck heights, rain)
+- [ ] Page: petrol pump and service station parking shade (clearances, columns)
+- [ ] Page: shop front awning shade for markets and plazas (projection, fixing to cladding)
+- [ ] Page: car shade for corner plots and double-road houses (two entrances, posts)
+- [ ] Page: what happens on installation day (timeline, site prep, safety)
+- [ ] Page: shade for madrassa and mosque courtyards in Rawalpindi (wudu areas, drainage)
