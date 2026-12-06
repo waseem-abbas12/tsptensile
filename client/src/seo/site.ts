@@ -1911,7 +1911,7 @@ const APP_ROUTES: SeoRoute[] = [
 // can call before opening the site. Keeps guard limits: title <= 65, description 70-160.
 function withSerpPhone(r: SeoRoute): SeoRoute {
   let title = r.title;
-  if (!title.includes(SITE.phone) && (title + " | " + SITE.phone).length <= 65) title = `${title} | ${SITE.phone}`;
+  if (!title.includes(SITE.phone) && (title + " | " + SITE.phone).length <= 60) title = `${title} | ${SITE.phone}`;
   let description = r.description;
   if (description.indexOf(SITE.phone) < 0 || description.indexOf(SITE.phone) > 60) {
     // drop a trailing sentence that only carries the phone, then lead with it
