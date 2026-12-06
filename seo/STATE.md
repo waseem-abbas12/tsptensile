@@ -6,7 +6,7 @@ Facts (only these): phone 0302 4001063 · open 24h · Ferozepur Road, Lahore · 
 Hard rules: no prices · no invented projects/reviews/facts · no "#1"/guarantee · no other brands/phones · never mention any other website of the owner · Google spam policies (no doorway/templated area pages, no generic "X vs Y", no link buying/exchanges/automation).
 
 ## IDs
-GA4 G-L5L8JQVT4P (default in client/src/lib/analytics.ts) · Clarity: not set yet · IndexNow key 1cdc39b2d253128a56442371706bc434 · Blogger blog tsptensile-lahore.blogspot.com (id 3566820923659116839, account waseem000094).
+CrakSEO IndexNow key f30f8ed92baa60ccbfef4b233ec59459 (file in client/public; enables free notify_search_engines_free from cloud) · GA4 G-L5L8JQVT4P (default in client/src/lib/analytics.ts) · Clarity: not set yet · IndexNow key 1cdc39b2d253128a56442371706bc434 · Blogger blog tsptensile-lahore.blogspot.com (id 3566820923659116839, account waseem000094).
 Search Console on waseem000094@gmail.com. GSC request-indexing quota ~10/day shared.
 
 ## Code map
