@@ -1,3 +1,4 @@
+- Today: read seo/SPRINT.md first and do only today's line (day = date minus 6 Dec 2026).
 # Daily content run
 
 1. Read seo/STATE.md (rules, code map, token rules) and seo/CHECKLIST.md (apply it to every page; do today's audit-rotation item).
