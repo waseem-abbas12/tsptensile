@@ -54,5 +54,5 @@ Ready-to-paste articles are in seo/offpage/. Each is unique.
 |----------|------|--------|
 | Blogger (blogspot) | offpage/blogger-pvc-fabric-shades-guide.md | READY to post |
 | Tumblr / Medium (2nd account) | offpage/tumblr-tensile-shed-types.md | READY to post |
-| Google Sites | offpage/google-sites-tsp.md | READY to post |
+| Google Sites | offpage/google-sites-tsp.md | LIVE https://sites.google.com/view/tsp-tensile-lahore (2026-12-07, single page; add photos later) |
 | Quora answers (4) | offpage/quora-answers.md | READY to post |
