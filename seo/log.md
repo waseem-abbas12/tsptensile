@@ -14,3 +14,4 @@
 2026-12-06: refreshed: https://www.tsptensile.com/tensile-shade-islamabad (site-type section, timeline FAQ, selector link)
 2026-12-07: refreshed: https://www.tsptensile.com/ (tensile shades we make, survey-to-handover, areas, 4 FAQs; crawler HTML 258 -> ~710 words)
 2026-12-07: refreshed: https://www.tsptensile.com/car-parking-shades-lahore (size-by-cars FAQ, society-choice FAQ)
+2026-12-07: refreshed: https://www.tsptensile.com/tensile-shade-islamabad (fabric vs polycarbonate vs steel comparison section)
