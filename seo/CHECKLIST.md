@@ -24,3 +24,9 @@
 
 ## Never
 Prices (until the owner approves), invented projects/reviews/numbers, "#1"/guarantee claims, other brands' phones, mentioning the owner's other website.
+
+## Stability rule (added 2026-12-07)
+- If a page is in the top 5 for its main keyword (check GSC avg position, 7+ days), do NOT change its title, H1 or description and do not rewrite its lead. Only ADD a section, FAQ or internal link.
+- REFRESH only pages at position 6 or worse, or not in the top 10. One change batch per page per 7 days.
+- Do not add a new page whose main phrase is already the main phrase of an existing page (cannibalization).
+- Weekly: note which pages moved up/down in GSC and what we changed on them; revert changes that preceded a drop.
