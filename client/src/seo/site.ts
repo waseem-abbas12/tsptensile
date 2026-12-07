@@ -201,6 +201,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Offices and plazas in Blue Area: cantilever and double-side parking frames with columns on one line.",
           "Restaurants and farmhouses on Park Road and Chak Shahzad: sail and umbrella shapes over seating, rated for open-plot wind.",
         ] },
+        { h2: "Tensile fabric vs polycarbonate vs steel sheet in Islamabad", items: [
+          "Tensile PVC fabric: light, reflects much of the sun’s heat, quiet in rain, and sheds hail when it is tensioned and sloped correctly. It needs occasional cleaning and a re-tension check.",
+          "Polycarbonate sheet: lets daylight through, but thin sheets can crack under large hail and clear sheets can get hot in direct sun.",
+          "Steel sheet (GI or PPGI): strong and long lasting, but heats up in summer and is loud in rain and hail, and needs a heavier frame and foundation.",
+          "For car parking, porches and courtyards where you want shade without heat or noise, fabric usually fits best; for a fully closed roof, steel is common. Our engineer will recommend one after the free survey.",
+        ] },
         { h2: "Free site survey", paras: [CALL] },
       ],
       faqs: [
