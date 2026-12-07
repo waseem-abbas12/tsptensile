@@ -1,0 +1,49 @@
+// Single source for the home page guide: rendered visibly by Home.tsx and in the prerendered HTML.
+export type GuideSection = { h2: string; paras: string[]; links?: [string, string][] };
+export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: string }[] } = {
+  sections: [
+    {
+      h2: "Tensile shades we make",
+      paras: [
+        "Tensile shades are steel-framed structures covered with tensioned PVC coated fabric that is waterproof, heat proof and UV-protected. We make tensile shades in several shapes, and the right one depends on your space, the number of cars and where the columns can stand.",
+      ],
+      links: [
+        ["/cantilever-parking-shade", "Cantilever parking shade: no column in front of the car"],
+        ["/wall-mounted-shade-lahore", "Wall mounted shade for narrow driveways"],
+        ["/car-porch-shade-lahore", "Car porch shade for homes"],
+        ["/two-car-parking-shade", "Two car parking shade"],
+        ["/pyramid-and-dome-shades", "Pyramid and dome shades"],
+        ["/umbrella-shade", "Umbrella shade"],
+        ["/walkway-canopy", "Walkway canopy"],
+        ["/entrance-canopy", "Entrance canopy"],
+      ],
+    },
+    {
+      h2: "How a project runs from survey to handover",
+      paras: [
+        "First, our engineer visits for a free site survey and measures the space. Second, we prepare the design and a written quotation. Third, the steel frame and fabric are fabricated in our own workshop. Fourth, the team installs the frame, tensions the fabric and checks drainage before handover. Not sure which shape you need? Try the free shade selector.",
+      ],
+      links: [["/shade-selector", "Shade selector"], ["/process", "Our process in detail"]],
+    },
+    {
+      h2: "Areas we serve in Lahore, Islamabad and Rawalpindi",
+      paras: [
+        "In Lahore we work from our workshop on Ferozepur Road and cover areas such as DHA, Bahria Town, Johar Town and Gulberg. In Islamabad and Rawalpindi we work from our G-12/4 workshop near Suzuki Stop. We are open 24 hours on 0302 4001063.",
+      ],
+      links: [
+        ["/tensile-shade-lahore", "Tensile shade in Lahore"],
+        ["/tensile-shade-islamabad", "Tensile shade in Islamabad"],
+        ["/car-parking-shade-dha-lahore", "Car parking shade DHA Lahore"],
+        ["/car-parking-shade-bahria-town-lahore", "Car parking shade Bahria Town Lahore"],
+        ["/car-parking-shade-johar-town", "Car parking shade Johar Town"],
+        ["/car-parking-shade-gulberg-lahore", "Car parking shade Gulberg Lahore"],
+      ],
+    },
+  ],
+  faqs: [
+    { q: "Where can I get a tensile shade near me?", a: "We have a workshop on Ferozepur Road, Lahore and another in G-12/4, Islamabad, and we also work in Rawalpindi. Call or WhatsApp 0302 4001063 (open 24 hours) and our engineer will arrange a free site survey." },
+    { q: "Which shade shape is best for a home car park?", a: "A cantilever shade keeps the space in front of the car free of columns, a wall mounted shade suits a narrow driveway, and a porch shade covers the car and the entrance together. The survey decides which fits your gate, wall and driveway width." },
+    { q: "What fabric do you use for tensile shades?", a: "We use international grade PVC coated tensile fabric that is waterproof, heat proof and UV-protected, on steel frames made in our own workshop. Structural warranty is up to 15 years." },
+    { q: "Kya aap Lahore aur Islamabad dono shehron me tensile shade lagate hain?", a: "Ji haan. Lahore me Ferozepur Road workshop se aur Islamabad/Rawalpindi me G-12/4 workshop se kaam hota hai. Free site survey ke liye 0302 4001063 par call ya WhatsApp karein, hum 24 ghante khule hain." },
+  ],
+};

@@ -127,6 +127,8 @@ export const CITIES_DATA: Record<string, CityData> = {
       { question: "Kya ye shade barish mein leak karta hai?", answer: "Nahi. Coated PVC fabric poori tarah waterproof hai aur design mein slope rakha jata hai taake paani beh jaye aur kahin jama na ho." },
       { question: "How long does installation take in Lahore?", answer: "A typical home porch or 2-car shade is fabricated in our workshop and installed in a few days after the design is approved. Larger commercial jobs get a written schedule with the quotation." },
       { question: "Can you fix a shade to my house wall?", answer: "Yes, if the wall is solid brick or RCC. Our engineer checks it during the survey; for weak walls we add a steel back-frame or a slim column." },
+      { question: "What size car parking shed do I need in Lahore for 1, 2 or 3+ cars?", answer: "Plan roughly 2.5 to 3 metres of width and 5 to 6 metres of depth per car, plus a little overhang on the open side. One car usually fits a wall mounted or 2-post cantilever shade, two cars suit a wide cantilever or 4-post shade, and three or more cars are laid out as a double-side or multi-bay structure. Column positions are fixed at the free survey so gates and turning space stay clear." },
+      { question: "Which Lahore society or area should I choose a design for: DHA, Bahria Town or Johar Town?", answer: "DHA and Bahria Town homes usually have wide frontages, so cantilever and porch designs work well; Johar Town plots are often narrower, so wall mounted shades are common. Rules on height and projection differ by society, so confirm them first. See our DHA, Bahria Town, Johar Town and Gulberg Lahore pages for area notes." },
     ],
   },
 
