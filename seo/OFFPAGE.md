@@ -20,12 +20,12 @@ NAP (copy exactly):
 | 4 | Brownbook.net | NEEDS WASEEM: https://www.brownbook.net/add-business/ (Cloudflare bot-check khud pass karein) (2026-12-05) | add listing | Claude (browser) |
 | 5 | Cybo.com | NEEDS WASEEM: https://www.cybo.com/add-business/ (security check/CAPTCHA khud pass karein, phir Claude listing bharega) (2026-12-06) | add listing | Claude (browser) |
 | 6 | Foursquare | NEEDS WASEEM: https://foursquare.com/add-place (Swarm app se account bana kar sign in karein, phir Claude place add karega) (2026-12-06) | add place | Claude (browser) |
-| 7 | Facebook Page | CHECK | About: NAP + website + 24h | Waseem/Claude |
-| 8 | Pinterest business | NEEDS WASEEM: https://www.pinterest.com/login/ (sign in karein; pins Claude karega) (2026-12-05) | pin project photos to keyword pages | Claude (browser) |
+| 7 | Facebook Page | NEEDS WASEEM: https://www.facebook.com/profile.php?id=61556578018152 (site footer is page 'MA Tensile Fabric Shades' ko link karta hai jis par purana address Malik Pura Kahna Nau aur phone 0348 1816618 hai; is page ka admin access dein ya TSP ka sahi page bana kar link badlein) (2026-12-07) | About: NAP + website + 24h | Waseem/Claude |
+| 8 | Pinterest business | NEEDS WASEEM: https://www.pinterest.com/business/create/ (Chrome mein sirf doosri company ka Pinterest profile hai; TSP ke liye alag free business account khud banayein, phir Claude pins karega) (2026-12-07) | pin project photos to keyword pages | Claude (browser) |
 | 9 | OLX ads | TODO | real photos + keyword titles | Waseem |
 | 10 | Admin password | URGENT | change ADMIN_PASSWORD in Vercel (old one is public in the repo) | Waseem |
-| 11 | LocalePak (localepak.com) | TODO | free Pakistan directory, Lahore listing | Claude (browser) |
-| 12 | EzKarobar | TODO | free Pakistan listing | Claude (browser) |
+| 11 | LocalePak (localepak.com) | WAIT (site did not load 2026-12-07; free listing quota full until 15 Feb 2027) | retry 15 Feb 2027, free listing only | Claude (browser) |
+| 12 | EzKarobar | SKIP (site not reachable / not found in search, 2026-12-07) | - | - |
 | 13 | Expat.com pro listing | TODO | free simple listing | Claude (browser) |
 | 14 | Clutch | TODO | free company profile | Claude (browser) |
 | 15 | Hotfrog Pakistan | TODO | free listing | Claude (browser) |
@@ -41,6 +41,11 @@ NAP (copy exactly):
 | 25 | directpk.com | TODO | free Pakistan directory | Claude (browser) |
 | 26 | Tuugo | TODO | free international directory with Pakistan section | Claude (browser) |
 | 27 | bizpages.org Pakistan | TODO | free company listing | Claude (browser) |
+| 28 | ExportHub (exporthub.com) | TODO | free supplier profile only (Pakistan B2B), no paid plan; added 2026-12-07 | Claude (browser) |
+| 29 | TradeWheel (tradewheel.com) | TODO | free basic seller profile only, skip premium; added 2026-12-07 | Claude (browser) |
+| 30 | Architizer firm profile | TODO | free firm/brand profile + real project photos; added 2026-12-07 | Claude (browser) |
+| 31 | OpenStreetMap POI | TODO | add Ferozepur Road office POI with website + phone; needs OSM account; added 2026-12-07 | Claude (browser) |
+| 32 | Trustpilot business profile | TODO | free business account; only invite real clients, never write reviews; added 2026-12-07 | Claude (browser) |
 
 ## B. Own-profile publishing ("parasite" pages)
 Ready-to-paste articles are in seo/offpage/. Each is unique.
