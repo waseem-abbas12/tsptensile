@@ -67,6 +67,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       lead: "A car parking shade (many people call it a car parking shed) is a steel frame with a waterproof fabric roof that keeps your car out of the sun, rain and hail. It protects the paint, dashboard and tyres, and keeps the cabin cooler. We design, fabricate and install car parking shades in coated PVC fabric for homes, offices, plazas, schools, hospitals and housing societies, from our workshops in Lahore and Islamabad.",
       image: "/images/project_cantilever_parking.jpg",
       sections: [
+        { h2: "Parking shades for offices, plazas and factories", items: ["Offices and plazas: cantilever or double-side frames with columns on one line keep the lanes clear.","Factories and warehouses: long multi-bay shades for staff and visitor parking.","Hospitals and showrooms: wide spans with open sides and good drainage.","Each site is surveyed first so column positions suit traffic flow."] },
         { h2: "Choose the right design", items: [
           "Wall mounted shade: fixed to a strong wall, no posts in a narrow driveway.",
           "Cantilever shade: posts on one side, cars drive in freely, doors open without hitting a column.",
@@ -95,12 +96,13 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Get a quote", paras: [CALL] },
       ],
       faqs: [
+        { q: "Do you build parking shades for offices and factories?", a: "Yes. We build multi-bay cantilever and double-side parking shades for offices, plazas, factories, hospitals and showrooms after a free site survey." },
         { q: "Car parking shade ki qeemat kitni hoti hai?", a: "Qeemat gaariyon ki tadaad, design, fabric aur foundation par depend karti hai. Free site survey ke baad hum likhit quotation dete hain. Call/WhatsApp 0302 4001063." },
         { q: "Which car parking shade is best for a narrow driveway?", a: "A wall mounted or cantilever shade, because neither puts a post in the middle of the driveway." },
         { q: "Kya ye shade waterproof aur heat proof hai?", a: "Ji haan. Coated PVC tensile fabric barish rokta hai aur dhoop wapas karta hai." },
         { q: "Is a car parking shed the same as a car parking shade?", a: "Mostly yes. People use both words for a roof over parked cars. A shed often means a sheet roof and a shade means tensile fabric; fabric stays cooler, is fully waterproof and looks lighter. We build both and help you choose at the free site survey." },
       ],
-      links: [...CITY_LINKS, ["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/farmhouse-parking-shade", "Farmhouse parking shade"]],
+      links: [["/factory-parking-shade", "Factory parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ...CITY_LINKS, ["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/farmhouse-parking-shade", "Farmhouse parking shade"]],
     },
   },
   {
@@ -369,6 +371,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       lead: "We are Tensile Shed & PVC Fabric: our work is turning coated PVC tensile fabric and steel into shades that last. Car parking, porches, walkways, school grounds, mosque courtyards, pools and rooftops — the fabric changes little, the design changes everything.",
       image: "/images/detail_structure.jpg",
       sections: [
+        { h2: "What decides tensile fabric price", items: ["Fabric weight and coating: heavier PVC fabric costs more than a light grade, and a PVDF top coat adds to the price.","Roll width and metres needed: wider rolls mean fewer seams, and the cut layout decides how much fabric is wasted.","Welded seams and edge details: reinforced edges, cable pockets and keder add fabrication work.","The steel frame and foundations: span, height and wind exposure set the steel weight.","Site access and installation: crane or lifting needs and working height change the labour."] },
         { h2: "Fabric types we use", items: [
           "PVC coated tensile fabric: waterproof, heat proof, UV-protected — the standard for car shades.",
           "PVC with PVDF top coat: self-cleaning surface, stays whiter, for premium and commercial work.",
@@ -388,10 +391,11 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "Tensile fabric ki qeemat kis cheez par depend karti hai?", a: "Fabric ki weight aur coating (PVC ya PVDF), kitne meter fabric lagta hai, seams aur edges ka kaam, steel frame aur foundation, aur site par installation. Free site survey ke baad hum likhit quotation dete hain. Call: 0302 4001063." },
         { q: "Kya aap sirf fabric bhi dete hain?", a: "Hum mukammal shade banate hain: design, steel frame, fabric aur installation. Sirf fabric ya purane shade ka fabric badalne ke liye bhi call karke pooch lein: 0302 4001063." },
         { q: "Which fabric is best for car parking?", a: "PVC coated tensile fabric in a light colour: it is waterproof, reflects heat and protects paint from UV." },
       ],
-      links: [["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/sail-shade", "Sail & hyper shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/school-and-mosque-shades", "School & mosque shades"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
+      links: [["/tensile-shade-cost-factors", "What changes a shade quotation"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/sail-shade", "Sail & hyper shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/school-and-mosque-shades", "School & mosque shades"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
     },
   },
   {
@@ -407,6 +411,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       lead: "A porch shade should cover the car completely, leave room to open the doors and look right with the front of the house. We design car porch and garage shades for 5 marla, 10 marla and 1 kanal houses across Lahore.",
       image: "/images/project_villa_driveway.jpg",
       sections: [
+        { h2: "Car parking shade for home: which design suits your house", items: ["Narrow driveway or 5 marla house: a wall mounted shade keeps the driveway clear.","Wide frontage or 1 kanal house: a cantilever or porch shade gives a clean look with free access.","Two cars side by side: see the two car parking shade for column positions and gate swing.","Not sure? The shade selector asks four questions and points to the right design."] },
         { h2: "Designs for different houses", items: [
           "5 marla: wall mounted shade, so the narrow driveway stays clear.",
           "10 marla: wall mounted or cantilever for two cars side by side.",
@@ -422,10 +427,11 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "Which car parking shade is best for a home in Lahore?", a: "Wall mounted for narrow driveways, cantilever or porch for wide frontages. Our engineer checks the wall, gate and driveway width at the free survey before recommending one." },
         { q: "5 marla ghar ke porch ke liye kaun sa shade behtar hai?", a: "Wall mounted shade, kyun ke is mein driveway ke beech column nahi aata aur gaari ke darwaze aaram se khulte hain." },
         { q: "Can the porch shade match my house colour?", a: "Yes. We offer white, off-white, beige, grey and other colours; light colours stay coolest." },
       ],
-      links: [["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-johar-town", "Car parking shade in Johar Town"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"]],
+      links: [["/shade-selector", "Shade selector"], ["/two-car-parking-shade", "Two car parking shade"], ["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-johar-town", "Car parking shade in Johar Town"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"]],
     },
   },
   {
@@ -532,6 +538,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       lead: "In a cantilever shade the posts stand on one side and the roof reaches out over the cars. Nothing blocks the front, so cars drive in freely and doors open without hitting a column — which is why it is the most requested design for busy parking.",
       image: "/images/project_cantilever_parking.jpg",
       sections: [
+        { h2: "Cantilever parking shed: what to check before you order", items: ["Back foundation: the posts take the full load of the overhang, so foundation depth and size matter more than the fabric.","Overhang length: it is set by the number of cars and the clear width needed to open doors.","Slope and drainage: the roof must shed rain toward the back, with a clear route for water.","Wind and hail: a tensile parking shed needs correct tension and slope so gusts and hail do not damage the fabric.","Gate and wall clearance: check the gate swing and any boundary wall before fixing the post positions."] },
         { h2: "When to choose cantilever", items: [
           "Tight bays where front posts would get hit.",
           "Showrooms and offices where a clean look matters.",
@@ -543,6 +550,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "What is a cantilever parking shed?", a: "It is a parking shed with posts on one side and a roof that reaches out over the cars, so there is no column in front. It suits busy parking where cars must drive in and doors must open freely." },
         { q: "Cantilever shade aur 4 pole shade mein kya farq hai?", a: "Cantilever mein column sirf peeche ek taraf hote hain aur aage sab khula rehta hai. 4 pole mein chaaron konon par column hote hain." },
         { q: "How far can a cantilever shade reach?", a: "It depends on the design and site; our engineer confirms the reach after the survey." },
       ],
@@ -1721,6 +1729,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       lead: "The first question most people ask is how much a shade will cost. An honest answer needs a look at the site, because two shades covering the same number of cars can be built very differently. This guide explains the factors that change a quotation, so you can compare offers fairly and decide where it makes sense to spend and where to save. We give a written quotation only after a free site survey.",
       image: "/images/engineering_detail.jpg",
       sections: [
+        { h2: "Car parking shed cost: what it depends on", items: ["Number of cars covered and the span of each bay.","Design: cantilever, 4-post, wall mounted or double-side.","Fabric grade and colour.","Foundation type for your soil and wind exposure.","Site access, working height and the number of days on site."] },
         { h2: "Size and number of cars", paras: [
           "The covered area is the biggest factor. Covering one car in a porch is a very different job from a row of staff parking. Good design also allows extra length so doors open and the boot is covered, not just the roof of the car.",
         ] },
@@ -1750,11 +1759,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "What decides the cost of a car parking shed in Pakistan?", a: "The number of cars, the span, the design, the fabric grade, the foundation and how easy the site is to work on. We give a written quotation after the free survey; try the shade selector first if you are not sure which design you need." },
         { q: "Shade ki qeemat phone par kyun nahi batate?", a: "Kyun ke qeemat size, design, fabric, foundation aur jagah ki halat par depend karti hai. Phone par andaza galat ho sakta hai, is liye hum free site survey ke baad likhit quotation dete hain." },
         { q: "Why is a cantilever shade usually more work than a 4-pole shade?", a: "All the load sits on posts on one side, so the posts, arms and footings must be heavier to keep the front open." },
         { q: "Does a cheaper quotation mean the same shade?", a: "Not necessarily. Compare fabric type, steel sizes, footing details, paint and warranty terms line by line." },
       ],
-      links: [["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"]],
+      links: [["/two-car-parking-shade", "Two car parking shade"], ["/shade-selector", "Shade selector"], ["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"]],
     },
   },
   {
