@@ -12,3 +12,9 @@
 2026-12-06: https://www.tsptensile.com/bus-shelter-shade
 2026-12-06: refreshed: https://www.tsptensile.com/tensile-shade-lahore (shade-type chooser section, FAQ, selector link)
 2026-12-06: refreshed: https://www.tsptensile.com/tensile-shade-islamabad (site-type section, timeline FAQ, selector link)
+2026-12-07: https://www.tsptensile.com/rooftop-water-tank-solar-shade
+2026-12-07: https://www.tsptensile.com/cricket-nets-shade
+2026-12-07: https://www.tsptensile.com/cattle-shed-shade
+2026-12-07: refreshed: https://www.tsptensile.com/ (4 visible sections incl. 'Tensile shades we make', survey-to-handover, areas; 3 visible FAQs matching schema; 'tensile shade in Lahore' link)
+2026-12-07: refreshed: https://www.tsptensile.com/tensile-shade-islamabad (answer-first lead, sizing, hail/wind fabric, survey steps, +1 FAQ)
+2026-12-07: skipped hotel drop-off, nursery, wedding lawn as duplicates of existing pages. Audit (Mon titles/descriptions): no duplicates, all within limits.

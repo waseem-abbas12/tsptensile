@@ -15,6 +15,7 @@ import { VideoGallerySection } from "@/sections/VideoGallerySection";
 import { ProcessSection } from "@/sections/ProcessSection";
 import { EngineeringSection } from "@/sections/EngineeringSection";
 import { FaqSection } from "@/sections/FaqSection";
+import { HomeGuideSection } from "@/sections/HomeGuideSection";
 import { ClosingSection } from "@/sections/ClosingSection";
 import { QuotePanel } from "@/components/QuotePanel";
 import { AnimatePresence } from "framer-motion";
@@ -53,6 +54,7 @@ export default function Home() {
       <VideoGallerySection />
       <ProcessSection onQuoteOpen={() => setQuoteOpen(true)} />
       <EngineeringSection onQuoteOpen={() => setQuoteOpen(true)} />
+      <HomeGuideSection />
       <FaqSection />
       <ClosingSection onQuoteOpen={() => setQuoteOpen(true)} />
 
