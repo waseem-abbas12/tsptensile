@@ -468,6 +468,26 @@ export default function LocationCityPage(props?: LocationCityProps) {
         </div>
       </section>
 
+      {city.extraSections?.length ? (
+        <section style={{ padding: "70px 0", borderTop: "1px solid var(--line)" }}>
+          <div className="container" style={{ maxWidth: "860px" }}>
+            {city.extraSections.map((x, i) => (
+              <div key={i} style={{ marginBottom: "36px" }}>
+                <h2 style={{ fontSize: "clamp(24px, 3vw, 36px)", fontFamily: "var(--serif)", fontWeight: 500, margin: "0 0 14px" }}>{x.h2}</h2>
+                {(x.paras || []).map((q, j) => (
+                  <p key={j} style={{ color: "var(--ink-soft)", fontSize: "15.5px", lineHeight: 1.7 }}>{q}</p>
+                ))}
+                {x.items ? (
+                  <ul style={{ color: "var(--ink-soft)", fontSize: "15px", lineHeight: 1.7, paddingLeft: "20px" }}>
+                    {x.items.map((it, j) => <li key={j}>{it}</li>)}
+                  </ul>
+                ) : null}
+              </div>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
       {/* ── City FAQs (Schema Optimized) ── */}
       <section style={{ padding: "85px 0", background: "var(--ivory)", borderTop: "1px solid var(--line)" }} ref={r3}>
         <div className="container">
