@@ -26,8 +26,8 @@ NAP (copy exactly):
 | 10 | Admin password | URGENT | change ADMIN_PASSWORD in Vercel (old one is public in the repo) | Waseem |
 | 11 | LocalePak (localepak.com) | WAIT (site did not load 2026-12-07; free listing quota full until 15 Feb 2027) | retry 15 Feb 2027, free listing only | Claude (browser) |
 | 12 | EzKarobar | SKIP (site not reachable / not found in search, 2026-12-07) | - | - |
-| 13 | Expat.com pro listing | TODO | free simple listing | Claude (browser) |
-| 14 | Clutch | TODO | free company profile | Claude (browser) |
+| 13 | Expat.com pro listing | NEEDS WASEEM: https://www.expat.com/en/business/ ('Add your business' free account maangta hai; khud sign up/sign in karein, phir Claude listing bharega) (2026-12-08) | free simple listing | Claude (browser) |
+| 14 | Clutch | NEEDS WASEEM: https://account.clutch.co/ (free account khud banayein/sign in karein, phir Claude free Basic profile bharega; paid nahi) (2026-12-08) | free company profile | Claude (browser) |
 | 15 | Hotfrog Pakistan | TODO | free listing | Claude (browser) |
 | 16 | Blogger tsptensile-lahore | LIVE | 1 original article/day (daily task) | auto |
 | 17 | Jamal's Yellow Pages (jamals.com) | TODO | free basic listing, category tensile/shade structures | Claude (browser) |
