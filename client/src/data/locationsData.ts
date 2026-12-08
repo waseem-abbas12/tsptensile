@@ -48,6 +48,7 @@ export interface CityData {
   climateChallenge: string;
   whyChoosePoints: { title: string; desc: string }[];
   faqs: CityFaq[];
+  extraSections?: { h2: string; paras?: string[]; items?: string[] }[];
 }
 
 const PHONE = "0302 4001063";
@@ -136,13 +137,13 @@ export const CITIES_DATA: Record<string, CityData> = {
     slug: "islamabad",
     name: "Islamabad",
     region: "Islamabad Capital Territory",
-    h1: "Car Parking Shades & Tensile Structures in Islamabad",
+    h1: "Car Parking Sheds & Shades in Islamabad",
     tagline: "Wind and hail-ready tensile shades / Islamabad",
     metaTitle: "Car Parking Shades in Islamabad | Tensile Structures | TSP Tensile",
     metaDescription:
       "Car parking shades, tensile structures and PVC fabric canopies in Islamabad, designed for wind, hail and heavy rain. Workshop in G-12/4. Free site survey, call 0302 4001063.",
     heroSub:
-      "Car parking shades, porch shades and tensile canopies for homes, offices and plazas across Islamabad, made at our G-12/4 workshop and designed for the capital’s wind, hail and monsoon rain.",
+      "TSP Tensile designs, fabricates and installs car parking sheds and shades across Islamabad: wall mounted, 2-post, 4-post and cantilever designs in international grade PVC fabric. Every Islamabad shade is tensioned and sloped for Margalla wind, spring hail and monsoon rain, starts with a free site survey and carries a structural warranty of up to 15 years.",
     phone: PHONE,
     whatsapp: WA,
     address: "G-12/4 (near Suzuki Stop), Islamabad",
@@ -174,6 +175,30 @@ export const CITIES_DATA: Record<string, CityData> = {
       { question: "Will a tensile shade survive hail in Islamabad?", answer: "A correctly tensioned shade with enough slope lets hail bounce and slide off. Loose or flat fabric is what gets damaged, so tension and slope are part of every Islamabad design." },
       { question: "Do you cover DHA and Bahria Town Islamabad?", answer: "Yes, along with all F, E, G and I sectors, B-17, Gulberg Greens and Park Road." },
       { question: "Where is your Islamabad workshop?", answer: "In G-12/4, near Suzuki Stop. Call 0302 4001063 before visiting." },
+      { question: "What size car parking shed do I need in Islamabad for 1, 2 or 3+ cars?", answer: "Plan roughly 2.5 to 3 metres of width and 5 to 6 metres of depth per car, plus overhang on the open side. One car usually suits a wall mounted or 2-post shade, two cars a 4-post or cantilever shade about 5.5 to 6 metres wide, and three or more cars a cantilever or double-side row. Our engineer confirms the size at the free site survey." },
+      { question: "Islamabad mein hawa aur ole (hail) ke liye parking shed kaisa hona chahiye?", answer: "Fabric poori tarah tight (tensioned) ho aur us mein munasib slope ho taake ole aur paani phisal kar gir jayein. Foundation hawa ke hisaab se design hoti hai aur khule ilaqon (DHA, Bahria Town, Park Road) mein posts aur bolts zyada mazboot rakhe jaate hain." },
+    ],
+    extraSections: [
+      {
+        h2: "Car parking sheds in Islamabad by number of cars",
+        paras: ["These are typical starting sizes; the final layout follows your driveway, gate and wall after the free site survey."],
+        items: [
+          "1 car: about 3 m wide x 5.5 m deep. Wall mounted (no posts) if the house wall is brick or RCC, otherwise a slim 2-post frame.",
+          "2 cars: about 5.5 to 6 m wide x 5.5 m deep. 4-post frame for open lawns, or a cantilever with posts on one side so both doors open freely.",
+          "3 or more cars: cantilever row with posts every 5 to 6 m along the back, or a double-side shade from a central spine for plazas, offices and apartment parking.",
+          "Clear height: usually 2.4 to 2.7 m at the low side so SUVs and vans fit, more if a delivery vehicle uses the space.",
+          "Slope and drainage: a fall toward the lawn or a drain, never toward the gate or the neighbour’s wall.",
+        ],
+      },
+      {
+        h2: "What changes for a parking shed in Islamabad",
+        items: [
+          "Wind: open plots in DHA, Bahria Town, Gulberg Greens and Park Road catch Margalla gusts, so footings and anchor bolts are sized for wind, not just the fabric weight.",
+          "Hail: tight, curved or sloped fabric lets hail bounce off; flat or loose fabric is what tears.",
+          "Rules: CDA sectors and private societies set their own limits on height and setbacks, so we check them with you before fabrication.",
+          "Shady sectors (F-6, F-7, E-7) often need rain cover more than sun cover, so slope and gutters get extra attention.",
+        ],
+      },
     ],
   },
 

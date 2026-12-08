@@ -20,3 +20,5 @@
 2026-12-07: refreshed: https://www.tsptensile.com/tensile-shade-cost-factors
 2026-12-07: refreshed: https://www.tsptensile.com/car-porch-shade-lahore
 2026-12-07: refreshed: https://www.tsptensile.com/car-parking-shades
+2026-12-08: refreshed: https://www.tsptensile.com/car-parking-shades-islamabad (sprint day 2: H1 'Car Parking Sheds & Shades in Islamabad', answer-first lead, sizes-by-cars + Islamabad wind/hail/rules sections, 2 FAQs incl. Roman Urdu, link from hail-proof page)
+2026-12-08: audit (Tue): added hub links into /apartment-parking-shade, /bus-shelter-shade, /arch-parking-shade, /shade-net-hdpe (were 0-1 in-links)
