@@ -643,12 +643,25 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Sundar and Quaid-e-Azam Industrial Estates, Kot Lakhpat, Raiwind Road, Ferozepur Road, Multan Road and farmhouses around Lahore.",
           CALL,
         ] },
+        { h2: "What to have ready before the site survey", items: [
+          "Plot size and the exact footprint you want covered, with any boundary walls, drains or overhead lines marked.",
+          "What goes inside: racking height, machines, vehicles or animals. This sets the clear span and eave height.",
+          "How goods move: forklift, loader or truck access decides door width, door height and where columns can stand.",
+          "Side walls: fully closed, half walls with open tops for air, or open sides for loading and dairy use.",
+          "Where rainwater should go: in Lahore's monsoon a large roof sheds a lot of water, so gutters and downpipes need a planned outlet, not a neighbour's plot.",
+          "Any future extension, so the end frame and foundations can be planned to add bays later.",
+        ] },
+        { h2: "Steel shed or fabric shade?", paras: [
+          "A steel body shed suits closed storage, workshops and anything that needs walls and locks. Where you only need cover from sun and rain over open space, such as vehicle parking or a loading apron, a tensile PVC fabric shade is lighter and needs fewer columns. Many factories use both: a steel shed for the building and a fabric shade for the parking and gate area.",
+          "Our engineer can advise on both during the free site survey.",
+        ] },
       ],
       faqs: [
+        { q: "Industrial shed banwane se pehle kya tayar rakhna chahiye?", a: "Plot ka naap, andar kya rakhna hai (racking, machines, gaariyan ya janwar), darwazon ka size aur barish ke paani ka nikas. Ye maloomat hon to free site survey ke baad design aur likhit quotation jaldi tayar ho jati hai." },
         { q: "Industrial shed ki qeemat kis cheez par depend karti hai?", a: "Span, height, roof ki qisam, darwazon aur foundation par. Survey ke baad likhit quotation di jati hai." },
         { q: "Can an existing shed be extended?", a: "Usually yes, after our engineer checks the existing frame and foundations." },
       ],
-      links: [["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/motorcycle-parking-shade", "Motorcycle parking shade"], ["/factory-parking-shade", "Factory parking shade"]],
+      links: [["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/motorcycle-parking-shade", "Motorcycle parking shade"], ["/factory-parking-shade", "Factory parking shade"], ["/monsoon-waterproof-shade", "Monsoon waterproof shades"], ["/farmhouse-parking-shade", "Farmhouse parking shade"]],
     },
   },
   {
