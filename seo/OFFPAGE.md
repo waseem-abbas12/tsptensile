@@ -28,10 +28,10 @@ NAP (copy exactly):
 | 12 | EzKarobar | SKIP (site not reachable / not found in search, 2026-12-07) | - | - |
 | 13 | Expat.com pro listing | NEEDS WASEEM: https://www.expat.com/en/business/ ('Add your business' free account maangta hai; khud sign up/sign in karein, phir Claude listing bharega) (2026-12-08) | free simple listing | Claude (browser) |
 | 14 | Clutch | NEEDS WASEEM: https://account.clutch.co/ (free account khud banayein/sign in karein, phir Claude free Basic profile bharega; paid nahi) (2026-12-08) | free company profile | Claude (browser) |
-| 15 | Hotfrog Pakistan | NEEDS WASEEM: https://www.hotfrog.com/add-business (ALTCHA human-check khud pass karein, phir Claude free listing bharega) (2026-12-09) | free listing | Claude (browser) |
+| 15 | Hotfrog Pakistan | WASEEM SAYS DONE 2026-12-09 (human-check khud kiya; Claude ki browser mein verify nahi hua, next run mein check karega) - previous note: NEEDS WASEEM: https://www.hotfrog.com/add-business (ALTCHA human-check khud pass karein, phir Claude free listing bharega) (2026-12-09) | free listing | Claude (browser) |
 | 16 | Blogger tsptensile-lahore | LIVE | 1 original article/day (daily task) | auto |
 | 17 | Jamal's Yellow Pages (jamals.com) | NEEDS WASEEM: https://www.jamals.com/register (free 'Seller' account khud banayein aur Terms accept karein, phir Claude free company profile bharega; paid package nahi) (2026-12-09) | free basic listing, category tensile/shade structures | Claude (browser) |
-| 18 | b2bpakistan.com | TODO | free company listing | Claude (browser) |
+| 18 | b2bpakistan.com | SKIP (paid plan only; 2026-12-09) | - |
 | 19 | findpk.com | TODO | free listing | Claude (browser) |
 | 20 | Houzz free pro profile | TODO | free basic profile with project photos (no paid trial) | Claude (browser) |
 | 21 | Source of Sources / Qwoted (expert quotes) | TODO | Engr. Shaukat Rauf expert profile; answer relevant journalist requests on shade/heat/construction | Waseem login, then Claude |
