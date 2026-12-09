@@ -1908,9 +1908,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
 const APP_ROUTES: SeoRoute[] = [
   {
     path: "/",
-    title: "Car Parking Shades, Tensile & PVC Fabric Shades | TSP Tensile",
+    title: "Tensile Shade & Car Parking Shades in Lahore | TSP Tensile",
     description:
-      "Car parking shades, porch and wall mounted shades, tensile structures and PVC fabric shades in Lahore, Islamabad and Rawalpindi. Open 24 hours: 0302 4001063.",
+      "Tensile shades and car parking shades with PVC fabric and up to 15 years structural warranty. Free site survey in Lahore, Islamabad, Rawalpindi. Call 0302 4001063.",
     priority: 1,
     faqs: HOME_GUIDE.faqs,
     summary: {
