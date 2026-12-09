@@ -22,3 +22,4 @@
 2026-12-07: refreshed: https://www.tsptensile.com/car-parking-shades
 2026-12-08: refreshed: https://www.tsptensile.com/car-parking-shades-islamabad (sprint day 2: H1 'Car Parking Sheds & Shades in Islamabad', answer-first lead, sizes-by-cars + Islamabad wind/hail/rules sections, 2 FAQs incl. Roman Urdu, link from hail-proof page)
 2026-12-08: audit (Tue): added hub links into /apartment-parking-shade, /bus-shelter-shade, /arch-parking-shade, /shade-net-hdpe (were 0-1 in-links)
+2026-12-09: refreshed: https://www.tsptensile.com/industrial-shed-lahore (sprint day 3: survey-prep checklist + steel shed or fabric shade sections, Roman Urdu FAQ, links to /monsoon-waterproof-shade and /farmhouse-parking-shade)
