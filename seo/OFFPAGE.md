@@ -28,9 +28,9 @@ NAP (copy exactly):
 | 12 | EzKarobar | SKIP (site not reachable / not found in search, 2026-12-07) | - | - |
 | 13 | Expat.com pro listing | NEEDS WASEEM: https://www.expat.com/en/business/ ('Add your business' free account maangta hai; khud sign up/sign in karein, phir Claude listing bharega) (2026-12-08) | free simple listing | Claude (browser) |
 | 14 | Clutch | NEEDS WASEEM: https://account.clutch.co/ (free account khud banayein/sign in karein, phir Claude free Basic profile bharega; paid nahi) (2026-12-08) | free company profile | Claude (browser) |
-| 15 | Hotfrog Pakistan | TODO | free listing | Claude (browser) |
+| 15 | Hotfrog Pakistan | NEEDS WASEEM: https://www.hotfrog.com/add-business (ALTCHA human-check khud pass karein, phir Claude free listing bharega) (2026-12-09) | free listing | Claude (browser) |
 | 16 | Blogger tsptensile-lahore | LIVE | 1 original article/day (daily task) | auto |
-| 17 | Jamal's Yellow Pages (jamals.com) | TODO | free basic listing, category tensile/shade structures | Claude (browser) |
+| 17 | Jamal's Yellow Pages (jamals.com) | NEEDS WASEEM: https://www.jamals.com/register (free 'Seller' account khud banayein aur Terms accept karein, phir Claude free company profile bharega; paid package nahi) (2026-12-09) | free basic listing, category tensile/shade structures | Claude (browser) |
 | 18 | b2bpakistan.com | TODO | free company listing | Claude (browser) |
 | 19 | findpk.com | TODO | free listing | Claude (browser) |
 | 20 | Houzz free pro profile | TODO | free basic profile with project photos (no paid trial) | Claude (browser) |
@@ -52,7 +52,7 @@ Ready-to-paste articles are in seo/offpage/. Each is unique.
 
 | Platform | File | Status |
 |----------|------|--------|
-| Blogger (blogspot) | offpage/blogger-pvc-fabric-shades-guide.md | READY to post |
-| Tumblr / Medium (2nd account) | offpage/tumblr-tensile-shed-types.md | READY to post |
+| Blogger (blogspot) | offpage/blogger-pvc-fabric-shades-guide.md | LIVE https://tsptensile-lahore.blogspot.com/2026/12/pvc-fabric-shades-simple-buyers-guide.html (found live 2026-12-09) |
+| Tumblr / Medium (2nd account) | offpage/tumblr-tensile-shed-types.md | LIVE on Blogger https://tsptensile-lahore.blogspot.com/2026/12/7-types-of-tensile-sheds-and-where-each.html (Dec 2; found 2026-12-09) - do not repost elsewhere, write a new draft for Tumblr/Medium |
 | Google Sites | offpage/google-sites-tsp.md | LIVE https://sites.google.com/view/tsp-tensile-lahore (2026-12-07, single page; add photos later) |
 | Quora answers (4) | offpage/quora-answers.md | READY to post |
