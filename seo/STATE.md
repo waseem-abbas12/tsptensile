@@ -2,7 +2,7 @@
 
 Site: https://www.tsptensile.com · Vercel · repo waseem-abbas12/tsptensile
 Owner: Waseem Abbas (replies in Roman Urdu, never Hindi script). Engineer: Engr. Shaukat Rauf.
-Facts (only these): phone 0302 4001063 · open 24h · Ferozepur Road, Lahore · international grade PVC fabric · structural warranty up to 15 years · free site survey.
+Facts (only these): phone 0302 4001063 · open 24h · Workshops: Ferozepur Road, Lahore and G-12/4 near Suzuki Stop, Islamabad (owner confirmed 2026-12-10) · international grade PVC fabric · structural warranty up to 15 years · free site survey.
 Hard rules: no prices · no invented projects/reviews/facts · no "#1"/guarantee · no other brands/phones · never mention any other website of the owner · Google spam policies (no doorway/templated area pages, no generic "X vs Y", no link buying/exchanges/automation).
 
 ## IDs
