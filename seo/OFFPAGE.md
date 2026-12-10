@@ -56,3 +56,12 @@ Ready-to-paste articles are in seo/offpage/. Each is unique.
 | Tumblr / Medium (2nd account) | offpage/tumblr-tensile-shed-types.md | LIVE on Blogger https://tsptensile-lahore.blogspot.com/2026/12/7-types-of-tensile-sheds-and-where-each.html (Dec 2; found 2026-12-09) - do not repost elsewhere, write a new draft for Tumblr/Medium |
 | Google Sites | offpage/google-sites-tsp.md | LIVE https://sites.google.com/view/tsp-tensile-lahore (2026-12-07, single page; add photos later) |
 | Quora answers (4) | offpage/quora-answers.md | READY to post |
+
+## Directories 2026-12-10 (owner present; humans did sign-in/CAPTCHA)
+| Site | Status |
+|---|---|
+| Expat.com (Lahore, Housing & building contractors) | SUBMITTED 12-10 with waseem000094@gmail.com, needs email verify. Islamabad entry not yet |
+| Bing Places | Listing created, UNVERIFIED (needs full Lahore street address, then postcard PIN). Zip 54000 is a generic Lahore code, fix if known |
+| Foursquare | not done yet (MTE done first) |
+| UrduPoint business directory | bot check blocks automation; owner submits form by hand (Lahore + Islamabad) |
+| Bizpages, Pakistani Yellow Pages | not loading from automation browser; skipped |
