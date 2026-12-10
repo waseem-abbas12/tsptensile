@@ -152,6 +152,16 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Lifespan and care", paras: [
           "With correct tension and basic care, the fabric lasts about 20 years. Care is simple: rinse dust and smog off with water and a soft brush every few months, clear leaves before the monsoon, and call us if the fabric starts to sag or flap, because re-tensioning early prevents wear at the edges.",
         ] },
+        { h2: "How big should a tensile shade be?", items: [
+          "One car: plan a covered area of about 2.5 to 3 m wide by 5 to 5.5 m deep, so doors open fully and the bonnet and boot stay under the fabric.",
+          "Two cars side by side: about 5 to 6 m wide by 5 to 5.5 m deep; our two car parking shade page explains the layout car by car. A cantilever or wall mounted frame keeps the middle free of posts.",
+          "Clear height: keep the lowest point of the frame at least 2.4 m above the floor, more for SUVs, vans or a roof carrier, and check the gate swing at the survey.",
+          "Rain fall: every tensile shade needs a slope towards one edge and a planned drain point, so monsoon water lands on a drain or lawn, not on the neighbour's wall or your doorstep.",
+          "Lawns and rooftops: measure the seating area you want shaded, then add room on the sun side, because afternoon sun in Lahore comes in at an angle from the west.",
+        ] },
+        { h2: "Before monsoon: what we check on a Lahore tensile shade", paras: [
+          "Lahore's monsoon brings short, very heavy downpours. At the free site survey the engineer marks where the fabric will drain, whether a gutter or spout is needed, and that footings sit clear of soft or waterlogged ground. Our monsoon waterproof shade guide explains fabric slope, ponding and care before the rains.",
+        ] },
         { h2: "Choosing the right tensile shade for a Lahore home or business", items: [
           "Narrow DHA, Johar Town or Model Town driveway: a wall mounted or cantilever shade keeps posts out of the way.",
           "Front lawn or terrace: sail, umbrella or pyramid shapes give shade over seating with few posts.",
@@ -165,11 +175,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Which tensile shade is best for a small Lahore driveway?", a: "Usually a wall mounted or cantilever shade, because neither needs posts at the front where the car drives in. The engineer checks the wall and ground at the free survey." },
         { q: "Tensile shade aur fiber shade mein kya farq hai?", a: "Fiberglass sheet dhoop mein khud garam ho kar neeche garmi deti hai. Halke rang ka tensile fabric dhoop wapas karta hai, is liye neeche thanda rehta hai. Ye waterproof bhi hai aur dekhne mein bhi behtar lagta hai." },
         { q: "Do you make tensile shades for restaurants and rooftops in Lahore?", a: "Yes. We design rooftop and outdoor-seating shades with the right slope for rain and fixings checked for wind." },
+        { q: "Do gaariyon ke liye tensile shade kitna bara hona chahiye?", a: "Do gaariyon ke liye taqreeban 5 se 6 meter chaura aur 5 se 5.5 meter gehra shade theek rehta hai. Frame ki sab se neechi jagah kam az kam 2.4 meter oonchi rakhein; final size free site survey par engineer naap kar batata hai." },
         { q: "Lahore mein aap ki workshop kahan hai?", a: "Ferozepur Road, Lahore. Visit se pehle 0302 4001063 par call kar lein." },
         { q: "What is a tensile shade made of?", a: "A tensile shade is PVC coated polyester fabric stretched over a steel frame and held tight with cables and fittings. The steel carries the load into concrete footings, and the fabric's tension gives the shade its shape and lets it shed rain." },
         { q: "Tensile shade kitne saal chalta hai?", a: "Sahi tension aur thori dekh bhaal ke saath fabric taqreeban 20 saal chalta hai. Hamari structural warranty 15 saal tak hai, jis ki tafseel quotation mein likhi hoti hai." },
       ],
-      links: [["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-shade-cost-factors", "What changes the cost of a tensile shade"]],
+      links: [["/shade-selector", "Which shade do I need?"], ["/two-car-parking-shade", "Two car parking shade sizes"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-shade-cost-factors", "What changes the cost of a tensile shade"]],
     },
   },
   {
