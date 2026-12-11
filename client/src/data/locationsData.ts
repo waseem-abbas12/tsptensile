@@ -58,7 +58,7 @@ const FABRICS: CityPricing[] = [
   {
     material: "International grade PVC coated tensile fabric",
     priceRange: "",
-    durability: "Long life with correct tension and care (about 20 years)",
+    durability: "Long life with correct tension and care",
     warranty: "",
     bestFor: "Car parking shades, porch and wall mounted shades, school and mosque courtyards",
   },
