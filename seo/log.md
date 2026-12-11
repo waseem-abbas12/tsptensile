@@ -29,3 +29,4 @@
 2026-12-11: new: https://www.tsptensile.com/rooftop-gazebo-shade (roof slab, fixing and wind sections; Roman Urdu FAQ)
 2026-12-11: new: https://www.tsptensile.com/sloping-driveway-shade (level vs sloped roof, low-end clearance, ramp drainage; Roman Urdu FAQ)
 2026-12-11: new: https://www.tsptensile.com/clean-tensile-shade (cleaning steps, what not to use, pre-monsoon checks; Roman Urdu FAQ)
+2026-12-11: refreshed: https://www.tsptensile.com/hail-proof-shade-islamabad (hail net vs PVC fabric section + FAQ); /car-parking-shades (home driveway FAQ). Removed 'about 20 years' lifespan claims (site.ts, locationsData, gemini prompt) per no-lifespan rule. Core update: pre-announced 24 Nov, no end listed by Google; top-5 page titles held.
