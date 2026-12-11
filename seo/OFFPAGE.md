@@ -33,8 +33,8 @@ NAP (copy exactly):
 | 17 | Jamal's Yellow Pages (jamals.com) | NEEDS WASEEM: https://www.jamals.com/register (free 'Seller' account khud banayein aur Terms accept karein, phir Claude free company profile bharega; paid package nahi) (2026-12-09) | free basic listing, category tensile/shade structures | Claude (browser) |
 | 18 | b2bpakistan.com | SKIP (paid plan only; 2026-12-09) | - |
 | 19 | findpk.com | NEEDS WASEEM: https://findpk.com/login (free member account chahiye; Chrome mein 'Continue with Google' se khud sign in karein, phir Claude TSP ki alag free listing bharega) (2026-12-10) | free listing | Claude (browser) |
-| 20 | Houzz free pro profile | TODO | free basic profile with project photos (no paid trial) | Claude (browser) |
-| 21 | Source of Sources / Qwoted (expert quotes) | TODO | Engr. Shaukat Rauf expert profile; answer relevant journalist requests on shade/heat/construction | Waseem login, then Claude |
+| 20 | Houzz free pro profile | NEEDS WASEEM: https://www.houzz.com/pro?source=header (Houzz signed out; TSP ke liye alag free pro account khud banayein (sirf free basic), Terms khud accept karein aur Chrome mein signed in rehne dein, phir Claude profile bharega) (2026-12-11) | free basic profile with project photos (no paid trial) | Claude (browser) |
+| 21 | Source of Sources / Qwoted (expert quotes) | NEEDS WASEEM: https://app.qwoted.com/users/sign_in (signed out; TSP ke liye alag free expert account khud banayein, phir Claude profile bharega) (2026-12-11) | Engr. Shaukat Rauf expert profile; answer relevant journalist requests on shade/heat/construction | Waseem login, then Claude |
 | 22 | Client & partner mentions | TODO | ask real clients (schools, plazas, societies, architects) for a project mention with link; no link swaps | Waseem login, then Claude |
 | 23 | lookup.pk (phonebook.com.pk) | TODO | free basic listing; Cloudflare check needs Waseem once | Claude (browser) |
 | 24 | pakbd.com | TODO | free Pakistan business directory | Claude (browser) |
@@ -55,7 +55,7 @@ Ready-to-paste articles are in seo/offpage/. Each is unique.
 | Blogger (blogspot) | offpage/blogger-pvc-fabric-shades-guide.md | LIVE https://tsptensile-lahore.blogspot.com/2026/12/pvc-fabric-shades-simple-buyers-guide.html (found live 2026-12-09) |
 | Tumblr / Medium (2nd account) | offpage/tumblr-tensile-shed-types.md | LIVE on Blogger https://tsptensile-lahore.blogspot.com/2026/12/7-types-of-tensile-sheds-and-where-each.html (Dec 2; found 2026-12-09) - do not repost elsewhere, write a new draft for Tumblr/Medium |
 | Google Sites | offpage/google-sites-tsp.md | LIVE https://sites.google.com/view/tsp-tensile-lahore (2026-12-07, single page; add photos later) |
-| Quora answers (4) | offpage/quora-answers.md | READY to post |
+| Quora answers (4) | offpage/quora-answers.md | READY (Chrome ka Quora account 'Waseem Abbas' MTE answers ke liye use ho raha hai; TSP answers ke liye alag Quora profile chahiye, tab tak READY) |
 
 ## Directories 2026-12-10 (owner present; humans did sign-in/CAPTCHA)
 | Site | Status |
