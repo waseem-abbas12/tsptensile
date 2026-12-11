@@ -173,6 +173,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Book a free survey", paras: [CALL] },
       ],
       faqs: [
+        { q: "What is a tensile shed in Lahore?", a: "A tensile shed is another name for a tensile shade: PVC coated fabric tensioned over a steel frame. It is used over car parking, porches, lawns and commercial entrances, and stays cooler and quieter in rain than a sheet roof." },
         { q: "Which tensile shade is best for a small Lahore driveway?", a: "Usually a wall mounted or cantilever shade, because neither needs posts at the front where the car drives in. The engineer checks the wall and ground at the free survey." },
         { q: "Tensile shade aur fiber shade mein kya farq hai?", a: "Fiberglass sheet dhoop mein khud garam ho kar neeche garmi deti hai. Halke rang ka tensile fabric dhoop wapas karta hai, is liye neeche thanda rehta hai. Ye waterproof bhi hai aur dekhne mein bhi behtar lagta hai." },
         { q: "Do you make tensile shades for restaurants and rooftops in Lahore?", a: "Yes. We design rooftop and outdoor-seating shades with the right slope for rain and fixings checked for wind." },
@@ -233,6 +234,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Free site survey", paras: [CALL] },
       ],
       faqs: [
+        { q: "What is a tensile shed in Islamabad?", a: "A tensile shed is another name for a tensile shade: PVC coated fabric tensioned over a steel frame. It is used over car parking, porches, lawns and commercial entrances, and stays cooler and quieter in rain than a sheet roof." },
         { q: "How long does a tensile shade take in Islamabad?", a: "After the free survey and your approval, the frame and fabric are made in the workshop and fitted on site; most home shades are installed in a day once materials are ready. We confirm the timeline in the written quotation." },
         { q: "Kya tensile shade Islamabad ke ole (hail) bardasht kar leta hai?", a: "Ji haan, agar fabric sahi tension mein ho aur slope theek ho. Ole takra kar neeche phisal jate hain. Dheela ya seedha fabric hi kharab hota hai." },
         { q: "What should I prepare before the free survey in Islamabad?", a: "Keep the plot size or a rough sketch, the cars or people the shade must cover, the spot you want it on, and a few photos. Our engineer measures the rest on site. Call 0302 4001063 to book." },
@@ -677,6 +679,15 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       lead: "Beyond car shades, tensile fabric can cover large spaces with very little steel: entrance canopies, walkways, school grounds, mosque courtyards, rooftops and event areas. We design and build these tensile structures across Lahore.",
       image: "/images/walkway_pergola.jpg",
       sections: [
+        { h2: "What is a tensile structure (or tensile shed)?", paras: [
+          "A tensile structure is a roof made of PVC coated fabric pulled tight over a steel frame, so the fabric carries the load by tension. A tensile shed or tensile shade is the smaller, everyday form of the same idea, used over car parking, porches and walkways.",
+        ] },
+        { h2: "Parts of a tensile structure", items: [
+          "Membrane: the PVC coated fabric, welded at the seams and tensioned.",
+          "Steel frame and masts: carry the fabric and the wind load.",
+          "Cables and edge fittings: hold the fabric tight at its edges.",
+          "Anchors and foundations: concrete footings sized for the height and exposure of the site.",
+        ] },
         { h2: "Projects we take on", items: [
           "Entrance and drop-off canopies for plazas, hospitals and offices.",
           "Covered walkways between buildings.",
@@ -690,6 +701,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "What is a tensile shed?", a: "A tensile shed is another name for a tensile shade: PVC coated fabric tensioned over a steel frame. It is lighter and quieter in rain than a sheet roof, and it suits car parking, porches and large courtyards in Lahore." },
+        { q: "Is a tensile shade the same as a tensile structure?", a: "A tensile shade is the smaller, common form of a tensile structure. Larger tensile structures cover entrances, walkways, school grounds and event areas, and use the same tensioned fabric on a steel frame." },
+        { q: "Is a tensile structure waterproof?", a: "PVC coated fabric with welded seams is waterproof, but only if the shape has a clear fall so water runs off and does not pool. We design the slope, tension and drainage together at the survey." },
         { q: "Bade ilaqe ke liye tensile structure behtar kyun hai?", a: "Kyun ke ye kam steel mein bari jagah dhak leta hai, roshni andar aane deta hai aur sheet roof jitna garam nahi hota." },
         { q: "Do you build mosque and school shades in Lahore?", a: "Yes, including courtyards, assembly areas and walkways." },
       ],
@@ -715,12 +729,28 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Mosque courtyard shades.",
           "Restaurant terrace and rooftop shades.",
         ] },
+        { h2: "What is a tensile structure (or tensile shed) in Islamabad?", paras: [
+          "A tensile structure is a roof of PVC coated fabric pulled tight over a steel frame. A tensile shed or tensile shade is the smaller everyday version used over car parking, porches and courtyards, and the same method scales up to entrances, walkways and event areas.",
+        ] },
+        { h2: "Hail, wind and rain: what we design for", items: [
+          "A clear slope so rain and hail run off instead of pooling.",
+          "Fabric tensioned tight, because loose fabric collects water and stones.",
+          "Foundations and anchor bolts sized for the height and exposure of the site.",
+          "Steel primed and painted against rust for the wet months.",
+        ] },
+        { h2: "Free survey and written quotation", items: [
+          "Our Islamabad workshop is in G-12/4 near Suzuki Stop; the engineer visits and measures the site.",
+          "We advise on shape, fabric and fixing points.",
+          "You receive a written quotation before any work starts.",
+        ] },
         { h2: "Designed for the weather", paras: [
           "Tight fabric, generous slopes and foundations sized for exposure. Our G-12/4 workshop makes surveys and installation quick across Islamabad and Rawalpindi.",
           CALL,
         ] },
       ],
       faqs: [
+        { q: "What is a tensile shed?", a: "A tensile shed is another name for a tensile shade: PVC coated fabric tensioned over a steel frame. It suits car parking, porches, courtyards and commercial entrances in Islamabad and Rawalpindi." },
+        { q: "Can a tensile structure handle Islamabad hail?", a: "Yes, when the fabric is tight and has a clear slope, hail bounces and rolls off. Flat or loose fabric is what fails, so slope and tension are set at the design stage." },
         { q: "Islamabad mein tensile structure ke liye survey kaise hota hai?", a: "0302 4001063 par call ya WhatsApp karein. Engineer site par aa kar naap leta hai aur design batata hai." },
       ],
       links: [["/tensile-shade-islamabad", "Tensile shade in Islamabad"], ["/entrance-canopy", "Entrance canopies"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"]],
