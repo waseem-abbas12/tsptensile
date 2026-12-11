@@ -263,9 +263,59 @@ export const CITIES_DATA: Record<string, CityData> = {
     serviceAreas: ["DHA Karachi", "Clifton", "Bahria Town Karachi", "Gulshan-e-Iqbal", "PECHS & Shahrah-e-Faisal", "Korangi & SITE industrial areas"],
     stats: { projects: "4.9★", experience: "Engineer-led", warranty: "Free", rating: "4.9" },
     pricingGuide: FABRICS,
-    localProjects: gallery("Karachi"),
+    localProjects: gallery("Example design"),
     climateChallenge:
       "Sea air speeds up rust on bare steel, and the humidity and strong sun age cheap fabric fast. For Karachi we specify galvanized or properly primed and painted steel, stainless fittings where they matter, and UV-stable coated fabric.",
+    extraSections: [
+      {
+        h2: "Why coastal air changes the steel, not just the fabric",
+        paras: [
+          "Salt in the air settles on every exposed surface and, with humidity, attacks bare or thinly painted steel from the inside out. The most vulnerable points are weld joints, cut edges, bolt holes and the base of each post, where water and salt sit longest. For a Karachi car parking shade we therefore treat the frame as the main design decision and the fabric as the second.",
+          "A tensile frame is a light structure, so the steel sections are slim and every weld matters. We prefer to galvanize or to prime and paint in a full multi-coat system in the workshop, rather than finish the steel on site, because workshop conditions are dry and controlled.",
+        ],
+      },
+      {
+        h2: "Fixings, fittings and wind",
+        items: [
+          "Anchor bolts and base plates: stainless or hot-dip galvanized, with the base kept above standing water.",
+          "Cable ends, shackles and turnbuckles: stainless where the shade is close to the sea.",
+          "Weld seams and cut edges: sealed and repainted before the frame travels.",
+          "Wind: open plots near the coast catch steady sea breezes, so footings and post sections are sized for wind uplift and the fabric is kept tight.",
+          "Drainage: slope the roof so rinse water and rain run away from posts and the wall.",
+        ],
+      },
+      {
+        h2: "Fabric for sun, humidity and salt",
+        paras: [
+          "Strong sun and humid air ask the fabric to resist UV and keep its colour. A coated PVC fabric with a UV-stable top coat suits most car parking shades; PVDF coating is considered where a cleaner surface is wanted. Light colours reflect more sun, and a smooth coated surface rinses clean, so we suggest a fresh-water rinse from time to time to remove salt film.",
+        ],
+      },
+      {
+        h2: "Which design suits which Karachi site",
+        items: [
+          "Houses in DHA and Clifton: cantilever or wall mounted shades that keep the driveway clear.",
+          "Apartments and societies: double-side rows for resident and visitor parking.",
+          "Offices, showrooms and plazas: front-of-building canopies with brand colours.",
+          "Industrial areas such as SITE and Korangi: long wide-span staff parking rows.",
+        ],
+      },
+      {
+        h2: "Questions to ask any contractor about a coastal shade",
+        items: [
+          "Is the steel galvanized, or primed and painted in a multi-coat system, and where is it done?",
+          "Which fixings are stainless or galvanized?",
+          "How are weld seams and cut edges sealed?",
+          "What slope and drainage is planned so water does not sit at the posts?",
+          "Is the structural warranty (up to 15 years with us) clearly stated in writing, and what does it cover?",
+        ],
+      },
+      {
+        h2: "How a Karachi project is surveyed",
+        paras: [
+          "We do not have an office in Karachi. Our workshops are on Ferozepur Road in Lahore and in G-12/4, Islamabad, and Karachi projects are taken on request. Start with photos and rough measurements on WhatsApp 0302 4001063; we confirm the design direction and arrange the free site survey and written quotation from there. Our quotation lists the frame steel and coating system, fixings, fabric, foundations and structural warranty up to 15 years.",
+        ],
+      },
+    ],
     whyChoosePoints: [
       { title: "Corrosion protection", desc: "Galvanized or epoxy-primed frames for the coastal climate." },
       { title: "UV-stable fabric", desc: "Coated PVC/PVDF fabric that handles strong sun and humidity." },
@@ -275,6 +325,9 @@ export const CITIES_DATA: Record<string, CityData> = {
     faqs: [
       { question: "Do you work in Karachi?", answer: "We take on Karachi projects on request. Our workshops are in Lahore and Islamabad, so call 0302 4001063 to discuss the scope and timing." },
       { question: "How do you stop rust near the sea?", answer: "By using galvanized steel or a proper epoxy primer and paint system, and stainless fittings in exposed spots." },
+      { question: "Which parts of a shade rust first in coastal air?", answer: "Weld joints, cut edges, bolt holes and the base of the posts, where salt and water stay longest. Those get sealing and extra coating, and stainless or galvanized fixings." },
+      { question: "Do you have an office in Karachi?", answer: "No. Our workshops are in Lahore (Ferozepur Road) and Islamabad (G-12/4). Karachi projects start with photos and measurements on WhatsApp 0302 4001063, followed by a free survey." },
+      { question: "Karachi mein samandari hawa se shed ko kaise bachate hain?", answer: "Frame galvanized ya epoxy primer aur paint se tayyar hota hai, fittings stainless lagti hain aur fabric UV-stable hota hai. Free survey ke liye 0302 4001063 par call/WhatsApp karein." },
     ],
   },
 };
