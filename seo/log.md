@@ -24,3 +24,8 @@
 2026-12-08: audit (Tue): added hub links into /apartment-parking-shade, /bus-shelter-shade, /arch-parking-shade, /shade-net-hdpe (were 0-1 in-links)
 2026-12-09: refreshed: https://www.tsptensile.com/industrial-shed-lahore (sprint day 3: survey-prep checklist + steel shed or fabric shade sections, Roman Urdu FAQ, links to /monsoon-waterproof-shade and /farmhouse-parking-shade)
 2026-12-10: refreshed: https://www.tsptensile.com/tensile-shade-lahore (sprint day 4: 'How big should a tensile shade be?' sizing + pre-monsoon survey checks sections, Roman Urdu size FAQ, links to /two-car-parking-shade and /monsoon-waterproof-shade; Thu audit local detail = Lahore monsoon drainage survey)
+2026-12-11: refreshed: https://www.tsptensile.com/tensile-shade-islamabad (sprint day 5 TOP: 'How we size' + 'What happens at the free survey' sections, Roman Urdu survey-prep FAQ)
+2026-12-11: refreshed: https://www.tsptensile.com/pvc-fabric-shades (ask-before-comparing rate list, Roman Urdu FAQ linking cost factors)
+2026-12-11: new: https://www.tsptensile.com/rooftop-gazebo-shade (roof slab, fixing and wind sections; Roman Urdu FAQ)
+2026-12-11: new: https://www.tsptensile.com/sloping-driveway-shade (level vs sloped roof, low-end clearance, ramp drainage; Roman Urdu FAQ)
+2026-12-11: new: https://www.tsptensile.com/clean-tensile-shade (cleaning steps, what not to use, pre-monsoon checks; Roman Urdu FAQ)
