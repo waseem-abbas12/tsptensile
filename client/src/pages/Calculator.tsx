@@ -387,7 +387,6 @@ export default function CalculatorPage() {
                         </div>
                         <div style={{ display: "flex", gap: "12px", marginTop: "6px", fontSize: "11px", color: "#64748B" }}>
                           <span>🛡️ <strong>{fabric.warranty}</strong> Warranty</span>
-                          <span>⏳ <strong>{fabric.lifespan}</strong> Lifespan</span>
                           <span>📍 Origin: {fabric.origin}</span>
                         </div>
                       </div>

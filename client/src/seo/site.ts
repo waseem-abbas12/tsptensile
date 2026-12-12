@@ -1933,6 +1933,10 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       image: "/images/engineering_detail.jpg",
       sections: [
         { h2: "Car parking shed cost: what it depends on", items: ["Number of cars covered and the span of each bay.","Design: cantilever, 4-post, wall mounted or double-side.","Fabric grade and colour.","Foundation type for your soil and wind exposure.","Site access, working height and the number of days on site."] },
+        { h2: "Tensile fabric price in Pakistan: fabric-only or full shade?", paras: [
+          "Tensile fabric price in Pakistan depends on the fabric type, the area and what the quotation includes, so there is no single honest figure for every site. A fabric-only offer leaves out the steel frame, foundations, welding and installation, which are often the larger part of the work.",
+          "Fabric type matters first: PVC coated tensile fabric is waterproof and suits rain and sun, while HDPE shade net is breathable and mainly blocks sun. Then come the span, the steel, the number of bays and the site conditions. We give a written quotation after a free site survey in Lahore, Islamabad or Rawalpindi, so every factor is checked on site.",
+        ] },
         { h2: "Size and number of cars", paras: [
           "The covered area is the biggest factor. Covering one car in a porch is a very different job from a row of staff parking. Good design also allows extra length so doors open and the boot is covered, not just the roof of the car.",
         ] },
@@ -1970,12 +1974,14 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       ],
       faqs: [
         { q: "What decides the cost of a car parking shed in Pakistan?", a: "The number of cars, the span, the design, the fabric grade, the foundation and how easy the site is to work on. We give a written quotation after the free survey; try the shade selector first if you are not sure which design you need." },
+        { q: "Tensile fabric ki price Pakistan mein kitni hoti hai?", a: "Fabric ki qisam (PVC ya HDPE net), span, steel, bays aur jagah ki halat par depend karti hai, is liye ek rate sab ke liye durust nahi. Free site survey ke baad likhit quotation milti hai. Call: 0302 4001063." },
+        { q: "Is tensile fabric price the same as the full shade price?", a: "No. Fabric is only one part; the steel frame, foundations, welding and installation are separate work. Ask for a written quotation that lists all of them after a free site survey." },
         { q: "Shade ki qeemat phone par kyun nahi batate?", a: "Kyun ke qeemat size, design, fabric, foundation aur jagah ki halat par depend karti hai. Phone par andaza galat ho sakta hai, is liye hum free site survey ke baad likhit quotation dete hain." },
         { q: "Why is a cantilever shade usually more work than a 4-pole shade?", a: "All the load sits on posts on one side, so the posts, arms and footings must be heavier to keep the front open." },
         { q: "Does a cheaper quotation mean the same shade?", a: "Not necessarily. Compare fabric type, steel sizes, footing details, paint and warranty terms line by line." },
         { q: "Kya quotation ke liye pehle drawing bhejni hogi?", a: "Zaroori nahi. Gaari ki tadad, jagah ki photos aur plot plan bhej dein. Hum free survey par size aur height confirm karke likhit quotation dete hain." },
       ],
-      links: [["/two-car-parking-shade", "Two car parking shade"], ["/shade-selector", "Shade selector"], ["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/plaza-parking-shade-lahore", "Plaza parking shade in Lahore"], ["/car-shade-society-approval", "Car shade society approval"]],
+      links: [["/two-car-parking-shade", "Two car parking shade"], ["/shade-selector", "Shade selector"], ["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/plaza-parking-shade-lahore", "Plaza parking shade in Lahore"], ["/car-shade-society-approval", "Car shade society approval"], ["/pvc-fabric-shades", "PVC tensile fabric guide"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
     },
   },
   {
@@ -2258,7 +2264,16 @@ const APP_ROUTES: SeoRoute[] = [
     { q: "Ghar ke porch ke liye kaunsa shade behtar hai?", a: "Agar deewar mazboot ho to wall mounted shade, warna 2 ya 4 poles wala porch shade. Arch ya pyramid shape ghar ke front ke sath acha lagta hai. Final faisla site survey par hota hai." },
     { q: "Which parking shed design should I choose for my car?", a: "Choose a wall mounted shed when the wall is strong and the driveway is narrow, a cantilever shed when you want no post in front of the car, a 4-post shed for a free-standing bay, and a double-side shed for rows of cars. Our engineer confirms the design at a free site survey." },
   ] },
-  { path: "/contact", title: "Contact TSP Tensile | Free Site Survey | 0302 4001063", description: "Call or WhatsApp 0302 4001063 (open 24 hours) for a free site survey in Lahore, Islamabad or Rawalpindi. Workshops: Ferozepur Road and G-12/4.", priority: 0.7, summary: { h1: "Contact TSP Tensile", text: "Call or WhatsApp 0302 4001063 at any time — we are open 24 hours. Tell us your city and area, roughly how many cars or how much space you want to cover, and send a photo of the space if you can. We will book a free site survey, where our engineer measures, checks the wall or ground, and discusses designs and colours, and then send a written quotation. Lahore workshop: Ferozepur Road, Lahore. Islamabad workshop: G-12/4, near Suzuki Stop, Islamabad. We serve Lahore, Islamabad and Rawalpindi, and take on Karachi projects on request." } },
+  { path: "/contact", title: "Contact TSP Tensile | Free Site Survey | 0302 4001063", description: "Call or WhatsApp 0302 4001063 (open 24 hours) for a free site survey in Lahore, Islamabad or Rawalpindi. Workshops: Ferozepur Road and G-12/4.", priority: 0.7, summary: { h1: "Contact TSP Tensile", text: "Call or WhatsApp 0302 4001063 at any time — we are open 24 hours. Tell us your city and area, roughly how many cars or how much space you want to cover, and send a photo of the space if you can. We will book a free site survey, where our engineer measures, checks the wall or ground, and discusses designs and colours, and then send a written quotation. Lahore workshop: Ferozepur Road, Lahore. Islamabad workshop: G-12/4, near Suzuki Stop, Islamabad. We serve Lahore, Islamabad and Rawalpindi, and take on Karachi projects on request.", sections: [
+    { h2: "Free site survey: what happens after you call", paras: [
+      "Step 1: call or WhatsApp 0302 4001063 and tell us your city, area and how many cars or how much space you want to cover. Step 2: send a photo of the spot, the gate and the boundary wall if you can. Step 3: we book a free site survey at a time that suits you.",
+      "At the survey our engineer measures the space, checks the wall or ground where posts will stand, looks at drainage and wind, and discusses designs and colours. Step 4: we send a written quotation that lists the fabric, steel frame, foundations and installation, with the structural warranty terms (up to 15 years) written in it.",
+    ], links: [["/shade-selector", "Which shade do I need?"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"]] },
+    { h2: "Where we work and when we are open", paras: [
+      "Lahore: our workshop is on Ferozepur Road, Lahore. Islamabad: our workshop is in G-12/4, near Suzuki Stop, Islamabad. Rawalpindi: surveys are arranged from the Islamabad workshop. We also take on projects in other cities on request.",
+      "The line 0302 4001063 is open 24 hours for calls and WhatsApp. TSP Tensile is led by Engr. Shaukat Rauf, and every quotation comes after a free site survey.",
+    ], links: [["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/car-parking-shades-rawalpindi", "Car parking shades in Rawalpindi"], ["/about", "About TSP Tensile"]] },
+  ] } },
 ];
 
 // Phone number in the Google result itself (title / meta description), so a searcher
