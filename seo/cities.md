@@ -31,3 +31,11 @@ Each page: answer in first 2 sentences, sizes table, 5 FAQs (one Roman Urdu), su
 ## Needs from owner (once)
 - Confirm which of these cities each business really installs in, and typical survey and lead time from Lahore or Islamabad.
 - Any real project photos from these cities with true captions.
+
+## Measured demand (Ubersuggest, 12 Dec 2026, monthly searches, 10 = lowest reported slot)
+- Karachi: "car parking shade" 70, "parking shade" 40, most other phrases 10.
+- Faisalabad: "car parking shade" 10, "parking shade" 10.
+- Multan: "car parking shade" 10, "parking shade" 10.
+- Peshawar, Sialkot: not measured yet (daily report limit); check next day.
+- Read: Karachi is the only one of these with real measured demand. The other cities are small, so keep one solid page each and spend effort on Lahore and Islamabad (Lahore "tensile shade" 210).
+- Status: all 5 city pages live and "Submitted and indexed" in Google (URL inspection, 12 Dec 2026).
