@@ -12,10 +12,10 @@ const images = {
 };
 
 const materials = [
-  { name: "PVC-coated Polyester", tensile: "2,800 N/5cm", tear: "350 N", lifespan: "20–25 yr", weight: "900–1,050 g/m²", fire: "Class B1", uses: "Commercial, institutional, permanent" },
-  { name: "HDPE Shade Cloth", tensile: "480 N/5cm", tear: "120 N", lifespan: "5–8 yr", weight: "180–330 g/m²", fire: "Class E", uses: "Residential, agricultural, budget" },
-  { name: "PTFE / Glass Fibre", tensile: "5,200 N/5cm", tear: "720 N", lifespan: "30+ yr", weight: "1,100–1,400 g/m²", fire: "Class A1 (non-combustible)", uses: "Premium, landmark, airport" },
-  { name: "ETFE Foil", tensile: "3,900 N/5cm", tear: "280 N", lifespan: "40+ yr", weight: "150–300 g/m²", fire: "Class B1", uses: "Ultra-premium, botanical, roofing" },
+  { name: "PVC-coated Polyester", tensile: "2,800 N/5cm", tear: "350 N", weight: "900–1,050 g/m²", fire: "Class B1", uses: "Commercial, institutional, permanent" },
+  { name: "HDPE Shade Cloth", tensile: "480 N/5cm", tear: "120 N", weight: "180–330 g/m²", fire: "Class E", uses: "Residential, agricultural, budget" },
+  { name: "PTFE / Glass Fibre", tensile: "5,200 N/5cm", tear: "720 N", weight: "1,100–1,400 g/m²", fire: "Class A1 (non-combustible)", uses: "Premium, landmark, airport" },
+  { name: "ETFE Foil", tensile: "3,900 N/5cm", tear: "280 N", weight: "150–300 g/m²", fire: "Class B1", uses: "Ultra-premium, botanical, roofing" },
 ];
 
 const principles = [
@@ -87,7 +87,6 @@ export default function EngineeringPage() {
                     <th>Material</th>
                     <th>Tensile strength</th>
                     <th>Tear strength</th>
-                    <th>Lifespan</th>
                     <th>Weight</th>
                     <th>Fire rating</th>
                     <th>Best for</th>
@@ -99,7 +98,6 @@ export default function EngineeringPage() {
                       <td><strong>{m.name}</strong></td>
                       <td>{m.tensile}</td>
                       <td>{m.tear}</td>
-                      <td>{m.lifespan}</td>
                       <td>{m.weight}</td>
                       <td>{m.fire}</td>
                       <td>{m.uses}</td>

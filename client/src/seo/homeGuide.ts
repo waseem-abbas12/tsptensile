@@ -57,6 +57,73 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
         ["/car-parking-shades-rawalpindi", "Car parking shades in Rawalpindi"],
       ],
     },
+    {
+      h2: "Which tensile shade suits your place?",
+      paras: [
+        "Homes: a car porch or driveway is usually covered with a wall mounted, cantilever, arch or 4-pole shade. A wall mounted shade uses your boundary or house wall for one side, so it needs fewer posts. A cantilever keeps the space in front of the car free of posts, which helps in a narrow driveway or next to a gate.",
+        "Offices, plazas and apartment buildings: long rows of cars suit double-side or cantilever parking shades, with equal bays so each tenant or flat has a clearly covered space. Schools, mosques and bus stops use walkway and entrance canopies that keep rain and sun off the people who wait or walk under them.",
+        "Factories, warehouses and workshops: a tensile fabric roof can cover staff and visitor parking, loading bays and open yards, while a steel shed roof suits storage that needs full enclosure. Restaurants, rooftops, farmhouses and swimming pools use sail, umbrella and pyramid shapes to create shaded seating and lawns.",
+        "If you are not sure which design fits, answer four short questions in our free shade selector, then book a free site survey so the engineer can confirm the choice on site.",
+      ],
+      links: [
+        ["/shade-selector", "Free shade selector"],
+        ["/cantilever-parking-shade", "Cantilever parking shade"],
+        ["/wall-mounted-shade-lahore", "Wall mounted shade"],
+        ["/double-side-parking-shade", "Double-side parking shade"],
+        ["/factory-parking-shade", "Factory parking shade"],
+      ],
+      figs: [{ src: "/images/project_cantilever_parking.jpg", alt: "Cantilever car parking shade in PVC tensile fabric built by TSP Tensile", caption: "A cantilever car parking shade: posts on one side keep the front of the car free." }],
+    },
+    {
+      h2: "Fabric shade or sheet roof over your car?",
+      paras: [
+        "A PVC fabric shade is tensioned over a steel frame and sheds rain and sun. Polycarbonate or metal sheet roofs are the other common choice for a car shed. The main differences are how hot it gets under the roof, how loud rain sounds on it, how it copes with hail, how it looks, and how many posts it needs.",
+        "Fabric gives a lighter look and usually needs fewer or slimmer posts for the same span, while sheets suit buyers who want a rigid flat roof. Our engineer explains both options at the free survey and helps you choose on the basis of your site, not a fixed preference.",
+      ],
+      links: [
+        ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"],
+        ["/waterproof-car-shade", "Waterproof car roof shade"],
+      ],
+    },
+    {
+      h2: "Looking after your tensile shade",
+      paras: [
+        "A tensile shade needs simple care: rinse dust and smog off the fabric with water and a soft cloth or brush, keep gutters and drains clear before the monsoon, and have the bolts, tension and fabric edges checked from time to time. Avoid harsh chemicals and sharp tools on the fabric.",
+        "If a fabric is old or damaged, it can often be replaced on the existing steel frame after a survey of the frame and footings. Call 0302 4001063 and our team will advise.",
+      ],
+      links: [
+        ["/clean-tensile-shade", "How to clean a tensile shade"],
+        ["/tensile-fabric-replacement", "Tensile fabric replacement"],
+        ["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"],
+      ],
+    },
+    {
+      h2: "What to prepare before you call for a free site survey",
+      paras: [
+        "You do not need drawings. Tell us your city and area, how many cars or how much space you want to cover, and the tallest vehicle that will park under the shade, including vans and buses if any. A few photos of the spot and of the gate and boundary wall help us suggest a design before we visit.",
+        "If your society or authority has given any rules in writing, keep them handy; we check height, boundary and gate clearance against them at the survey. At the survey our engineer measures the space, checks the wall or ground where the posts will stand, notes drainage and wind exposure, and talks through designs and colours with you.",
+        "After the survey we send a written quotation that lists the fabric, steel frame, foundations and installation, so you can compare it line by line with any other offer. Call or WhatsApp 0302 4001063 at any time; we are open 24 hours.",
+      ],
+      links: [
+        ["/tensile-shade-cost-factors", "What changes the cost of a shade"],
+        ["/car-shade-society-approval", "Society approval for car shades"],
+        ["/contact", "Book a free site survey"],
+      ],
+    },
+    {
+      h2: "Why customers choose TSP Tensile",
+      paras: [
+        "Our own workshops. We fabricate in our own workshop on Ferozepur Road, Lahore and another in G-12/4, Islamabad, so the steel and the welded fabric are made by our team rather than outsourced, and Rawalpindi surveys are quick to arrange from Islamabad.",
+        "International-grade PVC fabric. We use international-grade PVC coated tensile fabric that is waterproof and blocks sun, welded and tensioned over a steel frame designed for the wind and rain at your site.",
+        "Engineer-led work. The company is led by Engr. Shaukat Rauf, and every job starts with a free site survey and a written quotation, with the warranty terms written in it. We offer a structural warranty of up to 15 years, with exact terms in the quotation.",
+        "Always reachable. Our phone line, 0302 4001063, is open 24 hours for calls and WhatsApp, so you can send photos of your space in the evening and get an answer without waiting for office hours.",
+      ],
+      links: [
+        ["/about", "About TSP Tensile"],
+        ["/projects", "Our projects"],
+        ["/pvc-fabric-shades", "PVC fabric shades"],
+      ],
+    },
   ],
   faqs: [
     { q: "Is a tensile shade waterproof?", a: "Yes, when it is made from PVC coated tensile fabric on a sloped, properly tensioned frame, rain runs off instead of pooling. HDPE shade net is different: it is breathable and does not stop rain. Free site survey on 0302 4001063 (open 24 hours)." },
