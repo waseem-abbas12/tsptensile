@@ -2190,7 +2190,7 @@ const APP_ROUTES: SeoRoute[] = [
     faqs: HOME_GUIDE.faqs,
     summary: {
       sections: HOME_GUIDE.sections,
-      h1: "Car Parking Shades, Tensile Sheds & PVC Fabric Shades",
+      h1: "Tensile Shades, Car Parking Shades & PVC Fabric Shades",
       text: "TSP Tensile (Tensile Shed & PVC Fabric) designs, fabricates and installs car parking shades, porch and wall mounted shades, tensile structures and steel sheds in Lahore, Islamabad and Rawalpindi. Workshops on Ferozepur Road, Lahore and in G-12/4, Islamabad. We use international grade PVC coated tensile fabric that is waterproof, heat proof and UV-protected, on steel frames made in our own workshops. Choose from cantilever shades with no front columns, wall mounted shades for narrow driveways, 4-pole and double-side parking shades for offices and plazas, and sail, arch and pyramid shapes where the look matters. Every job starts with a free site survey by our engineer, led by Engr. Shaukat Rauf, followed by a written quotation. Open 24 hours — call or WhatsApp 0302 4001063.",
       links: [...CITY_LINKS, ["/car-parking-shades", "Car parking shades"], ["/tensile-shade-lahore", "Tensile shade Lahore"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/contact", "Free site survey"]],
     },

@@ -39,3 +39,4 @@
 2026-12-12: refreshed: https://www.tsptensile.com/cantilever-parking-shade (cantilever vs wall mounted section, van/coaster FAQ, links to new plaza and height pages)
 2026-12-12: refreshed: https://www.tsptensile.com/tensile-shade-cost-factors (before-quotation checklist, Roman Urdu FAQ, links to new plaza and approval pages)
 2026-12-12: city pages for Multan, Sialkot, Faisalabad, Peshawar indexed; Karachi updated and re-requested. Measured volumes added to seo/cities.md.
+2026-12-12: refreshed: https://www.tsptensile.com/ (home: H1 now leads with 'Tensile Shades', 'What is a tensile shade?' 2-sentence answer, PVC coated vs HDPE net section, 'Is a tensile shade waterproof?' FAQ; title unchanged). GSC 14 Nov-10 Dec: 'tensile shade' 223 impr, pos 8.4, 1 click.
