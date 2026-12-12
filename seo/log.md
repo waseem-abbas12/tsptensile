@@ -38,3 +38,4 @@
 2026-12-12: new: https://www.tsptensile.com/car-shade-society-approval (questions for DHA/Bahria/CDA office, survey checklist, Roman Urdu FAQ; no invented rules)
 2026-12-12: refreshed: https://www.tsptensile.com/cantilever-parking-shade (cantilever vs wall mounted section, van/coaster FAQ, links to new plaza and height pages)
 2026-12-12: refreshed: https://www.tsptensile.com/tensile-shade-cost-factors (before-quotation checklist, Roman Urdu FAQ, links to new plaza and approval pages)
+2026-12-12: city pages for Multan, Sialkot, Faisalabad, Peshawar indexed; Karachi updated and re-requested. Measured volumes added to seo/cities.md.
