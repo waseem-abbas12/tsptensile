@@ -38,16 +38,16 @@ LEADERSHIP & TEAM:
 
 CORE SOLUTIONS & FABRIC ENGINEERING:
 1. PVC-coated Polyester:
-   - Tensile Strength: 2,800 N/5cm, Lifespan: 20–25 years, Fire Class: B1, Weight: 900–1,050 g/m²
+   - Tensile Strength: 2,800 N/5cm, Fire Class: B1, Weight: 900–1,050 g/m²
    - Best for: Commercial car parking canopies, institutional covers, walkways, fully waterproof.
 2. HDPE Shade Cloth (High-Density Polyethylene):
-   - Tensile Strength: 480 N/5cm, Lifespan: 5–8 years, Fire Class: E, Weight: 180–330 g/m²
+   - Tensile Strength: 480 N/5cm, Fire Class: E, Weight: 180–330 g/m²
    - Best for: Residential villas, swimming pool shade, garden sails, breathable shade with up to 95% UV blockage.
 3. PTFE / Glass Fibre (Teflon-coated Glass):
-   - Tensile Strength: 5,200 N/5cm, Lifespan: 30+ years, Fire Class: A1 (non-combustible)
+   - Tensile Strength: 5,200 N/5cm, Fire Class: A1 (non-combustible)
    - Best for: Landmark architecture, airports, stadiums, luxury hotels, supreme self-cleaning with rainfall.
 4. ETFE Foil (Ethylene Tetrafluoroethylene):
-   - Tensile Strength: 3,900 N/5cm, Lifespan: 40+ years, Fire Class: B1, Light transmission up to 95%
+   - Tensile Strength: 3,900 N/5cm, Fire Class: B1, Light transmission up to 95%
    - Best for: Botanical domes, atrium skylights, transparent / cushion roofs.
 5. Retractable Awning & Pergola Systems:
    - Motorised aluminium frameworks with wind sensors that auto-retract above 45 km/h.
