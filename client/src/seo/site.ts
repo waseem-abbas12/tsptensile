@@ -6,7 +6,7 @@
 // phone 0302 4001063 only, owner Engr. Shaukat Rauf, open 24 hours.
 
 import { CITIES_DATA } from "../data/locationsData";
-import { HOME_GUIDE, type GuideSection } from "./homeGuide";
+import { HOME_GUIDE, PARKING_DESIGNS, type GuideSection } from "./homeGuide";
 
 export const SITE = {
   url: "https://www.tsptensile.com",
@@ -20,7 +20,8 @@ export const SITE = {
   image: "/images/hero.jpg",
 };
 
-export type Section = { h2: string; paras?: string[]; items?: string[] };
+export type Fig = { src: string; alt: string; caption: string; link?: [string, string] };
+export type Section = { h2: string; paras?: string[]; items?: string[]; figs?: Fig[] };
 export type Faq = { q: string; a: string };
 
 export interface SeoRoute {
@@ -796,6 +797,30 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Sundar and Quaid-e-Azam Industrial Estates, Kot Lakhpat, Raiwind Road, Ferozepur Road, Multan Road and farmhouses around Lahore.",
           CALL,
         ] },
+        { h2: "How wide and how high should an industrial shed be?", paras: [
+          "Clear span is the column-free width of the floor, and eave height is the clear height under the roof edge. Both come from what happens inside: pallet racking and forklifts need more eave height than a workshop bench line, and machines or production lines decide how far apart columns can stand.",
+          "Tell us the tallest thing that must pass under the eave, such as a loaded forklift mast, a truck or a crane hook, and we size the frame from that, not from a standard catalogue size.",
+        ], figs: [
+          { src: "/images/project_industrial_warehouse.jpg", alt: "Steel truss and corrugated sheet roof over a warehouse loading area", caption: "Steel truss frame with a corrugated sheet roof over a warehouse loading area." },
+        ] },
+        { h2: "Plain sheet or insulated panel roof for Lahore summers?", paras: [
+          "A plain steel sheet roof suits open storage, loading aprons and sheds where nobody works for long hours. An insulated panel has an insulating core between two steel skins, so less heat passes through than with a single sheet, which helps where people work under the roof in Lahore's summer.",
+          "Insulated panels also give quieter rain than a single thin sheet. Plain sheet is lighter and simpler to fix. Our engineer will suggest one after seeing how the shed is used.",
+        ] },
+        { h2: "How an industrial shed job runs, step by step", items: [
+          "Call or WhatsApp us and book a free site survey; our engineer visits and measures the plot.",
+          "We prepare the layout, span, height, door positions and roof type, and send a written quotation.",
+          "Steel is fabricated in our Lahore workshop on Ferozepur Road.",
+          "The team installs the frame, fixes the roof and cladding, and sets gutters and downpipes.",
+          "We check drainage and doors with you before handover.",
+        ], paras: [
+          "The time needed depends on the shed size, foundations and site access, so the timeline is confirmed in writing after the survey.",
+        ], figs: [
+          { src: "/images/project_factory_canopy.jpg", alt: "Curved canopy fixed to the side of a factory shed with a sheet roof", caption: "A curved canopy added at the side of a factory shed with a sheet roof." },
+        ] },
+        { h2: "Can an existing shed be extended?", paras: [
+          "Usually yes. We check the existing frame, column spacing and foundations first, then plan an extra bay or a side extension that ties into the old frame. If the old foundations cannot carry the added load, we say so at the survey and plan separate footings.",
+        ] },
         { h2: "What to have ready before the site survey", items: [
           "Plot size and the exact footprint you want covered, with any boundary walls, drains or overhead lines marked.",
           "What goes inside: racking height, machines, vehicles or animals. This sets the clear span and eave height.",
@@ -813,8 +838,11 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Industrial shed banwane se pehle kya tayar rakhna chahiye?", a: "Plot ka naap, andar kya rakhna hai (racking, machines, gaariyan ya janwar), darwazon ka size aur barish ke paani ka nikas. Ye maloomat hon to free site survey ke baad design aur likhit quotation jaldi tayar ho jati hai." },
         { q: "Industrial shed ki qeemat kis cheez par depend karti hai?", a: "Span, height, roof ki qisam, darwazon aur foundation par. Survey ke baad likhit quotation di jati hai." },
         { q: "Can an existing shed be extended?", a: "Usually yes, after our engineer checks the existing frame and foundations." },
+        { q: "Plain sheet aur insulated panel roof mein kya farq hai?", a: "Plain sheet halka aur sasta-saada hota hai, khuli storage ke liye theek hai. Insulated panel mein do sheet ke beech insulation hoti hai, is liye garmi kam andar aati hai aur jahan log kaam karte hain wahan behtar hai." },
+        { q: "How long does it take to build an industrial shed?", a: "It depends on the size of the shed, the foundations and site access. After the free site survey we confirm the timeline in writing with the quotation." },
+        { q: "Which areas of Lahore do you build industrial sheds in?", a: "Sundar and Quaid-e-Azam Industrial Estates, Kot Lakhpat, Raiwind Road, Ferozepur Road, Multan Road and farmhouses around Lahore. Call 0302 4001063 (open 24 hours)." },
       ],
-      links: [["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/motorcycle-parking-shade", "Motorcycle parking shade"], ["/factory-parking-shade", "Factory parking shade"], ["/monsoon-waterproof-shade", "Monsoon waterproof shades"], ["/farmhouse-parking-shade", "Farmhouse parking shade"]],
+      links: [["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/motorcycle-parking-shade", "Motorcycle parking shade"], ["/factory-parking-shade", "Factory parking shade"], ["/monsoon-waterproof-shade", "Monsoon waterproof shades"], ["/farmhouse-parking-shade", "Farmhouse parking shade"], ["/about", "About TSP Tensile"], ["/contact", "Book a free site survey"]],
     },
   },
   {
@@ -2220,7 +2248,12 @@ const APP_ROUTES: SeoRoute[] = [
   { path: "/about", title: "About TSP Tensile — Tensile Shed & PVC Fabric", description: "TSP Tensile (Tensile Shed & PVC Fabric) is led by Engr. Shaukat Rauf, with workshops in Lahore and Islamabad, open 24 hours.", priority: 0.6, summary: { h1: "About TSP Tensile", text: "TSP Tensile is the Tensile Shed & PVC Fabric business led by Engr. Shaukat Rauf. We design, fabricate and install car parking shades, porch and wall mounted shades, tensile canopies, walkway and entrance shades, school and mosque shades, pool and rooftop shades, and steel sheds. Our workshops are on Ferozepur Road in Lahore and in G-12/4, Islamabad, and we are open 24 hours. We use international grade PVC coated tensile fabric that is waterproof, heat proof and UV-protected, that performs well for many years when correctly tensioned and cared for. Steel frames are made in-house, and our structural work carries a warranty of up to 15 years with the exact terms written into each quotation. Every job begins with a free site survey." } },
   { path: "/about/ceo", title: "Engr. Shaukat Rauf | TSP Tensile", description: "Engr. Shaukat Rauf leads design and engineering at TSP Tensile (Tensile Shed & PVC Fabric).", priority: 0.4, summary: { h1: "Engr. Shaukat Rauf", text: "Engr. Shaukat Rauf leads design and engineering at TSP Tensile. He has more than 18 years of experience in structural steel and tensile work in Saudi Arabia and Pakistan, including work with Haif Trading & Contracting in Riyadh, SAJCO, Sarwar & Company, FWO and Descon. That background shapes how TSP Tensile works: every shade starts with a site survey, foundations and wall fixings are checked before anything is fabricated, frames are made in the company’s own workshops, and the fabric is tensioned properly so it lasts. Customers in Lahore, Islamabad and Rawalpindi can reach the team any time on 0302 4001063." } },
   { path: "/faq", title: "FAQs: Car Parking & Tensile Shades | TSP Tensile", description: "Answers about car parking and tensile shades: fabric, waterproofing, heat, life, approvals, surveys and installation time.", priority: 0.6, summary: { h1: "Frequently Asked Questions", text: "Common questions we answer every day. How is the price decided? By the number of cars, the size and design, the fabric and the foundation; we give a written quotation after a free site survey. Is the fabric waterproof and heat proof? Yes, international grade PVC coated tensile fabric keeps out rain and reflects sun. How long does it last? Many years with correct tension and basic care, and our structural work carries a warranty of up to 15 years. Which design fits a narrow driveway? A wall mounted or cantilever shade. Do I need society approval? Rules differ in DHA, Bahria Town and CDA sectors, so check before work; we help. How long does installation take? A typical home shade is fabricated and installed within days of approving the design." } },
-  { path: "/shade-selector", title: "Which Shade Do I Need? Shade Selector | TSP Tensile", description: "Answer four questions about your place, space, cars and priority to see which car parking, porch, tensile or sail shade suits you. Free, no prices.", priority: 0.7, summary: { h1: "Which shade do I need?", text: "A free planning tool: answer four quick questions about where the shade is going (home, office, school, factory, rooftop or pool), what the space is like (narrow driveway, along a wall or open area), how many cars it covers and what matters most (rain and hail protection, looks or free space), and see which shade type fits. Narrow driveways usually suit wall mounted or cantilever shades; one or two cars at home suit a porch shade in an arch, pyramid or sail shape; long rows of cars suit cantilever or double-side parking shades; rooftops and lawns suit umbrella and sail shades. For full rain protection choose PVC coated fabric rather than shade net. Our engineer confirms the choice at a free site survey.", links: [["/car-parking-shades", "Car parking shades"], ["/wall-mounted-shade-lahore", "Wall mounted shades"], ["/cantilever-parking-shade", "Cantilever shades"], ["/contact", "Free site survey"]] } },
+  { path: "/shade-selector", title: "Which Shade Do I Need? Shade Selector | TSP Tensile", description: "Answer four questions about your place, space, cars and priority to see which car parking, porch, tensile or sail shade suits you. Free, no prices.", priority: 0.7, summary: { h1: "Which shade do I need?", text: "A free planning tool: answer four quick questions about where the shade is going (home, office, school, factory, rooftop or pool), what the space is like (narrow driveway, along a wall or open area), how many cars it covers and what matters most (rain and hail protection, looks or free space), and see which shade type fits. Narrow driveways usually suit wall mounted or cantilever shades; one or two cars at home suit a porch shade in an arch, pyramid or sail shape; long rows of cars suit cantilever or double-side parking shades; rooftops and lawns suit umbrella and sail shades. For full rain protection choose PVC coated fabric rather than shade net. Our engineer confirms the choice at a free site survey.", links: [["/car-parking-shades", "Car parking shades"], ["/wall-mounted-shade-lahore", "Wall mounted shades"], ["/cantilever-parking-shade", "Cantilever shades"], ["/contact", "Free site survey"]], sections: [PARKING_DESIGNS] }, faqs: [
+    { q: "What shade is best for a narrow driveway?", a: "A wall mounted or cantilever shade, because neither needs posts at the front where the car drives in." },
+    { q: "Shade net or PVC fabric?", a: "Shade net lets air and some rain through and suits nurseries and sports areas. For cars and porches where you want to stay dry, PVC coated fabric is the right choice." },
+    { q: "Ghar ke porch ke liye kaunsa shade behtar hai?", a: "Agar deewar mazboot ho to wall mounted shade, warna 2 ya 4 poles wala porch shade. Arch ya pyramid shape ghar ke front ke sath acha lagta hai. Final faisla site survey par hota hai." },
+    { q: "Which parking shed design should I choose for my car?", a: "Choose a wall mounted shed when the wall is strong and the driveway is narrow, a cantilever shed when you want no post in front of the car, a 4-post shed for a free-standing bay, and a double-side shed for rows of cars. Our engineer confirms the design at a free site survey." },
+  ] },
   { path: "/contact", title: "Contact TSP Tensile | Free Site Survey | 0302 4001063", description: "Call or WhatsApp 0302 4001063 (open 24 hours) for a free site survey in Lahore, Islamabad or Rawalpindi. Workshops: Ferozepur Road and G-12/4.", priority: 0.7, summary: { h1: "Contact TSP Tensile", text: "Call or WhatsApp 0302 4001063 at any time — we are open 24 hours. Tell us your city and area, roughly how many cars or how much space you want to cover, and send a photo of the space if you can. We will book a free site survey, where our engineer measures, checks the wall or ground, and discusses designs and colours, and then send a written quotation. Lahore workshop: Ferozepur Road, Lahore. Islamabad workshop: G-12/4, near Suzuki Stop, Islamabad. We serve Lahore, Islamabad and Rawalpindi, and take on Karachi projects on request." } },
 ];
 
@@ -2328,6 +2361,7 @@ export function headHtml(route: SeoRoute) {
 }
 
 /** Static HTML placed inside #root so crawlers read the content before JS runs. Same text the app renders. */
+const figHtml = (figs?: Fig[]) => (figs || []).map((f) => `<figure><img src="${f.src}" alt="${esc(f.alt)}" width="1024" height="449" loading="lazy"><figcaption>${esc(f.caption)}${f.link ? ` <a href="${f.link[0]}">${esc(f.link[1])}</a>` : ""}</figcaption></figure>`).join("");
 export function bodyHtml(route: SeoRoute) {
   const link = ([href, label]: [string, string]) => `<li><a href="${href}">${esc(label)}</a></li>`;
   const nav = `<nav><a href="/">TSP Tensile</a> · <a href="/car-parking-shades">Car parking shades</a> · <a href="/pvc-fabric-shades">PVC fabric shades</a> · <a href="/solutions">Solutions</a> · <a href="/projects">Projects</a> · <a href="/locations">Locations</a> · <a href="/contact">Contact</a> · <a href="tel:${SITE.phoneIntl}">${SITE.phone}</a></nav>`;
@@ -2340,7 +2374,7 @@ export function bodyHtml(route: SeoRoute) {
   const footerWithCta = cta + footer;
   if (route.page) {
     const p = route.page;
-    const secs = p.sections.map((s) => `<h2>${esc(s.h2)}</h2>${(s.paras || []).map((x) => `<p>${esc(x)}</p>`).join("")}${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}`).join("");
+    const secs = p.sections.map((s) => `<h2>${esc(s.h2)}</h2>${(s.paras || []).map((x) => `<p>${esc(x)}</p>`).join("")}${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}${figHtml(s.figs)}`).join("");
     const faqs = p.faqs.length ? `<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}` : "";
     const img = p.image ? `<img src="${p.image}" alt="${esc(p.h1)}" width="1200" height="800" loading="eager">` : "";
     return `${nav}<main><p>${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lead)}</p>${img}${secs}${faqs}<h2>Related</h2><ul>${p.links.map(link).join("")}</ul></main>${footerWithCta}`;
@@ -2360,7 +2394,7 @@ export function bodyHtml(route: SeoRoute) {
   }
   const s = route.summary;
   if (!s) return nav + footerWithCta;
-  const secs = (s.sections || []).map((x) => `<h2>${esc(x.h2)}</h2>${x.paras.map((q) => `<p>${esc(q)}</p>`).join("")}${x.links ? `<ul>${x.links.map(link).join("")}</ul>` : ""}`).join("");
+  const secs = (s.sections || []).map((x) => `<h2>${esc(x.h2)}</h2>${x.paras.map((q) => `<p>${esc(q)}</p>`).join("")}${x.links ? `<ul>${x.links.map(link).join("")}</ul>` : ""}${figHtml(x.figs)}`).join("");
   const sfaqs = route.faqs?.length ? `<h2>Frequently asked questions</h2>${route.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}` : "";
   return `${nav}<main><h1>${esc(s.h1)}</h1><p>${esc(s.text)}</p>${s.links ? `<ul>${s.links.map(link).join("")}</ul>` : ""}${secs}${sfaqs}</main>${footerWithCta}`;
 }
