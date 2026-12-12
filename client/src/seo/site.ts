@@ -1385,7 +1385,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Will the fabric survive strong wind on a high roof?", a: "The shade is designed for rooftop wind with higher tension and a firm frame. Correct tension is what keeps the fabric from flapping, so we re-check it after installation." },
         { q: "Baarish ka paani kahan jayega?", a: "Fabric ka dhalaan chhat ki nali ki taraf rakha jata hai, ya gutter lagaya jata hai, taa ke paani mehmanon par na gire." },
       ],
-      links: [["/sail-shade", "Sail & hyper shades"], ["/umbrella-shade", "Umbrella shades"], ["/car-parking-shade-gulberg-lahore", "Car parking shade in Gulberg Lahore"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/rooftop-gazebo-shade", "Rooftop gazebo shade"]],
+      links: [["/sail-shade", "Sail & hyper shades"], ["/umbrella-shade", "Umbrella shades"], ["/car-parking-shade-gulberg-lahore", "Car parking shade in Gulberg Lahore"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/rooftop-gazebo-shade", "Rooftop gazebo shade"], ["/rooftop-water-tank-solar-shade", "Rooftop water tank and inverter shade"]],
       city: "Lahore",
     },
   },
@@ -1571,7 +1571,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Nursery ke liye net behtar hai ya PVC fabric?", a: "Jin paudon ko roshni aur hawa chahiye un ke liye net aam tor par behtar hai. Jo jagah barish se bilkul sookhi rakhni ho, jaise store ya counter, wahan PVC fabric shade behtar rehta hai." },
         { q: "Does shade net stop rain?", a: "No. Shade net is a knitted mesh, so rain passes through it. If an area must stay dry, it needs a coated fabric or another solid roof." },
       ],
-      links: [["/pvc-fabric-shades", "PVC fabric shades"], ["/industrial-shed-lahore", "Industrial sheds in Lahore"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
+      links: [["/pvc-fabric-shades", "PVC fabric shades"], ["/industrial-shed-lahore", "Industrial sheds in Lahore"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/cattle-shed-shade", "Cattle and livestock shade"]],
     },
   },
   {
@@ -2063,7 +2063,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Which design covers the most guest cars?", a: "A double-side parking shade, with one row of posts in the middle and cars parked on both sides, covers the most cars for the ground it uses." },
         { q: "Do you work on farmhouses outside the city?", a: "Yes. We cover farmhouses on Park Road and Chak Shahzad from our G-12/4 workshop in Islamabad, and farmhouses around Lahore from our Ferozepur Road workshop." },
       ],
-      links: [["/double-side-parking-shade", "Double-side parking shade"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/marquee-tensile-shade", "Marquee and shadi hall canopy"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/car-parking-shades", "car parking shade"]],
+      links: [["/double-side-parking-shade", "Double-side parking shade"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/marquee-tensile-shade", "Marquee and shadi hall canopy"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/car-parking-shades", "car parking shade"], ["/cattle-shed-shade", "Cattle and livestock shade"]],
     },
   },
   {
@@ -2103,7 +2103,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Can you add a roof over a padel court that is already built?", a: "Usually yes. We survey the court, glass fixings and drainage first, and place footings outside the court enclosure so the playing surface is not disturbed." },
         { q: "Is the canopy waterproof?", a: "Yes. PVC coated tensile fabric is waterproof, and the roof is shaped so rain runs off to the sides and into gutters, away from the court." },
       ],
-      links: [["/swimming-pool-shade", "Swimming pool shade"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
+      links: [["/swimming-pool-shade", "Swimming pool shade"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/cricket-nets-shade", "Cricket nets shade"]],
     },
   },
   {
@@ -2223,6 +2223,127 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Who checks the drawing, you or the society?", a: "The society or authority checks it against its own rules. We prepare the design and site details, and we can revise them to match the rules you receive." },
       ],
       links: [["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-bahria-town-lahore", "Car parking shade in Bahria Town Lahore"], ["/car-parking-shade-dha-islamabad", "Car parking shade in DHA Islamabad"]],
+    },
+  },
+  {
+    path: "/rooftop-water-tank-solar-shade",
+    title: "Rooftop Water Tank & Solar Inverter Shade | TSP Tensile",
+    description:
+      "Shade for rooftop water tanks, solar inverters and batteries: cooler water, less heat on equipment, wind-safe fixing and room for maintenance. Free survey.",
+    priority: 0.6,
+    page: {
+      eyebrow: "Rooftops · Tanks & inverters",
+      h1: "Rooftop Water Tank and Solar Inverter Shade",
+      lead: "A rooftop water tank or solar inverter shade is a small tensile canopy fixed over the equipment so direct summer sun no longer heats the water or the electronics. It keeps tank water noticeably cooler, protects inverters, batteries and cables from sun and rain, and leaves open sides and enough height for plumbers and technicians to work. We survey the roof, then design a light steel frame fixed to columns or the roof slab and cover it with waterproof PVC tensile fabric.",
+      image: "/images/engineering_detail.jpg",
+      sections: [
+        { h2: "Why shade a rooftop tank or inverter?", items: [
+          "Water tanks in full sun get hot in May and June; a fabric roof blocks the direct sun on the tank and lid.",
+          "Inverters and batteries work best when they are kept out of direct sun, so a shade helps them run cooler; follow the maker’s placement advice as well.",
+          "Rain and dust are kept off cable joints, breakers and the inverter body.",
+          "Plastic tanks, pipes and cable insulation age more slowly out of direct UV.",
+        ] },
+        { h2: "Size and height: leave room to work", paras: [
+          "We size the canopy from the equipment footprint plus a working margin on every side, so a technician can open the tank lid, reach valves and stand in front of the inverter. Height is set so a person can stand upright under the shade and the tank lid can be fully opened. Where tanks are on a raised stand, the canopy sits above the stand height rather than on the tank itself.",
+        ] },
+        { h2: "Fixing to the roof safely", paras: [
+          "Rooftops are the windiest part of a building, so the frame is the important part. Posts are fixed to existing RCC columns or beams, or bolted to the slab through base plates, after our engineer checks the roof on site. We avoid cutting into the waterproofing where possible, and seal every fixing that goes through it.",
+          "A low, simple shape (a flat sail with a clear fall, or a small pitched canopy) catches less wind than a tall one.",
+        ] },
+        { h2: "Airflow and solar panels", paras: [
+          "Inverters and battery cabinets need air around them, so the canopy has open sides and the fabric is kept well above the equipment. If solar panels are on the same roof, we position the canopy so it does not shade the panels during the main generating hours.",
+        ] },
+        { h2: "Rain, drainage and care", paras: [
+          "The fabric is given a clear slope so rain runs off away from the inverter and towards the roof drains. Care is simple: wash off dust with water once or twice a year and check the fixings after a big storm.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Does a shade make tank water cooler?", a: "It stops direct sun falling on the tank, which is what heats the water most in summer, so the water stays cooler than in an unshaded tank. Air still moves around the tank because the sides stay open." },
+        { q: "Kya inverter ke upar shade lagane se garmi kam hoti hai?", a: "Ji haan, seedhi dhoop inverter aur battery par nahi parti, is liye woh kam garam hote hain. Shade ke side khule rakhe jate hain taa ke hawa chalti rahe aur technician aaram se kaam kar sake." },
+        { q: "Will the frame damage my roof waterproofing?", a: "We fix to columns or beams where we can, and every fixing that passes through the slab is sealed. Our engineer checks the roof and its waterproofing at the free site survey first." },
+      ],
+      links: [["/rooftop-restaurant-shade-lahore", "Rooftop restaurant shade in Lahore"], ["/sail-shade", "Sail and hyper shades"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"]],
+    },
+  },
+  {
+    path: "/cricket-nets-shade",
+    title: "Cricket Nets & Sports Academy Shade | TSP Tensile",
+    description:
+      "Tensile shade over cricket nets and academy practice lanes: clear height, posts outside the lanes, even light, rain cover and wind design. Free site survey.",
+    priority: 0.6,
+    page: {
+      eyebrow: "Sports · Cricket nets",
+      h1: "Cricket Nets and Sports Academy Shade",
+      lead: "A cricket nets shade is a tensile fabric roof over practice lanes, so an academy or school can keep coaching through hot afternoons and light rain. It needs more clear height than most shades, posts kept outside the lanes and run-ups, and translucent fabric that spreads light evenly so batters can pick up the ball. We design and build these roofs for academies, schools and clubs in Lahore, Islamabad and Rawalpindi.",
+      image: "/images/project_sports_arena.jpg",
+      sections: [
+        { h2: "Clear height over the nets", paras: [
+          "Balls go up off the bat and bowlers need full arm height, so the roof must sit well above the top of the net frame. The academy decides how high its coaches want the roof; we design the steel frame and span around that height, with the net frame hung separately or fixed to our columns if planned in from the start.",
+        ] },
+        { h2: "Posts, lanes and run-ups", items: [
+          "Columns stand outside the lanes and away from the bowlers’ run-ups.",
+          "Several lanes side by side can share one continuous canopy, with columns only at the ends or between lane groups.",
+          "Long lanes are covered end to end, including the batter’s crease and the bowling end.",
+          "Footings are placed so they do not cut through artificial turf or the concrete strip under it.",
+        ] },
+        { h2: "Net, mesh or fabric roof?", paras: [
+          "Shade net cuts sun but lets rain through and wears faster. PVC coated tensile fabric keeps out both sun and rain, so practice continues after a shower. Translucent white fabric lets soft daylight through without hard shadows on the pitch.",
+        ] },
+        { h2: "Light, wind and side screens", paras: [
+          "Hard shadow lines across a pitch make the ball hard to see, which is why the fabric shape is set to avoid low sun shining straight down a lane. Open sides keep air moving. A long roof is a large wind surface, so posts sit on concrete footings sized by our engineer for the site’s wind exposure. Floodlights and fans are easier to fit when they are planned into the frame.",
+        ] },
+        { h2: "Care and survey", paras: [
+          "Hose off dust once or twice a year, keep balls and kit from being stored on the fabric, and have the tension checked after a storm. Every project starts with a free site survey of the ground, lanes and drainage.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Can you roof cricket nets that are already built?", a: "Usually yes. We survey the lanes, turf and drainage first, then place columns outside the lanes and run-ups so the existing nets keep working." },
+        { q: "Cricket nets par fabric lagane se ball nazar aati rahegi?", a: "Ji haan, safed translucent PVC fabric roshni ko barabar phailata hai, is liye pitch par gehre saaye nahi bante aur ball saaf nazar aati hai." },
+        { q: "Is the roof waterproof?", a: "Yes. PVC coated tensile fabric is waterproof, and the roof is given a fall so rain runs to the sides and away from the pitches." },
+      ],
+      links: [["/padel-court-shade", "Padel court shade"], ["/school-and-mosque-shades", "School and mosque shades"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/shade-net-hdpe", "Shade net vs PVC fabric"]],
+    },
+  },
+  {
+    path: "/cattle-shed-shade",
+    title: "Cattle & Livestock Shade for Farms | TSP Tensile",
+    description:
+      "Shade for cattle, buffaloes and goats on farms: open-sided steel frames, ventilation, roof height, drainage and easy cleaning. Free survey: 0302 4001063.",
+    priority: 0.6,
+    page: {
+      eyebrow: "Farms · Livestock",
+      h1: "Cattle and Livestock Shade for Farms",
+      lead: "A cattle shed shade is an open-sided steel frame with a fabric or sheet roof that keeps sun and rain off animals while letting air move freely. For dairy and livestock farms, the main design points are enough roof height for ventilation, a roof direction that keeps the floor shaded through the day, and a layout that is easy to clean and feed. We design and build livestock shades on farms around Lahore, Islamabad and Rawalpindi.",
+      image: "/images/project_steel_engineering.jpg",
+      sections: [
+        { h2: "Open sides and ventilation", paras: [
+          "Animals give off a lot of heat, so a livestock shade works best with open sides and a high roof that lets hot air rise and escape. Curtains on the windward side can be added for winter or driving rain and rolled up in summer.",
+        ] },
+        { h2: "Height, width and roof direction", items: [
+          "Eave height high enough for good airflow and for a tractor or trolley to pass where needed.",
+          "Width planned around the number of animals, feeding lanes and walkways.",
+          "Long axis set so the floor under the roof stays shaded for most of the day.",
+          "Clear spans where possible, so posts do not block cleaning and movement.",
+        ] },
+        { h2: "Fabric roof or steel sheet?", paras: [
+          "PVC coated tensile fabric reflects sun and stays cooler underneath than bare metal sheet, and it is quiet in rain. Steel or insulated sheet suits larger, fully enclosed barns. Many farms use fabric over open feeding and resting areas and sheet over stores; our engineer helps you decide at the survey. For calf pens or poultry where airflow matters more than rain cover, shade net is also an option.",
+        ] },
+        { h2: "Floors, drainage and cleaning", paras: [
+          "Water from the roof should be led away from the floor so the shed stays dry. Floors slope to a drain, troughs sit at the edge for easy filling, and posts are kept away from scraping lanes. Steel frames are primed and painted to resist moisture and manure, and fabric can be hosed down.",
+        ] },
+        { h2: "Planning and survey", paras: [
+          "Tell us the number and type of animals, how you feed and clean, and whether the shed may be extended later. We survey the land, check the ground for footings and plan a frame that can grow with the farm.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Is fabric strong enough for a cattle shed roof?", a: "Yes, PVC coated tensile fabric on a properly designed steel frame handles sun, rain and wind. Our structural work carries a warranty of up to 15 years, with the terms written in the quotation." },
+        { q: "Bhenson aur gaaye ke liye shed kitna ooncha hona chahiye?", a: "Shed itna ooncha hona chahiye ke garam hawa upar se nikal jaye aur zaroorat ho to trolley guzar sake. Hum survey par janwaron ki tadaad aur safai ke tareeqe dekh kar oonchai tay karte hain." },
+        { q: "Can the shed be extended later?", a: "Yes. We can design the frame in bays so more bays can be added in the same line when the herd grows." },
+      ],
+      links: [["/farmhouse-parking-shade", "Farmhouse parking shade"], ["/industrial-shed-lahore", "Industrial sheds in Lahore"], ["/shade-net-hdpe", "Shade net vs PVC fabric"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"]],
     },
   },
 ];
