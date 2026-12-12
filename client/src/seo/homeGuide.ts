@@ -3,6 +3,13 @@ export type GuideSection = { h2: string; paras: string[]; links?: [string, strin
 export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: string }[] } = {
   sections: [
     {
+      h2: "What is a tensile shade?",
+      paras: [
+        "A tensile shade is PVC coated fabric pulled tight over a steel frame, so it sheds rain and blocks the sun. It is used for car parking, porches, walkways and rooftops in Lahore, Islamabad and Rawalpindi.",
+      ],
+      links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/tensile-shade-islamabad", "Tensile shade in Islamabad"]],
+    },
+    {
       h2: "Tensile shades we make",
       paras: [
         "Tensile shades are steel-framed structures covered with tensioned PVC coated fabric that is waterproof, heat proof and UV-protected. We make tensile shades in several shapes, and the right one depends on your space, the number of cars and where the columns can stand.",
@@ -17,6 +24,13 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
         ["/walkway-canopy", "Walkway canopy"],
         ["/entrance-canopy", "Entrance canopy"],
       ],
+    },
+    {
+      h2: "Tensile shade fabric: PVC coated or HDPE shade net?",
+      paras: [
+        "PVC coated fabric is waterproof, so it keeps off rain as well as sun, and it is what we use for car parking and porch shades. HDPE shade net is breathable and only cuts the sun, so it suits gardens and open seating where rain cover is not needed.",
+      ],
+      links: [["/pvc-vs-pvdf-fabric", "PVC and PVDF fabric compared"], ["/shade-net-hdpe", "HDPE shade net"]],
     },
     {
       h2: "How a project runs from survey to handover",
@@ -41,6 +55,7 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
     },
   ],
   faqs: [
+    { q: "Is a tensile shade waterproof?", a: "Yes, when it is made from PVC coated tensile fabric on a sloped, properly tensioned frame, rain runs off instead of pooling. HDPE shade net is different: it is breathable and does not stop rain. Free site survey on 0302 4001063 (open 24 hours)." },
     { q: "Where can I get a tensile shade near me?", a: "We have a workshop on Ferozepur Road, Lahore and another in G-12/4, Islamabad, and we also work in Rawalpindi. Call or WhatsApp 0302 4001063 (open 24 hours) and our engineer will arrange a free site survey." },
     { q: "Which shade shape is best for a home car park?", a: "A cantilever shade keeps the space in front of the car free of columns, a wall mounted shade suits a narrow driveway, and a porch shade covers the car and the entrance together. The survey decides which fits your gate, wall and driveway width." },
     { q: "What fabric do you use for tensile shades?", a: "We use international grade PVC coated tensile fabric that is waterproof, heat proof and UV-protected, on steel frames made in our own workshop. Structural warranty is up to 15 years." },
