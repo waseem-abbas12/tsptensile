@@ -111,7 +111,7 @@ export const CITIES_DATA: Record<string, CityData> = {
       "Ferozepur Road, Kahna & Ashiana",
       "Sundar & Quaid-e-Azam Industrial Estates",
     ],
-    stats: { projects: "4.9★", experience: "Engineer-led", warranty: "Free", rating: "4.9" },
+    stats: { projects: "24 Hours", experience: "Engineer-led", warranty: "Free", rating: "" },
     pricingGuide: FABRICS,
     localProjects: gallery("Lahore"),
     climateChallenge:
@@ -159,7 +159,7 @@ export const CITIES_DATA: Record<string, CityData> = {
       "Blue Area & Jinnah Avenue",
       "Park Road & Chak Shahzad",
     ],
-    stats: { projects: "4.9★", experience: "Engineer-led", warranty: "Free", rating: "4.9" },
+    stats: { projects: "24 Hours", experience: "Engineer-led", warranty: "Free", rating: "" },
     pricingGuide: FABRICS,
     localProjects: gallery("Islamabad"),
     climateChallenge:
@@ -228,7 +228,7 @@ export const CITIES_DATA: Record<string, CityData> = {
       "Murree Road & Committee Chowk",
       "Gulistan Colony & Airport Road",
     ],
-    stats: { projects: "4.9★", experience: "Engineer-led", warranty: "Free", rating: "4.9" },
+    stats: { projects: "24 Hours", experience: "Engineer-led", warranty: "Free", rating: "" },
     pricingGuide: FABRICS,
     localProjects: gallery("Rawalpindi"),
     climateChallenge:
@@ -261,7 +261,7 @@ export const CITIES_DATA: Record<string, CityData> = {
     whatsapp: WA,
     address: "Projects on request (workshops in Lahore and Islamabad)",
     serviceAreas: ["DHA Karachi", "Clifton", "Bahria Town Karachi", "Gulshan-e-Iqbal", "PECHS & Shahrah-e-Faisal", "Korangi & SITE industrial areas"],
-    stats: { projects: "4.9★", experience: "Engineer-led", warranty: "Free", rating: "4.9" },
+    stats: { projects: "24 Hours", experience: "Engineer-led", warranty: "Free", rating: "" },
     pricingGuide: FABRICS,
     localProjects: gallery("Example design"),
     climateChallenge:

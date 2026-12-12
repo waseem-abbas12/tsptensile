@@ -49,8 +49,8 @@ export function TestimonialsSection() {
             </svg>
           </div>
           <div className="google-trust-text">
-            <strong>4.9 ★★★★★ Rating on Google Reviews</strong>
-            <span>Verified client reviews across Lahore, Islamabad, Karachi & Rawalpindi</span>
+            <strong>What our clients say</strong>
+            <span>Feedback from clients in Lahore, Islamabad and Rawalpindi</span>
           </div>
         </motion.div>
 
