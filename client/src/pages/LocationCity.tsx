@@ -114,7 +114,7 @@ export default function LocationCityPage(props?: LocationCityProps) {
           }}>
             <div>
               <strong style={{ display: "block", fontSize: "28px", fontFamily: "var(--serif)", color: "white" }}>{city.stats.projects}</strong>
-              <span style={{ fontSize: "11px", color: "var(--sage)", textTransform: "uppercase", letterSpacing: "0.08em" }}>Google Rating</span>
+              <span style={{ fontSize: "11px", color: "var(--sage)", textTransform: "uppercase", letterSpacing: "0.08em" }}>Open Every Day</span>
             </div>
             <div>
               <strong style={{ display: "block", fontSize: "28px", fontFamily: "var(--serif)", color: "white" }}>{city.stats.warranty}</strong>
