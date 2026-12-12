@@ -656,6 +656,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Showrooms and offices where a clean look matters.",
           "Homes where the driveway must stay clear but there is no strong wall.",
         ] },
+        { h2: "Cantilever or wall mounted: how to choose", paras: [
+          "Use a cantilever when there is no strong wall for the posts or when the front must stay open for cars and doors. A wall mounted shade is the better choice when a solid wall can carry one side, because it needs fewer posts and footings. The survey checks the wall, the soil and the open side before we recommend one.",
+        ] },
         { h2: "Engineering", paras: [
           "The posts carry a bending load, so they and their foundations are heavier than in a 4-pole shade. Our engineer sizes them for the reach, height and wind at your site.",
           CALL,
@@ -665,8 +668,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "What is a cantilever parking shed?", a: "It is a parking shed with posts on one side and a roof that reaches out over the cars, so there is no column in front. It suits busy parking where cars must drive in and doors must open freely." },
         { q: "Cantilever shade aur 4 pole shade mein kya farq hai?", a: "Cantilever mein column sirf peeche ek taraf hote hain aur aage sab khula rehta hai. 4 pole mein chaaron konon par column hote hain." },
         { q: "How far can a cantilever shade reach?", a: "It depends on the design and site; our engineer confirms the reach after the survey." },
+        { q: "Can a cantilever shade cover a van or a coaster?", a: "Yes, with a taller and wider bay. Tell us the tallest vehicle and we set the height and reach at the free survey." },
       ],
-      links: [["/double-side-parking-shade", "Double-side parking shade"], ["/arch-parking-shade", "Arch parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-porch-shade-lahore", "Car porch shade"]],
+      links: [["/double-side-parking-shade", "Double-side parking shade"], ["/arch-parking-shade", "Arch parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-porch-shade-lahore", "Car porch shade"], ["/high-vehicle-parking-shade", "Shade height for vans and buses"], ["/plaza-parking-shade-lahore", "Plaza parking shade in Lahore"]],
     },
   },
   {
@@ -1907,6 +1911,13 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Narrow lanes, rooftops or restricted working hours affect installation.",
           "Gutters, lighting and custom paint colours are extras.",
         ] },
+        { h2: "Before you ask for a quotation", items: [
+          "Number of cars and the bay size, including the width for doors to open.",
+          "Tallest vehicle that will use the shade, including vans and buses.",
+          "Photos of the spot and a plot plan with the gate and boundary wall marked.",
+          "Any society or authority rules you have received in writing.",
+          "Whether the shade is for a home, a plaza or a workplace, since access and hours differ.",
+        ] },
         { h2: "How to compare quotations", items: [
           "Fabric type and its expected life.",
           "Steel sizes, primer and paint or galvanising.",
@@ -1920,8 +1931,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Shade ki qeemat phone par kyun nahi batate?", a: "Kyun ke qeemat size, design, fabric, foundation aur jagah ki halat par depend karti hai. Phone par andaza galat ho sakta hai, is liye hum free site survey ke baad likhit quotation dete hain." },
         { q: "Why is a cantilever shade usually more work than a 4-pole shade?", a: "All the load sits on posts on one side, so the posts, arms and footings must be heavier to keep the front open." },
         { q: "Does a cheaper quotation mean the same shade?", a: "Not necessarily. Compare fabric type, steel sizes, footing details, paint and warranty terms line by line." },
+        { q: "Kya quotation ke liye pehle drawing bhejni hogi?", a: "Zaroori nahi. Gaari ki tadad, jagah ki photos aur plot plan bhej dein. Hum free survey par size aur height confirm karke likhit quotation dete hain." },
       ],
-      links: [["/two-car-parking-shade", "Two car parking shade"], ["/shade-selector", "Shade selector"], ["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"]],
+      links: [["/two-car-parking-shade", "Two car parking shade"], ["/shade-selector", "Shade selector"], ["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/plaza-parking-shade-lahore", "Plaza parking shade in Lahore"], ["/car-shade-society-approval", "Car shade society approval"]],
     },
   },
   {
@@ -2044,6 +2056,125 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Is the canopy waterproof?", a: "Yes. PVC coated tensile fabric is waterproof, and the roof is shaped so rain runs off to the sides and into gutters, away from the court." },
       ],
       links: [["/swimming-pool-shade", "Swimming pool shade"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
+    },
+  },
+  {
+    path: "/plaza-parking-shade-lahore",
+    title: "Plaza Parking Shade in Lahore: Tenant and Visitor Bays",
+    description:
+      "Plaza parking shade in Lahore for tenants and visitors: double-side rows, clear bay widths and monsoon drainage. Free site survey: 0302 4001063.",
+    priority: 0.75,
+    page: {
+      city: "Lahore",
+      eyebrow: "Plaza parking · Lahore",
+      h1: "Plaza Parking Shade in Lahore",
+      lead: "A plaza parking shade covers tenant and visitor bays with a tensile fabric roof on steel posts, so cars stay dry and shaded through the day. The layout is planned around how people park: double-side rows where the bays share one line of posts, clear lanes for turning, and drainage that carries monsoon water away from the bays. Send us your plot plan, the number of bays and the entry point, and we will confirm the layout at the free site survey.",
+      image: "/images/commercial.jpg",
+      sections: [
+        { h2: "Plan the bays first", items: [
+          "Count tenant bays and visitor bays separately, because visitors need easy entry from the road.",
+          "Keep a clear lane for reversing and turning, so a full row can leave at the same time.",
+          "Mark the gate and any pedestrian path before fixing posts, so no post blocks a door or a walkway.",
+        ] },
+        { h2: "Double-side rows or a single row", paras: [
+          "A double-side shade puts one line of posts between two rows of bays, so fewer posts cover more cars. A single row suits a narrow plot or a short frontage, where the posts sit along one edge. Our engineer checks the span for your bay width and vehicle size at the survey.",
+        ] },
+        { h2: "Drainage on a busy plaza", items: [
+          "Slope the roof so rain runs away from the bays and toward the drainage route.",
+          "Plan where the downpipes land, so water does not flow across the entry.",
+          "Check the ground level; a low corner of the plot needs a raised footing or a drain.",
+        ] },
+        { h2: "Height and wind for a plaza", paras: [
+          "Plaza shades are often wider and taller than home shades, so the steel and foundations are sized for the span and the wind exposure at your site. If delivery vans or buses enter the plaza, tell us their height at the survey.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "How many cars can one plaza parking shade cover?", a: "It depends on the plot width, the bay size and whether the rows are single or double-side. Send us the plan and the number of bays, and we will confirm the count at the free survey." },
+        { q: "Plaza mein visitor parking ke liye alag shade chahiye?", a: "Zaroori nahi, lekin aksar behtar hota hai. Visitor bays ko entry ke qareeb rakhein taake log asani se park karein, aur tenant bays andar ki taraf rakhein. Survey par hum is layout ko confirm karte hain." },
+        { q: "Can a plaza shade be fixed to a rooftop or a parking deck?", a: "That needs a different check. The roof slab, its load and the waterproofing decide whether fixing is safe, so we inspect the structure before we quote." },
+      ],
+      links: [["/double-side-parking-shade", "Double-side parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/high-vehicle-parking-shade", "Shade height for vans and buses"], ["/cantilever-parking-shade", "Cantilever parking shade"]],
+    },
+  },
+  {
+    path: "/high-vehicle-parking-shade",
+    title: "Parking Shade for SUVs, Vans and Coasters | TSP Tensile",
+    description:
+      "Shade height and clear bay size for SUVs, vans, coasters and school buses, planned on site. Free survey: 0302 4001063.",
+    priority: 0.75,
+    page: {
+      eyebrow: "Tall vehicles · Parking shade",
+      h1: "Parking Shade for SUVs, Vans and Coasters",
+      lead: "A parking shade for a van, a coaster or a school bus needs more clear height and a wider bay than a car shade, or the roof will catch the vehicle or block the entry. We set the height from the tallest vehicle that will use the bay, then add room for roof racks and the wind we expect at the site.",
+      image: "/images/project_cantilever_parking.jpg",
+      sections: [
+        { h2: "Height: measure the tallest vehicle", items: [
+          "Measure the roof height of the tallest vehicle, with its load and any roof rack.",
+          "Add clearance above the roof, so the vehicle does not touch the fabric when it enters or leaves.",
+          "Check the lowest point of the roof, usually the edge nearest the entry, because that is where a tall vehicle touches first.",
+        ] },
+        { h2: "Bay width and turning", items: [
+          "Coasters and buses need longer bays and a wider turning area than a car.",
+          "Two cars side by side need more width than the cars themselves, so doors can open.",
+          "Keep posts out of the swing path of the vehicle doors and mirrors.",
+        ] },
+        { h2: "What to plan for each vehicle", items: [
+          "Vans and minibuses: a tall clear height along the whole bay.",
+          "School buses and coasters: long bays, a clear drop-off area and room for morning traffic.",
+          "SUVs and pickups: the height is often set by the roof rack, so measure it.",
+        ] },
+        { h2: "Steel and wind for a tall shade", paras: [
+          "A tall shade catches more wind, so the steel sections and footings are sized for the height and the exposure at your site. Our engineer checks the height and span during the free survey and confirms them in the written quotation.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "What height is needed for a van or coaster parking shade?", a: "There is no single number, because the height depends on the vehicle, its roof rack and how it enters the bay. Tell us the tallest vehicle and we will confirm the clear height at the free survey." },
+        { q: "Bus ya van ke liye shade mein kitni jagah chahiye?", a: "Bus ya van ke liye bay ki lambai aur chaurai dono zyada chahiye, taake gaari asani se mud sake aur darwazay khul sakein. Apne gate aur parking ki size bhejein, hum survey par sahi jagah confirm karte hain." },
+        { q: "Will a tall shade stay stable in strong wind?", a: "It can, when the steel, footings and fabric are designed for the height and the wind at your site. We do not promise a wind rating without the survey and design." },
+      ],
+      links: [["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/plaza-parking-shade-lahore", "Plaza parking shade in Lahore"], ["/shade-selector", "Which shade do I need?"]],
+    },
+  },
+  {
+    path: "/car-shade-society-approval",
+    title: "Car Shade Approval from DHA, Bahria and CDA | TSP Tensile",
+    description:
+      "What to ask your society before a car shade: drawings, height and projection limits. Rules differ by society, so get them in writing. Call 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Approvals · Society parking",
+      h1: "Car Shade Approval: What to Ask DHA, Bahria and CDA",
+      lead: "Many societies and development authorities may ask for approval before a car shade is built, but the rules, the forms and the limits on height and projection differ from one society to another. Ask the society office for its current written rules, then bring those rules and your site plan to the free survey so the design fits them from the start.",
+      image: "/images/engineering_detail.jpg",
+      sections: [
+        { h2: "Questions to ask the society office", items: [
+          "Is a car shade allowed in front of the house, on the driveway, or only inside the plot line?",
+          "Is a drawing or site plan needed, and in what size or format?",
+          "What is the maximum height, and how far can the roof project past the plot line?",
+          "Is a fee, a no-objection letter or an inspection part of the process, and who signs it?",
+          "Are there rules on the roof material or colour?",
+        ] },
+        { h2: "What to bring to the survey", items: [
+          "The society rules or the written notice you received, if you have them.",
+          "A plot plan with the house, gate, driveway and boundary wall marked.",
+          "Photos of the spot, and the number and size of vehicles to cover.",
+        ] },
+        { h2: "Height and projection", paras: [
+          "A car shade is designed within the rules you receive, so the height, the reach of the roof and the position of the posts come from the society, not from us. If the society sets a limit, we design the shade to stay within it and show that limit on the drawing.",
+        ] },
+        { h2: "After approval", paras: [
+          "Keep the approval letter with your papers, and check the final shade position against the approved drawing before the work starts.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Do I need society approval for a car shade in DHA or Bahria?", a: "Possibly. Each society and authority has its own rules, so ask the office for the current written requirements before you order." },
+        { q: "Society approval ke bina shade lagwa sakte hain?", a: "Ye society ke rules par depend karta hai. Kai jagah pehle approval mangi jati hai, is liye pehle society office se poochein. Rules milne par hum design unke mutabiq banate hain." },
+        { q: "Who checks the drawing, you or the society?", a: "The society or authority checks it against its own rules. We prepare the design and site details, and we can revise them to match the rules you receive." },
+      ],
+      links: [["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-bahria-town-lahore", "Car parking shade in Bahria Town Lahore"], ["/car-parking-shade-dha-islamabad", "Car parking shade in DHA Islamabad"]],
     },
   },
 ];
