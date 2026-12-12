@@ -15,10 +15,11 @@ import { VideoGallerySection } from "@/sections/VideoGallerySection";
 import { ProcessSection } from "@/sections/ProcessSection";
 import { EngineeringSection } from "@/sections/EngineeringSection";
 import { FaqSection } from "@/sections/FaqSection";
-import { HomeGuideSection } from "@/sections/HomeGuideSection";
 import { ClosingSection } from "@/sections/ClosingSection";
 import { QuotePanel } from "@/components/QuotePanel";
 import { AnimatePresence } from "framer-motion";
+import { Link } from "wouter";
+import { HOME_GUIDE } from "@/seo/homeGuide";
 
 export default function Home() {
   useSEO({
@@ -54,8 +55,29 @@ export default function Home() {
       <VideoGallerySection />
       <ProcessSection onQuoteOpen={() => setQuoteOpen(true)} />
       <EngineeringSection onQuoteOpen={() => setQuoteOpen(true)} />
-      <HomeGuideSection />
       <FaqSection />
+      <section className="container" style={{ padding: "64px 0" }} aria-label="Tensile shades guide">
+        {HOME_GUIDE.sections.map((s) => (
+          <div key={s.h2} style={{ marginBottom: 32 }}>
+            <h2>{s.h2}</h2>
+            {s.paras.map((p) => <p key={p}>{p}</p>)}
+            {s.links && (
+              <ul>
+                {s.links.map(([href, label]) => (
+                  <li key={href}><Link href={href}>{label}</Link></li>
+                ))}
+              </ul>
+            )}
+          </div>
+        ))}
+        <h2>Tensile shade questions</h2>
+        {HOME_GUIDE.faqs.map((f) => (
+          <div key={f.q}>
+            <h3>{f.q}</h3>
+            <p>{f.a}</p>
+          </div>
+        ))}
+      </section>
       <ClosingSection onQuoteOpen={() => setQuoteOpen(true)} />
 
       <AnimatePresence>

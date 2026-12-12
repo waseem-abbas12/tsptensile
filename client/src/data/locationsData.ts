@@ -48,6 +48,7 @@ export interface CityData {
   climateChallenge: string;
   whyChoosePoints: { title: string; desc: string }[];
   faqs: CityFaq[];
+  extraSections?: { h2: string; paras?: string[]; items?: string[] }[];
 }
 
 const PHONE = "0302 4001063";
@@ -57,7 +58,7 @@ const FABRICS: CityPricing[] = [
   {
     material: "International grade PVC coated tensile fabric",
     priceRange: "",
-    durability: "Long life with correct tension and care (about 20 years)",
+    durability: "Long life with correct tension and care",
     warranty: "",
     bestFor: "Car parking shades, porch and wall mounted shades, school and mosque courtyards",
   },
@@ -110,7 +111,7 @@ export const CITIES_DATA: Record<string, CityData> = {
       "Ferozepur Road, Kahna & Ashiana",
       "Sundar & Quaid-e-Azam Industrial Estates",
     ],
-    stats: { projects: "4.9★", experience: "Engineer-led", warranty: "Free", rating: "4.9" },
+    stats: { projects: "24 Hours", experience: "Engineer-led", warranty: "Free", rating: "" },
     pricingGuide: FABRICS,
     localProjects: gallery("Lahore"),
     climateChallenge:
@@ -127,6 +128,8 @@ export const CITIES_DATA: Record<string, CityData> = {
       { question: "Kya ye shade barish mein leak karta hai?", answer: "Nahi. Coated PVC fabric poori tarah waterproof hai aur design mein slope rakha jata hai taake paani beh jaye aur kahin jama na ho." },
       { question: "How long does installation take in Lahore?", answer: "A typical home porch or 2-car shade is fabricated in our workshop and installed in a few days after the design is approved. Larger commercial jobs get a written schedule with the quotation." },
       { question: "Can you fix a shade to my house wall?", answer: "Yes, if the wall is solid brick or RCC. Our engineer checks it during the survey; for weak walls we add a steel back-frame or a slim column." },
+      { question: "What size car parking shed do I need in Lahore for 1, 2 or 3+ cars?", answer: "Plan roughly 2.5 to 3 metres of width and 5 to 6 metres of depth per car, plus a little overhang on the open side. One car usually fits a wall mounted or 2-post cantilever shade, two cars suit a wide cantilever or 4-post shade, and three or more cars are laid out as a double-side or multi-bay structure. Column positions are fixed at the free survey so gates and turning space stay clear." },
+      { question: "Which Lahore society or area should I choose a design for: DHA, Bahria Town or Johar Town?", answer: "DHA and Bahria Town homes usually have wide frontages, so cantilever and porch designs work well; Johar Town plots are often narrower, so wall mounted shades are common. Rules on height and projection differ by society, so confirm them first. See our DHA, Bahria Town, Johar Town and Gulberg Lahore pages for area notes." },
     ],
   },
 
@@ -134,13 +137,13 @@ export const CITIES_DATA: Record<string, CityData> = {
     slug: "islamabad",
     name: "Islamabad",
     region: "Islamabad Capital Territory",
-    h1: "Car Parking Shades & Tensile Structures in Islamabad",
+    h1: "Car Parking Sheds & Shades in Islamabad",
     tagline: "Wind and hail-ready tensile shades / Islamabad",
     metaTitle: "Car Parking Shades in Islamabad | Tensile Structures | TSP Tensile",
     metaDescription:
       "Car parking shades, tensile structures and PVC fabric canopies in Islamabad, designed for wind, hail and heavy rain. Workshop in G-12/4. Free site survey, call 0302 4001063.",
     heroSub:
-      "Car parking shades, porch shades and tensile canopies for homes, offices and plazas across Islamabad, made at our G-12/4 workshop and designed for the capital’s wind, hail and monsoon rain.",
+      "TSP Tensile designs, fabricates and installs car parking sheds and shades across Islamabad: wall mounted, 2-post, 4-post and cantilever designs in international grade PVC fabric. Every Islamabad shade is tensioned and sloped for Margalla wind, spring hail and monsoon rain, starts with a free site survey and carries a structural warranty of up to 15 years.",
     phone: PHONE,
     whatsapp: WA,
     address: "G-12/4 (near Suzuki Stop), Islamabad",
@@ -156,7 +159,7 @@ export const CITIES_DATA: Record<string, CityData> = {
       "Blue Area & Jinnah Avenue",
       "Park Road & Chak Shahzad",
     ],
-    stats: { projects: "4.9★", experience: "Engineer-led", warranty: "Free", rating: "4.9" },
+    stats: { projects: "24 Hours", experience: "Engineer-led", warranty: "Free", rating: "" },
     pricingGuide: FABRICS,
     localProjects: gallery("Islamabad"),
     climateChallenge:
@@ -172,6 +175,30 @@ export const CITIES_DATA: Record<string, CityData> = {
       { question: "Will a tensile shade survive hail in Islamabad?", answer: "A correctly tensioned shade with enough slope lets hail bounce and slide off. Loose or flat fabric is what gets damaged, so tension and slope are part of every Islamabad design." },
       { question: "Do you cover DHA and Bahria Town Islamabad?", answer: "Yes, along with all F, E, G and I sectors, B-17, Gulberg Greens and Park Road." },
       { question: "Where is your Islamabad workshop?", answer: "In G-12/4, near Suzuki Stop. Call 0302 4001063 before visiting." },
+      { question: "What size car parking shed do I need in Islamabad for 1, 2 or 3+ cars?", answer: "Plan roughly 2.5 to 3 metres of width and 5 to 6 metres of depth per car, plus overhang on the open side. One car usually suits a wall mounted or 2-post shade, two cars a 4-post or cantilever shade about 5.5 to 6 metres wide, and three or more cars a cantilever or double-side row. Our engineer confirms the size at the free site survey." },
+      { question: "Islamabad mein hawa aur ole (hail) ke liye parking shed kaisa hona chahiye?", answer: "Fabric poori tarah tight (tensioned) ho aur us mein munasib slope ho taake ole aur paani phisal kar gir jayein. Foundation hawa ke hisaab se design hoti hai aur khule ilaqon (DHA, Bahria Town, Park Road) mein posts aur bolts zyada mazboot rakhe jaate hain." },
+    ],
+    extraSections: [
+      {
+        h2: "Car parking sheds in Islamabad by number of cars",
+        paras: ["These are typical starting sizes; the final layout follows your driveway, gate and wall after the free site survey."],
+        items: [
+          "1 car: about 3 m wide x 5.5 m deep. Wall mounted (no posts) if the house wall is brick or RCC, otherwise a slim 2-post frame.",
+          "2 cars: about 5.5 to 6 m wide x 5.5 m deep. 4-post frame for open lawns, or a cantilever with posts on one side so both doors open freely.",
+          "3 or more cars: cantilever row with posts every 5 to 6 m along the back, or a double-side shade from a central spine for plazas, offices and apartment parking.",
+          "Clear height: usually 2.4 to 2.7 m at the low side so SUVs and vans fit, more if a delivery vehicle uses the space.",
+          "Slope and drainage: a fall toward the lawn or a drain, never toward the gate or the neighbour’s wall.",
+        ],
+      },
+      {
+        h2: "What changes for a parking shed in Islamabad",
+        items: [
+          "Wind: open plots in DHA, Bahria Town, Gulberg Greens and Park Road catch Margalla gusts, so footings and anchor bolts are sized for wind, not just the fabric weight.",
+          "Hail: tight, curved or sloped fabric lets hail bounce off; flat or loose fabric is what tears.",
+          "Rules: CDA sectors and private societies set their own limits on height and setbacks, so we check them with you before fabrication.",
+          "Shady sectors (F-6, F-7, E-7) often need rain cover more than sun cover, so slope and gutters get extra attention.",
+        ],
+      },
     ],
   },
 
@@ -201,7 +228,7 @@ export const CITIES_DATA: Record<string, CityData> = {
       "Murree Road & Committee Chowk",
       "Gulistan Colony & Airport Road",
     ],
-    stats: { projects: "4.9★", experience: "Engineer-led", warranty: "Free", rating: "4.9" },
+    stats: { projects: "24 Hours", experience: "Engineer-led", warranty: "Free", rating: "" },
     pricingGuide: FABRICS,
     localProjects: gallery("Rawalpindi"),
     climateChallenge:
@@ -234,11 +261,61 @@ export const CITIES_DATA: Record<string, CityData> = {
     whatsapp: WA,
     address: "Projects on request (workshops in Lahore and Islamabad)",
     serviceAreas: ["DHA Karachi", "Clifton", "Bahria Town Karachi", "Gulshan-e-Iqbal", "PECHS & Shahrah-e-Faisal", "Korangi & SITE industrial areas"],
-    stats: { projects: "4.9★", experience: "Engineer-led", warranty: "Free", rating: "4.9" },
+    stats: { projects: "24 Hours", experience: "Engineer-led", warranty: "Free", rating: "" },
     pricingGuide: FABRICS,
-    localProjects: gallery("Karachi"),
+    localProjects: gallery("Example design"),
     climateChallenge:
       "Sea air speeds up rust on bare steel, and the humidity and strong sun age cheap fabric fast. For Karachi we specify galvanized or properly primed and painted steel, stainless fittings where they matter, and UV-stable coated fabric.",
+    extraSections: [
+      {
+        h2: "Why coastal air changes the steel, not just the fabric",
+        paras: [
+          "Salt in the air settles on every exposed surface and, with humidity, attacks bare or thinly painted steel from the inside out. The most vulnerable points are weld joints, cut edges, bolt holes and the base of each post, where water and salt sit longest. For a Karachi car parking shade we therefore treat the frame as the main design decision and the fabric as the second.",
+          "A tensile frame is a light structure, so the steel sections are slim and every weld matters. We prefer to galvanize or to prime and paint in a full multi-coat system in the workshop, rather than finish the steel on site, because workshop conditions are dry and controlled.",
+        ],
+      },
+      {
+        h2: "Fixings, fittings and wind",
+        items: [
+          "Anchor bolts and base plates: stainless or hot-dip galvanized, with the base kept above standing water.",
+          "Cable ends, shackles and turnbuckles: stainless where the shade is close to the sea.",
+          "Weld seams and cut edges: sealed and repainted before the frame travels.",
+          "Wind: open plots near the coast catch steady sea breezes, so footings and post sections are sized for wind uplift and the fabric is kept tight.",
+          "Drainage: slope the roof so rinse water and rain run away from posts and the wall.",
+        ],
+      },
+      {
+        h2: "Fabric for sun, humidity and salt",
+        paras: [
+          "Strong sun and humid air ask the fabric to resist UV and keep its colour. A coated PVC fabric with a UV-stable top coat suits most car parking shades; PVDF coating is considered where a cleaner surface is wanted. Light colours reflect more sun, and a smooth coated surface rinses clean, so we suggest a fresh-water rinse from time to time to remove salt film.",
+        ],
+      },
+      {
+        h2: "Which design suits which Karachi site",
+        items: [
+          "Houses in DHA and Clifton: cantilever or wall mounted shades that keep the driveway clear.",
+          "Apartments and societies: double-side rows for resident and visitor parking.",
+          "Offices, showrooms and plazas: front-of-building canopies with brand colours.",
+          "Industrial areas such as SITE and Korangi: long wide-span staff parking rows.",
+        ],
+      },
+      {
+        h2: "Questions to ask any contractor about a coastal shade",
+        items: [
+          "Is the steel galvanized, or primed and painted in a multi-coat system, and where is it done?",
+          "Which fixings are stainless or galvanized?",
+          "How are weld seams and cut edges sealed?",
+          "What slope and drainage is planned so water does not sit at the posts?",
+          "Is the structural warranty (up to 15 years with us) clearly stated in writing, and what does it cover?",
+        ],
+      },
+      {
+        h2: "How a Karachi project is surveyed",
+        paras: [
+          "We do not have an office in Karachi. Our workshops are on Ferozepur Road in Lahore and in G-12/4, Islamabad, and Karachi projects are taken on request. Start with photos and rough measurements on WhatsApp 0302 4001063; we confirm the design direction and arrange the free site survey and written quotation from there. Our quotation lists the frame steel and coating system, fixings, fabric, foundations and structural warranty up to 15 years.",
+        ],
+      },
+    ],
     whyChoosePoints: [
       { title: "Corrosion protection", desc: "Galvanized or epoxy-primed frames for the coastal climate." },
       { title: "UV-stable fabric", desc: "Coated PVC/PVDF fabric that handles strong sun and humidity." },
@@ -248,6 +325,9 @@ export const CITIES_DATA: Record<string, CityData> = {
     faqs: [
       { question: "Do you work in Karachi?", answer: "We take on Karachi projects on request. Our workshops are in Lahore and Islamabad, so call 0302 4001063 to discuss the scope and timing." },
       { question: "How do you stop rust near the sea?", answer: "By using galvanized steel or a proper epoxy primer and paint system, and stainless fittings in exposed spots." },
+      { question: "Which parts of a shade rust first in coastal air?", answer: "Weld joints, cut edges, bolt holes and the base of the posts, where salt and water stay longest. Those get sealing and extra coating, and stainless or galvanized fixings." },
+      { question: "Do you have an office in Karachi?", answer: "No. Our workshops are in Lahore (Ferozepur Road) and Islamabad (G-12/4). Karachi projects start with photos and measurements on WhatsApp 0302 4001063, followed by a free survey." },
+      { question: "Karachi mein samandari hawa se shed ko kaise bachate hain?", answer: "Frame galvanized ya epoxy primer aur paint se tayyar hota hai, fittings stainless lagti hain aur fabric UV-stable hota hai. Free survey ke liye 0302 4001063 par call/WhatsApp karein." },
     ],
   },
 };

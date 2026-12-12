@@ -50,7 +50,7 @@ export default function LocationsPage() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.6 }}
           >
-            Headquartered in Lahore with active installation teams and representative offices in Islamabad, Rawalpindi, and Karachi. Serving homeowners, corporations, and defence institutions nationwide.
+            Workshops in Lahore (Ferozepur Road) and Islamabad (G-12/4). We travel from them to Rawalpindi and other cities, including Karachi, Multan, Faisalabad, Sialkot and Peshawar, after a free survey. Serving homeowners, corporations and institutions.
           </motion.p>
         </div>
       </section>

@@ -48,6 +48,12 @@ export default function KeywordPage({ route }: { route: SeoRoute }) {
               {s.paras?.map((t) => (
                 <p key={t} style={{ color: "var(--ink-soft)", lineHeight: 1.75, fontSize: 16, margin: "0 0 12px" }}>{t}</p>
               ))}
+              {s.figs?.map((f) => (
+                <figure key={f.src} style={{ margin: "16px 0" }}>
+                  <img src={f.src} alt={f.alt} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: 8 }} />
+                  <figcaption style={{ fontSize: 14, color: "var(--ink-soft)", marginTop: 6 }}>{f.caption}</figcaption>
+                </figure>
+              ))}
               {s.items && (
                 <ul style={{ color: "var(--ink-soft)", lineHeight: 1.75, fontSize: 16, paddingLeft: 20, margin: 0 }}>
                   {s.items.map((i) => <li key={i} style={{ marginBottom: 6 }}>{i}</li>)}

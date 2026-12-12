@@ -64,7 +64,7 @@ QUOTATION & INSTALLATION PROCESS:
 - Step 3: Site visit and structural evaluation for complex projects.
 - Step 4: Detailed structural design, membrane pattern cutting & engineering drawing sign-off (3–5 days).
 - Step 5: In-house fabrication & tensioned on-site installation (2–3 days for residential, 1–2 weeks for commercial).
-- Warranty: 5–10 years on HDPE, 10–20 years on PVC, full structural warranty on cables, masts, and anchors.
+- Warranty: structural warranty up to 15 years, exact terms written in the quotation. Never state fabric lifespan years.
 === END OF SITE KNOWLEDGE ===
 `;
 }
@@ -195,7 +195,7 @@ function generateLocalSmartResponse(query: string, content?: SiteContent): strin
     const ceo = content?.ceo;
     return `**قیادت اور بانی (Leadership):**
 
-ہماری کمپنی کے بانی اور چیف ایگزیکٹو **${ceo?.name || "Shaukat Bhullar"}** ہیں، جن کے پاس اسٹرکچرل انجینئرنگ اور ٹینسل فیبریکیشن کا 9+ سال سے زائد کا تجربہ ہے اور انہوں نے پاکستان بھر میں 120+ سے زائد کامیاب پراجیکٹس مکمل کیے ہیں۔`;
+ہماری کمپنی کے بانی اور چیف ایگزیکٹو **${ceo?.name || "Shaukat Rauf"}** ہیں، جن کے پاس اسٹرکچرل انجینئرنگ اور ٹینسل فیبریکیشن کا 9+ سال سے زائد کا تجربہ ہے اور انہوں نے پاکستان بھر میں 120+ سے زائد کامیاب پراجیکٹس مکمل کیے ہیں۔`;
   }
 
   if (

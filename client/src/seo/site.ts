@@ -6,6 +6,7 @@
 // phone 0302 4001063 only, owner Engr. Shaukat Rauf, open 24 hours.
 
 import { CITIES_DATA } from "../data/locationsData";
+import { HOME_GUIDE, PARKING_DESIGNS, type GuideSection } from "./homeGuide";
 
 export const SITE = {
   url: "https://www.tsptensile.com",
@@ -19,7 +20,8 @@ export const SITE = {
   image: "/images/hero.jpg",
 };
 
-export type Section = { h2: string; paras?: string[]; items?: string[] };
+export type Fig = { src: string; alt: string; caption: string; link?: [string, string] };
+export type Section = { h2: string; paras?: string[]; items?: string[]; figs?: Fig[] };
 export type Faq = { q: string; a: string };
 
 export interface SeoRoute {
@@ -38,11 +40,13 @@ export interface SeoRoute {
     city?: "Lahore" | "Islamabad" | "Rawalpindi";
   };
   /** short static summary for prerendered HTML of existing app pages */
-  summary?: { h1: string; text: string; sections?: Section[]; links?: [string, string][] };
+  summary?: { h1: string; text: string; links?: [string, string][]; sections?: GuideSection[] };
   faqs?: Faq[];
   noindex?: boolean;
   priority?: number;
 }
+
+import { CITY_PAGE_ROUTES } from "./cityPages";
 
 const CALL = `Call or WhatsApp ${SITE.phone} (open 24 hours) to book a free site survey.`;
 
@@ -54,6 +58,7 @@ const CITY_LINKS: [string, string][] = [
 
 // ─── Keyword landing pages ──────────────────────────────────────────────────
 const KEYWORD_ROUTES: SeoRoute[] = [
+  ...CITY_PAGE_ROUTES,
   {
     path: "/car-parking-shades",
     title: "Car Parking Shades in Pakistan | TSP Tensile",
@@ -66,6 +71,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       lead: "A car parking shade (many people call it a car parking shed) is a steel frame with a waterproof fabric roof that keeps your car out of the sun, rain and hail. It protects the paint, dashboard and tyres, and keeps the cabin cooler. We design, fabricate and install car parking shades in coated PVC fabric for homes, offices, plazas, schools, hospitals and housing societies, from our workshops in Lahore and Islamabad.",
       image: "/images/project_cantilever_parking.jpg",
       sections: [
+        { h2: "Parking shades for offices, plazas and factories", items: ["Offices and plazas: cantilever or double-side frames with columns on one line keep the lanes clear.","Factories and warehouses: long multi-bay shades for staff and visitor parking.","Hospitals and showrooms: wide spans with open sides and good drainage.","Each site is surveyed first so column positions suit traffic flow."] },
         { h2: "Choose the right design", items: [
           "Wall mounted shade: fixed to a strong wall, no posts in a narrow driveway.",
           "Cantilever shade: posts on one side, cars drive in freely, doors open without hitting a column.",
@@ -74,7 +80,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Arch, pyramid and sail shapes when the look matters as much as the cover.",
         ] },
         { h2: "Fabric that handles Pakistan’s weather", paras: [
-          "We use international grade PVC coated tensile fabric: heat proof, waterproof and UV-protected. Light colours like white, beige and light grey reflect the most sun. With correct tension and basic care the fabric lasts about 20 years.",
+          "We use international grade PVC coated tensile fabric: heat proof, waterproof and UV-protected. Light colours like white, beige and light grey reflect the most sun. With correct tension and basic care the fabric performs well for many years, and our structural warranty is up to 15 years.",
         ] },
         { h2: "Steel frame and foundations", paras: [
           "Frames are made in our own workshop and primed and painted against rust. Every post sits on a concrete footing with anchor bolts sized for the height and wind at your site.",
@@ -94,12 +100,15 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Get a quote", paras: [CALL] },
       ],
       faqs: [
+        { q: "Which car parking shed is best for a home driveway?", a: "For a narrow driveway a wall mounted or cantilever shed keeps the entrance free of posts; an open lawn suits a 4-pole shed. A PVC fabric roof stays cooler and quieter in rain than a sheet roof. Our shade selector and the free site survey help you choose." },
+        { q: "Do you build parking shades for offices and factories?", a: "Yes. We build multi-bay cantilever and double-side parking shades for offices, plazas, factories, hospitals and showrooms after a free site survey." },
         { q: "Car parking shade ki qeemat kitni hoti hai?", a: "Qeemat gaariyon ki tadaad, design, fabric aur foundation par depend karti hai. Free site survey ke baad hum likhit quotation dete hain. Call/WhatsApp 0302 4001063." },
         { q: "Which car parking shade is best for a narrow driveway?", a: "A wall mounted or cantilever shade, because neither puts a post in the middle of the driveway." },
         { q: "Kya ye shade waterproof aur heat proof hai?", a: "Ji haan. Coated PVC tensile fabric barish rokta hai aur dhoop wapas karta hai." },
         { q: "Is a car parking shed the same as a car parking shade?", a: "Mostly yes. People use both words for a roof over parked cars. A shed often means a sheet roof and a shade means tensile fabric; fabric stays cooler, is fully waterproof and looks lighter. We build both and help you choose at the free site survey." },
+        { q: "Is car parking shade ki warranty hai?", a: "Ji, structural warranty up to 15 saal tak hai. Fabric international-grade PVC hai jo waterproof aur heat proof hai." },
       ],
-      links: [...CITY_LINKS, ["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/farmhouse-parking-shade", "Farmhouse parking shade"]],
+      links: [["/apartment-parking-shade", "Apartment and society parking shade"], ["/arch-parking-shade", "Arch parking shade"], ["/bus-shelter-shade", "Bus shelter and bus stop shade"], ["/factory-parking-shade", "Factory parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ...CITY_LINKS, ["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/farmhouse-parking-shade", "Farmhouse parking shade"], ["/sloping-driveway-shade", "Sloping driveway shade"], ["/rooftop-gazebo-shade", "Rooftop gazebo shade"], ["/car-parking-shades-multan", "Car parking shades in Multan"], ["/car-parking-shades-faisalabad", "Car parking shades in Faisalabad"], ["/car-parking-shades-sialkot", "Car parking shades in Sialkot"], ["/car-parking-shades-peshawar", "Car parking shades in Peshawar"], ["/car-parking-shades-karachi", "Car parking shades in Karachi"]],
     },
   },
   {
@@ -147,7 +156,17 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Installation: footings and anchor bolts, frame erection, then the fabric is fitted and tensioned so it stays tight and sheds rain.",
         ] },
         { h2: "Lifespan and care", paras: [
-          "With correct tension and basic care, the fabric lasts about 20 years. Care is simple: rinse dust and smog off with water and a soft brush every few months, clear leaves before the monsoon, and call us if the fabric starts to sag or flap, because re-tensioning early prevents wear at the edges.",
+          "With correct tension and basic care, the fabric performs well for many years. Care is simple: rinse dust and smog off with water and a soft brush every few months, clear leaves before the monsoon, and call us if the fabric starts to sag or flap, because re-tensioning early prevents wear at the edges.",
+        ] },
+        { h2: "How big should a tensile shade be?", items: [
+          "One car: plan a covered area of about 2.5 to 3 m wide by 5 to 5.5 m deep, so doors open fully and the bonnet and boot stay under the fabric.",
+          "Two cars side by side: about 5 to 6 m wide by 5 to 5.5 m deep; our two car parking shade page explains the layout car by car. A cantilever or wall mounted frame keeps the middle free of posts.",
+          "Clear height: keep the lowest point of the frame at least 2.4 m above the floor, more for SUVs, vans or a roof carrier, and check the gate swing at the survey.",
+          "Rain fall: every tensile shade needs a slope towards one edge and a planned drain point, so monsoon water lands on a drain or lawn, not on the neighbour's wall or your doorstep.",
+          "Lawns and rooftops: measure the seating area you want shaded, then add room on the sun side, because afternoon sun in Lahore comes in at an angle from the west.",
+        ] },
+        { h2: "Before monsoon: what we check on a Lahore tensile shade", paras: [
+          "Lahore's monsoon brings short, very heavy downpours. At the free site survey the engineer marks where the fabric will drain, whether a gutter or spout is needed, and that footings sit clear of soft or waterlogged ground. Our monsoon waterproof shade guide explains fabric slope, ponding and care before the rains.",
         ] },
         { h2: "Choosing the right tensile shade for a Lahore home or business", items: [
           "Narrow DHA, Johar Town or Model Town driveway: a wall mounted or cantilever shade keeps posts out of the way.",
@@ -159,19 +178,21 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Book a free survey", paras: [CALL] },
       ],
       faqs: [
+        { q: "What is a tensile shed in Lahore?", a: "A tensile shed is another name for a tensile shade: PVC coated fabric tensioned over a steel frame. It is used over car parking, porches, lawns and commercial entrances, and stays cooler and quieter in rain than a sheet roof." },
         { q: "Which tensile shade is best for a small Lahore driveway?", a: "Usually a wall mounted or cantilever shade, because neither needs posts at the front where the car drives in. The engineer checks the wall and ground at the free survey." },
         { q: "Tensile shade aur fiber shade mein kya farq hai?", a: "Fiberglass sheet dhoop mein khud garam ho kar neeche garmi deti hai. Halke rang ka tensile fabric dhoop wapas karta hai, is liye neeche thanda rehta hai. Ye waterproof bhi hai aur dekhne mein bhi behtar lagta hai." },
         { q: "Do you make tensile shades for restaurants and rooftops in Lahore?", a: "Yes. We design rooftop and outdoor-seating shades with the right slope for rain and fixings checked for wind." },
+        { q: "Do gaariyon ke liye tensile shade kitna bara hona chahiye?", a: "Do gaariyon ke liye taqreeban 5 se 6 meter chaura aur 5 se 5.5 meter gehra shade theek rehta hai. Frame ki sab se neechi jagah kam az kam 2.4 meter oonchi rakhein; final size free site survey par engineer naap kar batata hai." },
         { q: "Lahore mein aap ki workshop kahan hai?", a: "Ferozepur Road, Lahore. Visit se pehle 0302 4001063 par call kar lein." },
         { q: "What is a tensile shade made of?", a: "A tensile shade is PVC coated polyester fabric stretched over a steel frame and held tight with cables and fittings. The steel carries the load into concrete footings, and the fabric's tension gives the shade its shape and lets it shed rain." },
-        { q: "Tensile shade kitne saal chalta hai?", a: "Sahi tension aur thori dekh bhaal ke saath fabric taqreeban 20 saal chalta hai. Hamari structural warranty 15 saal tak hai, jis ki tafseel quotation mein likhi hoti hai." },
+        { q: "Tensile shade kitne saal chalta hai?", a: "Sahi tension aur thori dekh bhaal ke saath fabric lambi umar tak chalta hai. Hamari structural warranty 15 saal tak hai, jis ki tafseel quotation mein likhi hoti hai." },
       ],
-      links: [["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-shade-cost-factors", "What changes the cost of a tensile shade"]],
+      links: [["/shade-selector", "Which shade do I need?"], ["/two-car-parking-shade", "Two car parking shade sizes"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-shade-cost-factors", "What changes the cost of a tensile shade"]],
     },
   },
   {
     path: "/tensile-shade-islamabad",
-    title: "Tensile Shade in Islamabad | Wind & Hail-Ready | TSP Tensile",
+    title: "Tensile Shade Islamabad | Free Site Survey | TSP Tensile",
     description:
       "Tensile shades in Islamabad for homes, offices, schools and restaurants, built for wind, hail and rain. Workshop in G-12/4. Free survey: 0302 4001063.",
     priority: 0.9,
@@ -179,7 +200,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       city: "Islamabad",
       eyebrow: "Tensile shades · Islamabad",
       h1: "Tensile Shade in Islamabad",
-      lead: "A tensile shade in Islamabad is waterproof PVC coated fabric stretched tight over a steel frame, and here it has to be designed for strong gusts, spring hail and heavy monsoon rain. We build tensile shades for Islamabad homes, offices, schools and restaurants with extra tension, a steeper fall for hail and rain, and foundations sized for wind, made at our workshop in G-12/4 after a free site survey.",
+      lead: "Islamabad’s weather asks more of a shade than most cities: strong gusts, spring hail and very heavy monsoon rain. Our tensile shades for Islamabad homes, offices, schools and restaurants are designed for all three, and made at our workshop in G-12/4.",
       image: "/images/hero_flagship.jpg",
       sections: [
         { h2: "Built for the capital’s weather", items: [
@@ -200,33 +221,109 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Offices and plazas in Blue Area: cantilever and double-side parking frames with columns on one line.",
           "Restaurants and farmhouses on Park Road and Chak Shahzad: sail and umbrella shapes over seating, rated for open-plot wind.",
         ] },
-        { h2: "How big should a tensile shade be?", items: [
-          "One car: roughly 3 m wide and 5.5 m deep covers the car with room to open the doors.",
-          "Two cars side by side: roughly 5.5 to 6 m wide; three cars: about 8 to 9 m, often on a cantilever or double-post frame.",
-          "Seating areas and lawns: sized from the table layout plus about a metre of overhang on the sunny side.",
-          "School assembly and drop-off areas: measured on site, usually as one wide span with posts at the edges.",
-          "These are starting points; our engineer fixes the final size after measuring your space at the survey.",
+        { h2: "Tensile fabric vs polycarbonate vs steel sheet in Islamabad", items: [
+          "Tensile PVC fabric: light, reflects much of the sun’s heat, quiet in rain, and sheds hail when it is tensioned and sloped correctly. It needs occasional cleaning and a re-tension check.",
+          "Polycarbonate sheet: lets daylight through, but thin sheets can crack under large hail and clear sheets can get hot in direct sun.",
+          "Steel sheet (GI or PPGI): strong and long lasting, but heats up in summer and is loud in rain and hail, and needs a heavier frame and foundation.",
+          "For car parking, porches and courtyards where you want shade without heat or noise, fabric usually fits best; for a fully closed roof, steel is common. Our engineer will recommend one after the free survey.",
         ] },
-        { h2: "Choosing fabric for Islamabad’s hail and wind", paras: [
-          "For Islamabad we use international grade PVC coated tensile fabric, not shade net, because only coated fabric keeps out rain and lets hail slide off. On exposed plots and hillsides we choose a heavier fabric weight and a steeper shape, and a PVDF top coat where clients want the fabric to stay cleaner for longer. Fabric colour changes how much light and heat come through: lighter colours stay cooler underneath.",
+        { h2: "How we size a tensile shade for an Islamabad plot", items: [
+          "Start with what the shade must cover: the number of cars, the seating or the walkway, and the clear height people or vehicles need underneath.",
+          "Check the exposure: an open plot or hillside takes more wind than a shade between buildings, so tension, posts and foundations are planned for it.",
+          "Plan the posts so doors open fully and the gate, drain and gutter stay clear.",
+          "Set the slope so hail and rain run to one low edge, not onto cars or seating.",
         ] },
-        { h2: "What happens at the free site survey", items: [
-          "We measure the space and note gates, doors, trees and overhead wires.",
-          "We check the wall or ground for foundations and anchor bolts.",
-          "We look at wind exposure, sun direction and where rainwater should go.",
-          "We discuss shape, fabric colour and any sector or society rules on height and setbacks.",
-          "You then receive a written quotation with size, fabric, frame and warranty terms.",
+        { h2: "What happens at the free survey", paras: [
+          "Our engineer visits your plot, measures the area and heights, checks the ground for foundations and notes any sector or society rules on height and setbacks. You then receive a written quotation that lists the frame, fabric and installation.",
         ] },
         { h2: "Free site survey", paras: [CALL] },
       ],
       faqs: [
-        { q: "Which fabric is best for a tensile shade in Islamabad?", a: "International grade PVC coated tensile fabric, in a heavier weight on open plots, because it is waterproof and lets hail slide off when tensioned correctly. Shade net is cooler but does not stop rain or hail." },
+        { q: "What is a tensile shed in Islamabad?", a: "A tensile shed is another name for a tensile shade: PVC coated fabric tensioned over a steel frame. It is used over car parking, porches, lawns and commercial entrances, and stays cooler and quieter in rain than a sheet roof." },
         { q: "How long does a tensile shade take in Islamabad?", a: "After the free survey and your approval, the frame and fabric are made in the workshop and fitted on site; most home shades are installed in a day once materials are ready. We confirm the timeline in the written quotation." },
         { q: "Kya tensile shade Islamabad ke ole (hail) bardasht kar leta hai?", a: "Ji haan, agar fabric sahi tension mein ho aur slope theek ho. Ole takra kar neeche phisal jate hain. Dheela ya seedha fabric hi kharab hota hai." },
+        { q: "What should I prepare before the free survey in Islamabad?", a: "Keep the plot size or a rough sketch, the cars or people the shade must cover, the spot you want it on, and a few photos. Our engineer measures the rest on site. Call 0302 4001063 to book." },
         { q: "Where is your Islamabad workshop?", a: "G-12/4, near Suzuki Stop. Please call 0302 4001063 before visiting." },
         { q: "Do you cover farmhouses on Park Road and Chak Shahzad?", a: "Yes, along with all sectors, DHA, Bahria Town and Gulberg Greens." },
       ],
-      links: [["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/car-parking-shade-dha-islamabad", "Car parking shade in DHA Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/car-porch-shade-islamabad", "Car porch shade in Islamabad"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
+      links: [["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/car-parking-shade-dha-islamabad", "Car parking shade in DHA Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/car-porch-shade-islamabad", "Car porch shade in Islamabad"]],
+    },
+  },
+  {
+    path: "/rooftop-gazebo-shade",
+    title: "Rooftop Gazebo Tensile Shade | Homes & Terraces | TSP Tensile",
+    description: "Tensile shade gazebos for rooftops and terraces in Lahore and Islamabad. Roof slab checks, sealed fixings and wind and rain planned. Free survey: 0302 4001063.",
+    priority: 0.8,
+    page: {
+      eyebrow: "Rooftop shades · Homes & terraces",
+      h1: "Rooftop Gazebo Tensile Shade",
+      lead: "A rooftop gazebo tensile shade is a PVC fabric canopy tensioned over a steel frame and fixed to the roof structure, giving shade and rain cover on a terrace without a heavy roof. It suits homes, terraces and small rooftop seating areas, provided the slab, parapet and fixings are checked first. Our engineer does that check at the free survey before any drilling starts.",
+      image: "/images/hero_canopy.jpg",
+      sections: [
+        { h2: "Check the roof slab first", paras: ["The frame is only as strong as what it is fixed to. Before fixing, we look at the slab, its condition and cracks, and whether the roof has a waterproofing layer that the fixings could break."] },
+        { h2: "Fixing and waterproofing", items: ["We fix the base plates into the slab or beams, not the parapet alone.", "Every bolt hole is sealed so rain does not track down into the roof.", "Parapet and wall fixings are checked for strength before any load is added."] },
+        { h2: "Wind and rain on a roof", items: ["A roof shade catches more wind than a ground shade, so tension and fixings are planned for the site’s exposure.", "The fabric slopes so rain runs to a gutter on the low edge, not onto the seating below.", "Open sides keep air moving through the shade in summer heat."] },
+        { h2: "Sizes and layout", paras: ["Gazebo size follows the seating or space you need to cover, plus the clear height for people to walk under. Tell us the area and where the stair access is, and we place the posts so they do not block the stair or the seating."] },
+        { h2: "What to decide before fixing", items: ["Shape: sail, umbrella or square gazebo frame.", "Fabric colour: lighter colours reflect more heat.", "Lighting or fan points, which must be planned before the frame is fixed."] },
+        { h2: "Free site survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "Can a tensile gazebo be fixed on a house roof slab?", a: "Yes, if the slab and parapet can take the fixings and loads. We check the slab and waterproofing at the free survey before any drilling starts. If the slab is not suitable, we will say so and suggest another position." },
+        { q: "Kya terrace par gazebo shade lagane se roof leak hogi?", a: "Agar fixings sahi tareeqe se seal hon aur waterproofing ko nuqsan na pahuncha ho, to leak ka khatra kam hota hai. Pehle roof check karwayein, phir kaam shuru hota hai. Survey ke liye 0302 4001063 par call karein." },
+        { q: "Do you build rooftop shades in Lahore and Islamabad?", a: "Yes. Our workshops are on Ferozepur Road, Lahore and near Suzuki Stop in G-12/4, Islamabad, and we offer a free site survey in both cities." },
+      ],
+      links: [["/sail-shade", "Sail & hyper shades"], ["/shade-selector", "Which shade do I need?"], ["/pvc-fabric-shades", "PVC fabric shades"]],
+    },
+  },
+  {
+    path: "/sloping-driveway-shade",
+    title: "Shade for Sloping Driveway or Ramp | Car Parking | TSP Tensile",
+    description: "Car shades for sloping driveways and ramps: level or sloped roof, clearance at the lowest point and water drained to a gutter. Free survey: 0302 4001063.",
+    priority: 0.8,
+    page: {
+      eyebrow: "Parking shades · Ramps & slopes",
+      h1: "Shade for a Sloping Driveway or Ramp",
+      lead: "A shade for a sloping driveway or ramp is a car parking frame whose posts stand at different heights, so the roof can be level or follow the slope. The clearance must be checked at the lowest point of the car’s path, not at the top of the ramp. We measure the slope and clearance at the free survey before the frame is planned.",
+      image: "/images/hero_canopy.jpg",
+      sections: [
+        { h2: "Level roof or sloped roof?", items: ["A level roof is simpler to fix and easier to clean, but the posts on the high side are taller.", "A roof that follows the slope cuts each post to its own height, so clearance stays even.", "We recommend one after measuring the ramp, not before."] },
+        { h2: "Clearance at the low end", paras: ["The most common mistake is measuring clearance at the top of the ramp. Check the height at the lowest point of the car’s path, and include the roof edge and any gutter."] },
+        { h2: "Posts on a ramp", items: ["Posts are fixed on the side of the ramp or on level ground beside it, depending on the space.", "Base plates on a slope are packed or levelled so each post stands upright.", "Keep the door swing and gate clearance in mind for every bay."] },
+        { h2: "Water on a ramp", paras: ["Rain runs down the slope. The fabric is set so water flows to a gutter on the low edge, away from the ramp and the entrance below."] },
+        { h2: "Basement ramps", paras: ["For basement ramps, the shade should not block the entrance door or the drain. Check your society or building rules on height and projection before work starts."] },
+        { h2: "Free site survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "Can a tensile shade be built over a sloped driveway?", a: "Yes. The frame can be level with posts of different heights, or follow the slope. The choice depends on the clearance you need at the lowest point of the ramp." },
+        { q: "Ramp par car shade lagane ke liye kitni height chahiye?", a: "Height ka faisla sabse oonchi gaari (SUV ya van) aur ramp ke sabse neeche wale hisse ke hisab se hota hai. Survey par hum slope naap kar height tay karte hain. Call: 0302 4001063." },
+        { q: "Does a sloped shade drain water?", a: "Yes, if the fabric is set with a slope to a gutter on the low edge. Water should not drop onto the ramp or the entrance." },
+      ],
+      links: [["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/shade-selector", "Which shade do I need?"]],
+    },
+  },
+  {
+    path: "/clean-tensile-shade",
+    title: "How to Clean a Tensile Fabric Shade | Care Tips | TSP Tensile",
+    description: "How to clean a tensile PVC fabric shade: dust, smog and monsoon care, what not to use and when to call for a re-tensioning check. Free survey: 0302 4001063.",
+    priority: 0.8,
+    page: {
+      eyebrow: "Care & maintenance · Tensile fabric",
+      h1: "How to Clean a Tensile Fabric Shade",
+      lead: "To clean a tensile fabric shade, rinse off dust and loose dirt with plain water, then wash the PVC surface with a soft brush, mild soap and water, and rinse well. Avoid strong solvents, bleach, abrasive pads and high-pressure jets, which can damage the coating and the welded seams. A light wash every few months keeps the surface clean.",
+      image: "/images/hero_canopy.jpg",
+      sections: [
+        { h2: "Cleaning step by step", items: ["Brush off or rinse loose dust and leaves with plain water first.", "Wash with a soft brush, mild soap or dish liquid and water.", "Rinse fully so no soap film is left on the fabric.", "Let the shade dry in the open air."] },
+        { h2: "What not to use", items: ["Strong solvents, petrol, thinners or harsh chemical cleaners.", "Bleach or strong acid cleaners.", "Wire brushes, abrasive pads or metal scrapers.", "High-pressure jets aimed at the seams and edges."] },
+        { h2: "Smog and dust in Lahore and Islamabad", paras: ["Smog and road dust build up on the surface faster in the cities. Rinse the shade as soon as you can after a dust storm, and keep a light wash as part of your routine."] },
+        { h2: "Before the monsoon", items: ["Clear leaves and dirt from the gutter on the low edge so rain can run off.", "Check the fabric tension and look for loose spots along the edges and seams.", "Look at the frame joints and fixings for rust or loose bolts."] },
+        { h2: "When to call us", paras: ["If the fabric is torn, a seam is opening or the shade sags after a storm, do not wait. Call us for a check and re-tensioning. Our number is 0302 4001063."] },
+      ],
+      faqs: [
+        { q: "How often should a tensile fabric shade be cleaned?", a: "A light wash every few months keeps dust and smog off the surface. Shades near busy roads may need it more often. Clean before the monsoon starts." },
+        { q: "Kya tensile shade ko pani se dho sakte hain?", a: "Ji haan, saaf pani aur naram brush ya kapda kaafi hai. Tez chemicals, bleach aur wire brush istemal na karein, kyunki ye fabric ki coating ko nuqsan pohanchate hain." },
+        { q: "Can you check or re-tension an existing shade?", a: "Yes. Call us on 0302 4001063 for a check. It covers fabric tension, seams, edges and the frame joints." },
+      ],
+      links: [["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/pvc-fabric-shades", "PVC fabric shades"]],
     },
   },
   {
@@ -326,6 +423,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       faqs: [
         { q: "Rawalpindi mein survey ke liye kitni dair lagti hai?", a: "Hamari workshop G-12/4 Islamabad mein hai, is liye Rawalpindi mein survey jaldi ho jata hai. Waqt ke liye 0302 4001063 par call karein." },
         { q: "Which shade is best for a small house in Rawalpindi?", a: "Usually a wall mounted shade, because it leaves the driveway clear. Our engineer checks the wall first." },
+        { q: "Rawalpindi mein tensile shade ki warranty kitni hai?", a: "TSP Tensile structural warranty up to 15 saal tak deti hai. Free site survey ke baad warranty ki written details quotation mein di jati hain. 0302 4001063 par call karein." },
       ],
       links: [["/car-parking-shades-rawalpindi", "Car parking shades in Rawalpindi"], ["/tensile-shade-islamabad", "Tensile shade in Islamabad"], ["/wall-mounted-shade-lahore", "Wall mounted shades"], ["/car-porch-shade-rawalpindi", "Car porch shade in Rawalpindi"]],
     },
@@ -356,12 +454,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "White, off-white, beige and light grey reflect the most sun and are the coolest. Darker colours hide dust but run warmer. We help you match the colour to your house elevation.",
         ] },
         { h2: "Care", paras: [
-          "Wash with plain water and a soft brush a few times a year, and keep sharp objects and fire away. With correct tension and care the fabric lasts about 20 years.",
+          "Wash with plain water and a soft brush a few times a year, and keep sharp objects and fire away. With correct tension and care the fabric performs well for many years.",
           CALL,
         ] },
       ],
       faqs: [
-        { q: "PVC fabric shade kitne saal chalta hai?", a: "Sahi tension aur thori dekh bhaal ke saath taqreeban 20 saal. Halka rang aur saaf rakhna is ki umar barhata hai." },
+        { q: "PVC fabric shade kitne saal chalta hai?", a: "Sahi tension aur theek dekh bhaal ke saath kai saal. Halka rang aur saaf rakhna is ki umar barhata hai." },
         { q: "Is PVC fabric the same as tarpaulin?", a: "No. Tensile PVC fabric has a strong woven base and a much thicker, UV-stabilised coating, and it is stretched tight on a frame. Ordinary tarpaulin sags, fades and tears quickly." },
         { q: "Kya PVC fabric mein garmi neeche aati hai?", a: "Halke rang ka coated fabric zyada tar dhoop wapas kar deta hai, is liye sheet ya fiber ke muqable mein neeche kaafi thanda rehta hai." },
       ],
@@ -380,6 +478,18 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       lead: "We are Tensile Shed & PVC Fabric: our work is turning coated PVC tensile fabric and steel into shades that last. Car parking, porches, walkways, school grounds, mosque courtyards, pools and rooftops — the fabric changes little, the design changes everything.",
       image: "/images/detail_structure.jpg",
       sections: [
+        { h2: "What is PVC tensile fabric?", paras: [
+          "PVC tensile fabric is a polyester base cloth coated on both sides with PVC, then welded at the seams and pulled tight over a steel frame. The polyester carries the load and the PVC coating makes it waterproof and UV-protected, which is why it is used for car parking, porch and walkway shades.",
+          "It is not the same as a tarpal or plain shade net: those are loose and sag, while tensile fabric is tensioned on an engineered frame so rain runs off. See PVC vs PVDF fabric and HDPE shade net below for the differences.",
+        ] },
+        { h2: "What decides tensile fabric price", items: ["Fabric weight and coating: heavier PVC fabric costs more than a light grade, and a PVDF top coat adds to the price.","Roll width and metres needed: wider rolls mean fewer seams, and the cut layout decides how much fabric is wasted.","Welded seams and edge details: reinforced edges, cable pockets and keder add fabrication work.","The steel frame and foundations: span, height and wind exposure set the steel weight.","Site access and installation: crane or lifting needs and working height change the labour."] },
+        { h2: "Before comparing per sq ft rates, ask", items: [
+          "Does the quote include the steel frame, or only the fabric?",
+          "Which fabric grade and weight is used, and is a PVDF top coat included?",
+          "Are foundations, welding and installation part of the price?",
+          "What does the structural warranty (up to 15 years) cover, and is it written in the quotation?",
+          "Is the free site survey done before the quotation is made?",
+        ] },
         { h2: "Fabric types we use", items: [
           "PVC coated tensile fabric: waterproof, heat proof, UV-protected — the standard for car shades.",
           "PVC with PVDF top coat: self-cleaning surface, stays whiter, for premium and commercial work.",
@@ -399,15 +509,18 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "Tensile fabric ki qeemat kis cheez par depend karti hai?", a: "Fabric ki weight aur coating (PVC ya PVDF), kitne meter fabric lagta hai, seams aur edges ka kaam, steel frame aur foundation, aur site par installation. Free site survey ke baad hum likhit quotation dete hain. Call: 0302 4001063." },
         { q: "Kya aap sirf fabric bhi dete hain?", a: "Hum mukammal shade banate hain: design, steel frame, fabric aur installation. Sirf fabric ya purane shade ka fabric badalne ke liye bhi call karke pooch lein: 0302 4001063." },
+        { q: "Tensile fabric ka per sq ft rate kaise compare karein?", a: "Sirf rate nahi, poora scope dekhein: steel frame, foundation, fabric grade, welding aur installation shamil hain ya nahi. Is list par sawal poochein, phir do quotations ko barabar cheezon par compare karein. Call: 0302 4001063." },
+        { q: "PVC tensile fabric aur tarpal mein kya farq hai?", a: "Tarpal dheela hota hai aur dhoop barish mein jaldi kharab ho jata hai. PVC tensile fabric polyester base par dono taraf PVC coating wala fabric hai, jo steel frame par tension ke saath lagta hai, is liye paani nahi rukta aur surface seedha rehta hai. Farq samajhne ke liye PVC vs PVDF aur HDPE shade net ke pages dekhein, ya free survey ke liye 0302 4001063 par call karein." },
         { q: "Which fabric is best for car parking?", a: "PVC coated tensile fabric in a light colour: it is waterproof, reflects heat and protects paint from UV." },
       ],
-      links: [["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/sail-shade", "Sail & hyper shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/school-and-mosque-shades", "School & mosque shades"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
+      links: [["/shade-net-hdpe", "HDPE shade net vs PVC fabric"], ["/tensile-shade-cost-factors", "What changes a shade quotation"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/sail-shade", "Sail & hyper shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/school-and-mosque-shades", "School & mosque shades"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
     },
   },
   {
     path: "/car-porch-shade-lahore",
-    title: "Car Porch Shade in Lahore | Porch & Garage Shades | TSP Tensile",
+    title: "Car Porch Shade Lahore | 5 Marla to 1 Kanal | TSP Tensile",
     description:
       "Car porch and garage shades in Lahore for 5 marla to 1 kanal houses: wall mounted, cantilever, arch and pyramid designs. Call 0302 4001063.",
     priority: 0.85,
@@ -418,6 +531,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       lead: "A porch shade should cover the car completely, leave room to open the doors and look right with the front of the house. We design car porch and garage shades for 5 marla, 10 marla and 1 kanal houses across Lahore.",
       image: "/images/project_villa_driveway.jpg",
       sections: [
+        { h2: "Car parking shade for home: which design suits your house", items: ["Narrow driveway or 5 marla house: a wall mounted shade keeps the driveway clear.","Wide frontage or 1 kanal house: a cantilever or porch shade gives a clean look with free access.","Two cars side by side: see the two car parking shade for column positions and gate swing.","Not sure? The shade selector asks four questions and points to the right design."] },
         { h2: "Designs for different houses", items: [
           "5 marla: wall mounted shade, so the narrow driveway stays clear.",
           "10 marla: wall mounted or cantilever for two cars side by side.",
@@ -433,10 +547,11 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "Which car parking shade is best for a home in Lahore?", a: "Wall mounted for narrow driveways, cantilever or porch for wide frontages. Our engineer checks the wall, gate and driveway width at the free survey before recommending one." },
         { q: "5 marla ghar ke porch ke liye kaun sa shade behtar hai?", a: "Wall mounted shade, kyun ke is mein driveway ke beech column nahi aata aur gaari ke darwaze aaram se khulte hain." },
         { q: "Can the porch shade match my house colour?", a: "Yes. We offer white, off-white, beige, grey and other colours; light colours stay coolest." },
       ],
-      links: [["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-johar-town", "Car parking shade in Johar Town"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"]],
+      links: [["/shade-selector", "Shade selector"], ["/two-car-parking-shade", "Two car parking shade"], ["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-johar-town", "Car parking shade in Johar Town"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"]],
     },
   },
   {
@@ -455,6 +570,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Is your wall suitable?", paras: [
           "Solid brick or RCC walls with a sound foundation can carry a wall mounted shade. Cracked, damp or thin partition walls should not carry the load alone; for those we add a steel back-frame or one slim column at the outer edge.",
         ] },
+        { h2: "Simplest car parking shed design for a home", paras: [
+          "A wall mounted shade is one of the simplest car parking shed designs for a house: the wall carries one side, so there are fewer posts and less steel on the ground. It works only if the wall passes the check above, and the survey decides this. Not sure which design suits you? Use the shade selector.",
+        ] },
         { h2: "What you get", items: [
           "Steel brackets and arms, primed and painted against rust.",
           "Waterproof, heat proof PVC tensile fabric in your chosen colour.",
@@ -464,9 +582,10 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       ],
       faqs: [
         { q: "Wall mounted shade kis deewar par lag sakta hai?", a: "Mazboot brick ya RCC deewar par. Kamzor deewar par hum steel frame ya ek patla column laga kar load deewar se hata dete hain." },
+        { q: "What is the simplest car parking shed design for a home?", a: "For many houses it is a wall mounted shade, because the wall carries one side and fewer posts are needed, as long as the wall is sound. Wide or double-car driveways may need a cantilever or a post; the free survey decides." },
         { q: "Does a wall mounted shade need any posts?", a: "Usually none. For wide spans or weaker walls we may add one slim column at the outer edge." },
       ],
-      links: [["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
+      links: [["/shade-selector", "Which shade do I need?"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
     },
   },
   {
@@ -528,7 +647,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Double side parking shade kahan sab se behtar hai?", a: "Daftaron, plazas, hospitals, schools aur society parking mein, jahan do qataron mein gaariyan khari hoti hain." },
         { q: "Can it be extended later?", a: "Yes. New bays can be added in line with the existing ones." },
       ],
-      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-parking-shades", "Car parking shades"], ["/car-parking-shade-gulberg-lahore", "Car parking shade in Gulberg Lahore"], ["/hospital-parking-shade", "Hospital parking shade"], ["/farmhouse-parking-shade", "Farmhouse parking shade"]],
+      links: [["/apartment-parking-shade", "Apartment block parking shade"], ["/bus-shelter-shade", "Bus shelter shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-parking-shades", "Car parking shades"], ["/car-parking-shade-gulberg-lahore", "Car parking shade in Gulberg Lahore"], ["/hospital-parking-shade", "Hospital parking shade"], ["/farmhouse-parking-shade", "Farmhouse parking shade"]],
     },
   },
   {
@@ -543,10 +662,14 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       lead: "In a cantilever shade the posts stand on one side and the roof reaches out over the cars. Nothing blocks the front, so cars drive in freely and doors open without hitting a column — which is why it is the most requested design for busy parking.",
       image: "/images/project_cantilever_parking.jpg",
       sections: [
+        { h2: "Cantilever parking shed: what to check before you order", items: ["Back foundation: the posts take the full load of the overhang, so foundation depth and size matter more than the fabric.","Overhang length: it is set by the number of cars and the clear width needed to open doors.","Slope and drainage: the roof must shed rain toward the back, with a clear route for water.","Wind and hail: a tensile parking shed needs correct tension and slope so gusts and hail do not damage the fabric.","Gate and wall clearance: check the gate swing and any boundary wall before fixing the post positions."] },
         { h2: "When to choose cantilever", items: [
           "Tight bays where front posts would get hit.",
           "Showrooms and offices where a clean look matters.",
           "Homes where the driveway must stay clear but there is no strong wall.",
+        ] },
+        { h2: "Cantilever or wall mounted: how to choose", paras: [
+          "Use a cantilever when there is no strong wall for the posts or when the front must stay open for cars and doors. A wall mounted shade is the better choice when a solid wall can carry one side, because it needs fewer posts and footings. The survey checks the wall, the soil and the open side before we recommend one.",
         ] },
         { h2: "Engineering", paras: [
           "The posts carry a bending load, so they and their foundations are heavier than in a 4-pole shade. Our engineer sizes them for the reach, height and wind at your site.",
@@ -554,10 +677,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "What is a cantilever parking shed?", a: "It is a parking shed with posts on one side and a roof that reaches out over the cars, so there is no column in front. It suits busy parking where cars must drive in and doors must open freely." },
         { q: "Cantilever shade aur 4 pole shade mein kya farq hai?", a: "Cantilever mein column sirf peeche ek taraf hote hain aur aage sab khula rehta hai. 4 pole mein chaaron konon par column hote hain." },
         { q: "How far can a cantilever shade reach?", a: "It depends on the design and site; our engineer confirms the reach after the survey." },
+        { q: "Can a cantilever shade cover a van or a coaster?", a: "Yes, with a taller and wider bay. Tell us the tallest vehicle and we set the height and reach at the free survey." },
       ],
-      links: [["/double-side-parking-shade", "Double-side parking shade"], ["/arch-parking-shade", "Arch parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-porch-shade-lahore", "Car porch shade"]],
+      links: [["/double-side-parking-shade", "Double-side parking shade"], ["/arch-parking-shade", "Arch parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-porch-shade-lahore", "Car porch shade"], ["/high-vehicle-parking-shade", "Shade height for vans and buses"], ["/plaza-parking-shade-lahore", "Plaza parking shade in Lahore"]],
     },
   },
   {
@@ -573,6 +698,15 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       lead: "Beyond car shades, tensile fabric can cover large spaces with very little steel: entrance canopies, walkways, school grounds, mosque courtyards, rooftops and event areas. We design and build these tensile structures across Lahore.",
       image: "/images/walkway_pergola.jpg",
       sections: [
+        { h2: "What is a tensile structure (or tensile shed)?", paras: [
+          "A tensile structure is a roof made of PVC coated fabric pulled tight over a steel frame, so the fabric carries the load by tension. A tensile shed or tensile shade is the smaller, everyday form of the same idea, used over car parking, porches and walkways.",
+        ] },
+        { h2: "Parts of a tensile structure", items: [
+          "Membrane: the PVC coated fabric, welded at the seams and tensioned.",
+          "Steel frame and masts: carry the fabric and the wind load.",
+          "Cables and edge fittings: hold the fabric tight at its edges.",
+          "Anchors and foundations: concrete footings sized for the height and exposure of the site.",
+        ] },
         { h2: "Projects we take on", items: [
           "Entrance and drop-off canopies for plazas, hospitals and offices.",
           "Covered walkways between buildings.",
@@ -586,6 +720,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "What is a tensile shed?", a: "A tensile shed is another name for a tensile shade: PVC coated fabric tensioned over a steel frame. It is lighter and quieter in rain than a sheet roof, and it suits car parking, porches and large courtyards in Lahore." },
+        { q: "Is a tensile shade the same as a tensile structure?", a: "A tensile shade is the smaller, common form of a tensile structure. Larger tensile structures cover entrances, walkways, school grounds and event areas, and use the same tensioned fabric on a steel frame." },
+        { q: "Is a tensile structure waterproof?", a: "PVC coated fabric with welded seams is waterproof, but only if the shape has a clear fall so water runs off and does not pool. We design the slope, tension and drainage together at the survey." },
         { q: "Bade ilaqe ke liye tensile structure behtar kyun hai?", a: "Kyun ke ye kam steel mein bari jagah dhak leta hai, roshni andar aane deta hai aur sheet roof jitna garam nahi hota." },
         { q: "Do you build mosque and school shades in Lahore?", a: "Yes, including courtyards, assembly areas and walkways." },
       ],
@@ -611,12 +748,28 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Mosque courtyard shades.",
           "Restaurant terrace and rooftop shades.",
         ] },
+        { h2: "What is a tensile structure (or tensile shed) in Islamabad?", paras: [
+          "A tensile structure is a roof of PVC coated fabric pulled tight over a steel frame. A tensile shed or tensile shade is the smaller everyday version used over car parking, porches and courtyards, and the same method scales up to entrances, walkways and event areas.",
+        ] },
+        { h2: "Hail, wind and rain: what we design for", items: [
+          "A clear slope so rain and hail run off instead of pooling.",
+          "Fabric tensioned tight, because loose fabric collects water and stones.",
+          "Foundations and anchor bolts sized for the height and exposure of the site.",
+          "Steel primed and painted against rust for the wet months.",
+        ] },
+        { h2: "Free survey and written quotation", items: [
+          "Our Islamabad workshop is in G-12/4 near Suzuki Stop; the engineer visits and measures the site.",
+          "We advise on shape, fabric and fixing points.",
+          "You receive a written quotation before any work starts.",
+        ] },
         { h2: "Designed for the weather", paras: [
           "Tight fabric, generous slopes and foundations sized for exposure. Our G-12/4 workshop makes surveys and installation quick across Islamabad and Rawalpindi.",
           CALL,
         ] },
       ],
       faqs: [
+        { q: "What is a tensile shed?", a: "A tensile shed is another name for a tensile shade: PVC coated fabric tensioned over a steel frame. It suits car parking, porches, courtyards and commercial entrances in Islamabad and Rawalpindi." },
+        { q: "Can a tensile structure handle Islamabad hail?", a: "Yes, when the fabric is tight and has a clear slope, hail bounces and rolls off. Flat or loose fabric is what fails, so slope and tension are set at the design stage." },
         { q: "Islamabad mein tensile structure ke liye survey kaise hota hai?", a: "0302 4001063 par call ya WhatsApp karein. Engineer site par aa kar naap leta hai aur design batata hai." },
       ],
       links: [["/tensile-shade-islamabad", "Tensile shade in Islamabad"], ["/entrance-canopy", "Entrance canopies"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"]],
@@ -646,12 +799,52 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Sundar and Quaid-e-Azam Industrial Estates, Kot Lakhpat, Raiwind Road, Ferozepur Road, Multan Road and farmhouses around Lahore.",
           CALL,
         ] },
+        { h2: "How wide and how high should an industrial shed be?", paras: [
+          "Clear span is the column-free width of the floor, and eave height is the clear height under the roof edge. Both come from what happens inside: pallet racking and forklifts need more eave height than a workshop bench line, and machines or production lines decide how far apart columns can stand.",
+          "Tell us the tallest thing that must pass under the eave, such as a loaded forklift mast, a truck or a crane hook, and we size the frame from that, not from a standard catalogue size.",
+        ], figs: [
+          { src: "/images/project_industrial_warehouse.jpg", alt: "Steel truss and corrugated sheet roof over a warehouse loading area", caption: "Steel truss frame with a corrugated sheet roof over a warehouse loading area." },
+        ] },
+        { h2: "Plain sheet or insulated panel roof for Lahore summers?", paras: [
+          "A plain steel sheet roof suits open storage, loading aprons and sheds where nobody works for long hours. An insulated panel has an insulating core between two steel skins, so less heat passes through than with a single sheet, which helps where people work under the roof in Lahore's summer.",
+          "Insulated panels also give quieter rain than a single thin sheet. Plain sheet is lighter and simpler to fix. Our engineer will suggest one after seeing how the shed is used.",
+        ] },
+        { h2: "How an industrial shed job runs, step by step", items: [
+          "Call or WhatsApp us and book a free site survey; our engineer visits and measures the plot.",
+          "We prepare the layout, span, height, door positions and roof type, and send a written quotation.",
+          "Steel is fabricated in our Lahore workshop on Ferozepur Road.",
+          "The team installs the frame, fixes the roof and cladding, and sets gutters and downpipes.",
+          "We check drainage and doors with you before handover.",
+        ], paras: [
+          "The time needed depends on the shed size, foundations and site access, so the timeline is confirmed in writing after the survey.",
+        ], figs: [
+          { src: "/images/project_factory_canopy.jpg", alt: "Curved canopy fixed to the side of a factory shed with a sheet roof", caption: "A curved canopy added at the side of a factory shed with a sheet roof." },
+        ] },
+        { h2: "Can an existing shed be extended?", paras: [
+          "Usually yes. We check the existing frame, column spacing and foundations first, then plan an extra bay or a side extension that ties into the old frame. If the old foundations cannot carry the added load, we say so at the survey and plan separate footings.",
+        ] },
+        { h2: "What to have ready before the site survey", items: [
+          "Plot size and the exact footprint you want covered, with any boundary walls, drains or overhead lines marked.",
+          "What goes inside: racking height, machines, vehicles or animals. This sets the clear span and eave height.",
+          "How goods move: forklift, loader or truck access decides door width, door height and where columns can stand.",
+          "Side walls: fully closed, half walls with open tops for air, or open sides for loading and dairy use.",
+          "Where rainwater should go: in Lahore's monsoon a large roof sheds a lot of water, so gutters and downpipes need a planned outlet, not a neighbour's plot.",
+          "Any future extension, so the end frame and foundations can be planned to add bays later.",
+        ] },
+        { h2: "Steel shed or fabric shade?", paras: [
+          "A steel body shed suits closed storage, workshops and anything that needs walls and locks. Where you only need cover from sun and rain over open space, such as vehicle parking or a loading apron, a tensile PVC fabric shade is lighter and needs fewer columns. Many factories use both: a steel shed for the building and a fabric shade for the parking and gate area.",
+          "Our engineer can advise on both during the free site survey.",
+        ] },
       ],
       faqs: [
+        { q: "Industrial shed banwane se pehle kya tayar rakhna chahiye?", a: "Plot ka naap, andar kya rakhna hai (racking, machines, gaariyan ya janwar), darwazon ka size aur barish ke paani ka nikas. Ye maloomat hon to free site survey ke baad design aur likhit quotation jaldi tayar ho jati hai." },
         { q: "Industrial shed ki qeemat kis cheez par depend karti hai?", a: "Span, height, roof ki qisam, darwazon aur foundation par. Survey ke baad likhit quotation di jati hai." },
         { q: "Can an existing shed be extended?", a: "Usually yes, after our engineer checks the existing frame and foundations." },
+        { q: "Plain sheet aur insulated panel roof mein kya farq hai?", a: "Plain sheet halka aur sasta-saada hota hai, khuli storage ke liye theek hai. Insulated panel mein do sheet ke beech insulation hoti hai, is liye garmi kam andar aati hai aur jahan log kaam karte hain wahan behtar hai." },
+        { q: "How long does it take to build an industrial shed?", a: "It depends on the size of the shed, the foundations and site access. After the free site survey we confirm the timeline in writing with the quotation." },
+        { q: "Which areas of Lahore do you build industrial sheds in?", a: "Sundar and Quaid-e-Azam Industrial Estates, Kot Lakhpat, Raiwind Road, Ferozepur Road, Multan Road and farmhouses around Lahore. Call 0302 4001063 (open 24 hours)." },
       ],
-      links: [["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/motorcycle-parking-shade", "Motorcycle parking shade"], ["/factory-parking-shade", "Factory parking shade"]],
+      links: [["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/motorcycle-parking-shade", "Motorcycle parking shade"], ["/factory-parking-shade", "Factory parking shade"], ["/monsoon-waterproof-shade", "Monsoon waterproof shades"], ["/farmhouse-parking-shade", "Farmhouse parking shade"], ["/about", "About TSP Tensile"], ["/contact", "Book a free site survey"]],
     },
   },
   {
@@ -773,7 +966,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Which shade looks best on a wide DHA driveway?", a: "A cantilever shade, because the posts stay on one side and the whole driveway stays open for cars and doors." },
         { q: "Kya aap DHA ke tamam phases mein kaam karte hain?", a: "Ji haan, Lahore ke DHA phases mein free site survey ke liye 0302 4001063 par call ya WhatsApp karein." },
       ],
-      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/car-parking-shade-bahria-town-lahore", "Car parking shade in Bahria Town Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
+      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/car-parking-shade-bahria-town-lahore", "Car parking shade in Bahria Town Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-shade-society-approval", "Society approval for car shades"]],
     },
   },
   {
@@ -806,8 +999,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       faqs: [
         { q: "Bahria Town Lahore mein 5 marla ghar ke liye kaun sa shade theek hai?", a: "Wall mounted shade, kyun ke chhote driveway mein column nahi aata aur gaari aaram se andar aa jati hai." },
         { q: "Do I need Bahria Town approval for a porch shade?", a: "The society can have rules on structures in front of a house, so check with the society office first. We give you the drawing and size details." },
+        { q: "Kya Bahria Town mein free site survey hota hai?", a: "Ji, free site survey hota hai. Waqt ke liye 0302 4001063 par call ya WhatsApp karein; hum 24 ghante open hain." },
       ],
-      links: [["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
+      links: [["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-shade-society-approval", "Society approval for car shades"]],
     },
   },
   {
@@ -915,7 +1109,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Will the shade handle the wind on an open DHA plot?", a: "Yes, when footings are sized for the exposure and the fabric is properly tensioned. Our engineer checks this on site before design." },
         { q: "How quickly can you survey in DHA Islamabad?", a: "Our workshop is in G-12/4, so surveys in DHA Islamabad are usually quick to arrange. Call or WhatsApp 0302 4001063." },
       ],
-      links: [["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-shade-islamabad", "Tensile shade in Islamabad"], ["/car-parking-shade-bahria-town-islamabad", "Bahria Town Islamabad"], ["/cantilever-parking-shade", "Cantilever parking shade"]],
+      links: [["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-shade-islamabad", "Tensile shade in Islamabad"], ["/car-parking-shade-bahria-town-islamabad", "Bahria Town Islamabad"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-shade-society-approval", "Society approval for car shades"]],
     },
   },
   {
@@ -948,8 +1142,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       faqs: [
         { q: "Kya aap Bahria Town ke har phase mein kaam karte hain?", a: "Ji haan, Bahria Town Islamabad aur Rawalpindi ke tamam phases mein. Har plot ka alag survey hota hai kyun ke hawa aur jagah phase ke hisaab se badalti hai." },
         { q: "Which design suits a Bahria Town villa?", a: "Usually a cantilever, arch or sail shade that covers two or three cars and matches the elevation. The engineer recommends one after the survey." },
+        { q: "Kya Bahria Town mein free site survey hota hai?", a: "Ji, free site survey hota hai. Waqt ke liye 0302 4001063 par call ya WhatsApp karein; hum 24 ghante open hain." },
       ],
-      links: [["/car-parking-shades-rawalpindi", "Car parking shades in Rawalpindi"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/car-parking-shade-dha-islamabad", "DHA Islamabad"], ["/double-side-parking-shade", "Double-side parking shade"]],
+      links: [["/car-parking-shades-rawalpindi", "Car parking shades in Rawalpindi"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/car-parking-shade-dha-islamabad", "DHA Islamabad"], ["/double-side-parking-shade", "Double-side parking shade"], ["/car-shade-society-approval", "Society approval for car shades"]],
     },
   },
   {
@@ -1013,7 +1208,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Umbrella shade aur sail shade mein kya farq hai?", a: "Umbrella shade ek beech wale column par khara hota hai aur kinare khule rehte hain. Sail shade kai posts ya deewaron se khincha hota hai aur us ki shape murri hui hoti hai." },
         { q: "Can umbrella shades be installed on a rooftop?", a: "Often yes, after our engineer checks the slab and the fixing method." },
       ],
-      links: [["/sail-shade", "Sail & hyper shades"], ["/pyramid-and-dome-shades", "Pyramid & dome shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/tensile-shade-lahore", "Tensile shade in Lahore"]],
+      links: [["/sail-shade", "Sail & hyper shades"], ["/pyramid-and-dome-shades", "Pyramid & dome shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/rooftop-gazebo-shade", "Rooftop gazebo shade"]],
     },
   },
   {
@@ -1061,7 +1256,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
     page: {
       eyebrow: "Arch parking shades",
       h1: "Arch Car Parking Shade",
-      lead: "An arch shade uses curved steel members so the fabric rises in a smooth bow over the cars instead of sitting flat or peaked. The curve suits modern house elevations, glass-fronted offices and plazas, and it gives the fabric a natural shape for tension and rain run-off. It can be built as a single bay, a long row or a double-side layout.",
+      lead: "An arch is one of the most popular car parking shed designs for modern homes: it uses curved steel members so the fabric rises in a smooth bow over the cars instead of sitting flat or peaked. The curve suits modern house elevations, glass-fronted offices and plazas, and it gives the fabric a natural shape for tension and rain run-off. It can be built as a single bay, a long row or a double-side layout.",
       image: "/images/luxury_car_parking.jpg",
       sections: [
         { h2: "Why people choose an arch", items: [
@@ -1080,9 +1275,10 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       ],
       faqs: [
         { q: "Arch shade flat shade se behtar kyun hai?", a: "Arch mein fabric ka curve paani ko kinaron par bhej deta hai, beech mein unchai zyada milti hai aur modern ghar ke saath dekhne mein bhi acha lagta hai." },
+        { q: "Does an arch design suit a single car porch?", a: "Yes, a single bay can use a small arch, and it looks good on modern elevations. For two cars side by side see the two car parking shade; the survey fixes the span and posts." },
         { q: "Can an arch shade cover two rows of cars?", a: "Yes. Arches can be set back to back for double-side parking; the layout is fixed after the site survey." },
       ],
-      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/car-parking-shades", "Car parking shades"]],
+      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/two-car-parking-shade", "Two car parking shade"], ["/car-parking-shades", "car parking shade"]],
     },
   },
   {
@@ -1189,7 +1385,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Will the fabric survive strong wind on a high roof?", a: "The shade is designed for rooftop wind with higher tension and a firm frame. Correct tension is what keeps the fabric from flapping, so we re-check it after installation." },
         { q: "Baarish ka paani kahan jayega?", a: "Fabric ka dhalaan chhat ki nali ki taraf rakha jata hai, ya gutter lagaya jata hai, taa ke paani mehmanon par na gire." },
       ],
-      links: [["/sail-shade", "Sail & hyper shades"], ["/umbrella-shade", "Umbrella shades"], ["/car-parking-shade-gulberg-lahore", "Car parking shade in Gulberg Lahore"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/rooftop-water-tank-solar-shade", "Rooftop water tank and inverter shade"]],
+      links: [["/sail-shade", "Sail & hyper shades"], ["/umbrella-shade", "Umbrella shades"], ["/car-parking-shade-gulberg-lahore", "Car parking shade in Gulberg Lahore"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/rooftop-gazebo-shade", "Rooftop gazebo shade"], ["/rooftop-water-tank-solar-shade", "Rooftop water tank and inverter shade"]],
       city: "Lahore",
     },
   },
@@ -1360,7 +1556,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "What PVC tensile fabric does well", items: [
           "Keeps out rain completely and sheds it to a chosen side.",
           "Reflects most of the sun, keeping the ground and anything under it cooler.",
-          "Lasts far longer when correctly tensioned, about 20 years with basic care.",
+          "Lasts far longer when correctly tensioned and cared for.",
           "Needs a properly engineered steel frame because it catches more wind.",
         ] },
         { h2: "Which one for your farm or nursery", paras: [
@@ -1438,7 +1634,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Fabric can be shaped into cantilever, arch, sail or pyramid forms with no front posts, which suits modern elevations. Sheet shades are usually flat or simply sloped on a box frame.",
         ] },
         { h2: "Upkeep and life", items: [
-          "Tensile fabric: about 20 years with correct tension and basic care; occasional washing.",
+          "Tensile fabric: long life with correct tension and basic care; occasional washing.",
           "Fiberglass sheets: tend to yellow, turn brittle and crack with years of strong sun, and screws loosen.",
           "Both need a rust-protected steel frame and sound footings.",
         ] },
@@ -1467,7 +1663,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       image: "/images/detail.jpg",
       sections: [
         { h2: "Standard PVC coated fabric", paras: [
-          "Our standard fabric is international grade PVC coated tensile fabric: waterproof, heat proof and UV-protected. It suits most car parking, porch and walkway shades and lasts about 20 years with correct tension and basic care.",
+          "Our standard fabric is international grade PVC coated tensile fabric: waterproof, heat proof and UV-protected. It suits most car parking, porch and walkway shades and performs well for many years with correct tension and basic care.",
         ] },
         { h2: "What a PVDF top coat adds", items: [
           "A smoother, harder surface that dust and smog stick to less.",
@@ -1552,6 +1748,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Tension: fabric that pushes back", paras: [
           "Correctly tensioned PVC coated fabric behaves a little like a drum skin. A hailstone hits, the fabric pushes back, and the stone bounces down the slope. Over many years fabric can relax slightly, so a shade that has started to sag should be re-tensioned before the next storm season.",
         ] },
+        { h2: "Hail net or PVC fabric shed over your car?", paras: [
+          "A normal shade net is made for sun and lets hail and rain through, so it does not protect a parked car. A hail net needs a tight, strong frame and still lets rain in. A sloped, tensioned PVC fabric shed sheds both hail and rain, which is why we use it for a hail proof car shed in Islamabad. See also our note on shade net and HDPE fabric.",
+        ], },
         { h2: "Frames and footings for the capital’s storms", paras: [
           "Hail in Islamabad usually comes with strong wind. Posts sit on concrete footings with anchor bolts sized for the height, the span and how exposed the site is; open plots in DHA and Bahria Town, hillside houses and Park Road farmhouses need more. Steel is primed and painted against rust for the wet months that follow.",
           CALL,
@@ -1560,9 +1759,10 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       faqs: [
         { q: "Kya ole (hail) se tensile shade phat jata hai?", a: "Agar fabric tight ho aur slope sahi ho to ole takra kar neeche phisal jate hain aur shade mehfooz rehta hai. Zyada tar nuqsan dheele ya bilkul seedhe (flat) fabric par hota hai." },
         { q: "Is a hail-ready shade different from a normal tensile shade?", a: "It uses the same international grade PVC coated fabric. The difference is in the design: a steeper fall, higher tension and a frame sized for the wind at your site." },
+        { q: "Is a hail net enough over a car, or do I need a PVC fabric shed?", a: "A hail net still lets rain through and needs a very tight, strong frame. A sloped PVC fabric shed stops both hail and rain, so it is the better cover for a parked car. Our engineer advises at the free site survey." },
         { q: "My old shade sagged after a hail storm. Can it be fixed?", a: "Often yes. If the frame is sound, the fabric can be re-tensioned or replaced. Our engineer checks this at the free survey." },
       ],
-      links: [["/tensile-shade-islamabad", "Tensile shade in Islamabad"], ["/car-porch-shade-islamabad", "Car porch shade in Islamabad"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/tensile-fabric-replacement", "Fabric replacement & re-tensioning"], ["/farmhouse-parking-shade", "Farmhouse parking shade"]],
+      links: [["/car-parking-shades-islamabad", "Car parking sheds in Islamabad"], ["/tensile-shade-islamabad", "Tensile shade in Islamabad"], ["/car-porch-shade-islamabad", "Car porch shade in Islamabad"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/tensile-fabric-replacement", "Fabric replacement & re-tensioning"], ["/farmhouse-parking-shade", "Farmhouse parking shade"]],
     },
   },
   {
@@ -1646,7 +1846,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
   },
   {
     path: "/car-porch-shade-islamabad",
-    title: "Car Porch Shade in Islamabad | Sector Houses | TSP Tensile",
+    title: "Car Porch Shade Islamabad | F, G, E, I Sectors | TSP Tensile",
     description:
       "Car porch shades for Islamabad houses in F, G, E and I sectors, DHA and Bahria Town: wall checks, sector rules and a hail-ready slope. Free survey.",
     priority: 0.8,
@@ -1732,6 +1932,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       lead: "The first question most people ask is how much a shade will cost. An honest answer needs a look at the site, because two shades covering the same number of cars can be built very differently. This guide explains the factors that change a quotation, so you can compare offers fairly and decide where it makes sense to spend and where to save. We give a written quotation only after a free site survey.",
       image: "/images/engineering_detail.jpg",
       sections: [
+        { h2: "Car parking shed cost: what it depends on", items: ["Number of cars covered and the span of each bay.","Design: cantilever, 4-post, wall mounted or double-side.","Fabric grade and colour.","Foundation type for your soil and wind exposure.","Site access, working height and the number of days on site."] },
         { h2: "Size and number of cars", paras: [
           "The covered area is the biggest factor. Covering one car in a porch is a very different job from a row of staff parking. Good design also allows extra length so doors open and the boot is covered, not just the roof of the car.",
         ] },
@@ -1752,6 +1953,13 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Narrow lanes, rooftops or restricted working hours affect installation.",
           "Gutters, lighting and custom paint colours are extras.",
         ] },
+        { h2: "Before you ask for a quotation", items: [
+          "Number of cars and the bay size, including the width for doors to open.",
+          "Tallest vehicle that will use the shade, including vans and buses.",
+          "Photos of the spot and a plot plan with the gate and boundary wall marked.",
+          "Any society or authority rules you have received in writing.",
+          "Whether the shade is for a home, a plaza or a workplace, since access and hours differ.",
+        ] },
         { h2: "How to compare quotations", items: [
           "Fabric type and its expected life.",
           "Steel sizes, primer and paint or galvanising.",
@@ -1761,11 +1969,13 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "What decides the cost of a car parking shed in Pakistan?", a: "The number of cars, the span, the design, the fabric grade, the foundation and how easy the site is to work on. We give a written quotation after the free survey; try the shade selector first if you are not sure which design you need." },
         { q: "Shade ki qeemat phone par kyun nahi batate?", a: "Kyun ke qeemat size, design, fabric, foundation aur jagah ki halat par depend karti hai. Phone par andaza galat ho sakta hai, is liye hum free site survey ke baad likhit quotation dete hain." },
         { q: "Why is a cantilever shade usually more work than a 4-pole shade?", a: "All the load sits on posts on one side, so the posts, arms and footings must be heavier to keep the front open." },
         { q: "Does a cheaper quotation mean the same shade?", a: "Not necessarily. Compare fabric type, steel sizes, footing details, paint and warranty terms line by line." },
+        { q: "Kya quotation ke liye pehle drawing bhejni hogi?", a: "Zaroori nahi. Gaari ki tadad, jagah ki photos aur plot plan bhej dein. Hum free survey par size aur height confirm karke likhit quotation dete hain." },
       ],
-      links: [["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"]],
+      links: [["/two-car-parking-shade", "Two car parking shade"], ["/shade-selector", "Shade selector"], ["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/plaza-parking-shade-lahore", "Plaza parking shade in Lahore"], ["/car-shade-society-approval", "Car shade society approval"]],
     },
   },
   {
@@ -1808,7 +2018,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Can I add a third car to an existing two car shade later?", a: "Often yes, if the frame is designed for it. Tell us at survey time if a third car is likely, and we can plan the post position and footing so the shade can be extended neatly later." },
         { q: "Is a cantilever or wall mounted shade better for two cars?", a: "If you have a solid wall along the driveway, wall mounted is usually simpler. If the wall is weak or the cars park away from the wall, a cantilever keeps the front open without a post between the cars." },
       ],
-      links: [["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"]],
+      links: [["/car-parking-shades", "car parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"]],
     },
   },
   {
@@ -1847,7 +2057,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Which design covers the most guest cars?", a: "A double-side parking shade, with one row of posts in the middle and cars parked on both sides, covers the most cars for the ground it uses." },
         { q: "Do you work on farmhouses outside the city?", a: "Yes. We cover farmhouses on Park Road and Chak Shahzad from our G-12/4 workshop in Islamabad, and farmhouses around Lahore from our Ferozepur Road workshop." },
       ],
-      links: [["/double-side-parking-shade", "Double-side parking shade"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/marquee-tensile-shade", "Marquee and shadi hall canopy"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/cattle-shed-shade", "Cattle and livestock shade"]],
+      links: [["/double-side-parking-shade", "Double-side parking shade"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/marquee-tensile-shade", "Marquee and shadi hall canopy"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/car-parking-shades", "car parking shade"], ["/cattle-shed-shade", "Cattle and livestock shade"]],
     },
   },
   {
@@ -1888,6 +2098,125 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Is the canopy waterproof?", a: "Yes. PVC coated tensile fabric is waterproof, and the roof is shaped so rain runs off to the sides and into gutters, away from the court." },
       ],
       links: [["/swimming-pool-shade", "Swimming pool shade"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/cricket-nets-shade", "Cricket nets shade"]],
+    },
+  },
+  {
+    path: "/plaza-parking-shade-lahore",
+    title: "Plaza Parking Shade in Lahore: Tenant and Visitor Bays",
+    description:
+      "Plaza parking shade in Lahore for tenants and visitors: double-side rows, clear bay widths and monsoon drainage. Free site survey: 0302 4001063.",
+    priority: 0.75,
+    page: {
+      city: "Lahore",
+      eyebrow: "Plaza parking · Lahore",
+      h1: "Plaza Parking Shade in Lahore",
+      lead: "A plaza parking shade covers tenant and visitor bays with a tensile fabric roof on steel posts, so cars stay dry and shaded through the day. The layout is planned around how people park: double-side rows where the bays share one line of posts, clear lanes for turning, and drainage that carries monsoon water away from the bays. Send us your plot plan, the number of bays and the entry point, and we will confirm the layout at the free site survey.",
+      image: "/images/commercial.jpg",
+      sections: [
+        { h2: "Plan the bays first", items: [
+          "Count tenant bays and visitor bays separately, because visitors need easy entry from the road.",
+          "Keep a clear lane for reversing and turning, so a full row can leave at the same time.",
+          "Mark the gate and any pedestrian path before fixing posts, so no post blocks a door or a walkway.",
+        ] },
+        { h2: "Double-side rows or a single row", paras: [
+          "A double-side shade puts one line of posts between two rows of bays, so fewer posts cover more cars. A single row suits a narrow plot or a short frontage, where the posts sit along one edge. Our engineer checks the span for your bay width and vehicle size at the survey.",
+        ] },
+        { h2: "Drainage on a busy plaza", items: [
+          "Slope the roof so rain runs away from the bays and toward the drainage route.",
+          "Plan where the downpipes land, so water does not flow across the entry.",
+          "Check the ground level; a low corner of the plot needs a raised footing or a drain.",
+        ] },
+        { h2: "Height and wind for a plaza", paras: [
+          "Plaza shades are often wider and taller than home shades, so the steel and foundations are sized for the span and the wind exposure at your site. If delivery vans or buses enter the plaza, tell us their height at the survey.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "How many cars can one plaza parking shade cover?", a: "It depends on the plot width, the bay size and whether the rows are single or double-side. Send us the plan and the number of bays, and we will confirm the count at the free survey." },
+        { q: "Plaza mein visitor parking ke liye alag shade chahiye?", a: "Zaroori nahi, lekin aksar behtar hota hai. Visitor bays ko entry ke qareeb rakhein taake log asani se park karein, aur tenant bays andar ki taraf rakhein. Survey par hum is layout ko confirm karte hain." },
+        { q: "Can a plaza shade be fixed to a rooftop or a parking deck?", a: "That needs a different check. The roof slab, its load and the waterproofing decide whether fixing is safe, so we inspect the structure before we quote." },
+      ],
+      links: [["/double-side-parking-shade", "Double-side parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/high-vehicle-parking-shade", "Shade height for vans and buses"], ["/cantilever-parking-shade", "Cantilever parking shade"]],
+    },
+  },
+  {
+    path: "/high-vehicle-parking-shade",
+    title: "Parking Shade for SUVs, Vans and Coasters | TSP Tensile",
+    description:
+      "Shade height and clear bay size for SUVs, vans, coasters and school buses, planned on site. Free survey: 0302 4001063.",
+    priority: 0.75,
+    page: {
+      eyebrow: "Tall vehicles · Parking shade",
+      h1: "Parking Shade for SUVs, Vans and Coasters",
+      lead: "A parking shade for a van, a coaster or a school bus needs more clear height and a wider bay than a car shade, or the roof will catch the vehicle or block the entry. We set the height from the tallest vehicle that will use the bay, then add room for roof racks and the wind we expect at the site.",
+      image: "/images/project_cantilever_parking.jpg",
+      sections: [
+        { h2: "Height: measure the tallest vehicle", items: [
+          "Measure the roof height of the tallest vehicle, with its load and any roof rack.",
+          "Add clearance above the roof, so the vehicle does not touch the fabric when it enters or leaves.",
+          "Check the lowest point of the roof, usually the edge nearest the entry, because that is where a tall vehicle touches first.",
+        ] },
+        { h2: "Bay width and turning", items: [
+          "Coasters and buses need longer bays and a wider turning area than a car.",
+          "Two cars side by side need more width than the cars themselves, so doors can open.",
+          "Keep posts out of the swing path of the vehicle doors and mirrors.",
+        ] },
+        { h2: "What to plan for each vehicle", items: [
+          "Vans and minibuses: a tall clear height along the whole bay.",
+          "School buses and coasters: long bays, a clear drop-off area and room for morning traffic.",
+          "SUVs and pickups: the height is often set by the roof rack, so measure it.",
+        ] },
+        { h2: "Steel and wind for a tall shade", paras: [
+          "A tall shade catches more wind, so the steel sections and footings are sized for the height and the exposure at your site. Our engineer checks the height and span during the free survey and confirms them in the written quotation.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "What height is needed for a van or coaster parking shade?", a: "There is no single number, because the height depends on the vehicle, its roof rack and how it enters the bay. Tell us the tallest vehicle and we will confirm the clear height at the free survey." },
+        { q: "Bus ya van ke liye shade mein kitni jagah chahiye?", a: "Bus ya van ke liye bay ki lambai aur chaurai dono zyada chahiye, taake gaari asani se mud sake aur darwazay khul sakein. Apne gate aur parking ki size bhejein, hum survey par sahi jagah confirm karte hain." },
+        { q: "Will a tall shade stay stable in strong wind?", a: "It can, when the steel, footings and fabric are designed for the height and the wind at your site. We do not promise a wind rating without the survey and design." },
+      ],
+      links: [["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/plaza-parking-shade-lahore", "Plaza parking shade in Lahore"], ["/shade-selector", "Which shade do I need?"]],
+    },
+  },
+  {
+    path: "/car-shade-society-approval",
+    title: "Car Shade Approval from DHA, Bahria and CDA | TSP Tensile",
+    description:
+      "What to ask your society before a car shade: drawings, height and projection limits. Rules differ by society, so get them in writing. Call 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Approvals · Society parking",
+      h1: "Car Shade Approval: What to Ask DHA, Bahria and CDA",
+      lead: "Many societies and development authorities may ask for approval before a car shade is built, but the rules, the forms and the limits on height and projection differ from one society to another. Ask the society office for its current written rules, then bring those rules and your site plan to the free survey so the design fits them from the start.",
+      image: "/images/engineering_detail.jpg",
+      sections: [
+        { h2: "Questions to ask the society office", items: [
+          "Is a car shade allowed in front of the house, on the driveway, or only inside the plot line?",
+          "Is a drawing or site plan needed, and in what size or format?",
+          "What is the maximum height, and how far can the roof project past the plot line?",
+          "Is a fee, a no-objection letter or an inspection part of the process, and who signs it?",
+          "Are there rules on the roof material or colour?",
+        ] },
+        { h2: "What to bring to the survey", items: [
+          "The society rules or the written notice you received, if you have them.",
+          "A plot plan with the house, gate, driveway and boundary wall marked.",
+          "Photos of the spot, and the number and size of vehicles to cover.",
+        ] },
+        { h2: "Height and projection", paras: [
+          "A car shade is designed within the rules you receive, so the height, the reach of the roof and the position of the posts come from the society, not from us. If the society sets a limit, we design the shade to stay within it and show that limit on the drawing.",
+        ] },
+        { h2: "After approval", paras: [
+          "Keep the approval letter with your papers, and check the final shade position against the approved drawing before the work starts.",
+          CALL,
+        ] },
+      ],
+      faqs: [
+        { q: "Do I need society approval for a car shade in DHA or Bahria?", a: "Possibly. Each society and authority has its own rules, so ask the office for the current written requirements before you order." },
+        { q: "Society approval ke bina shade lagwa sakte hain?", a: "Ye society ke rules par depend karta hai. Kai jagah pehle approval mangi jati hai, is liye pehle society office se poochein. Rules milne par hum design unke mutabiq banate hain." },
+        { q: "Who checks the drawing, you or the society?", a: "The society or authority checks it against its own rules. We prepare the design and site details, and we can revise them to match the rules you receive." },
+      ],
+      links: [["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-bahria-town-lahore", "Car parking shade in Bahria Town Lahore"], ["/car-parking-shade-dha-islamabad", "Car parking shade in DHA Islamabad"]],
     },
   },
   {
@@ -2017,58 +2346,39 @@ const KEYWORD_ROUTES: SeoRoute[] = [
 const APP_ROUTES: SeoRoute[] = [
   {
     path: "/",
-    title: "Car Parking Shades, Tensile & PVC Fabric Shades | TSP Tensile",
+    title: "Tensile Shade & Car Parking Shades in Lahore | TSP Tensile",
     description:
-      "Car parking shades, porch and wall mounted shades, tensile structures and PVC fabric shades in Lahore, Islamabad and Rawalpindi. Open 24 hours: 0302 4001063.",
+      "Tensile shades and car parking shades with PVC fabric and up to 15 years structural warranty. Free site survey in Lahore, Islamabad, Rawalpindi. Call 0302 4001063.",
     priority: 1,
+    faqs: HOME_GUIDE.faqs,
     summary: {
-      h1: "Car Parking Shades, Tensile Sheds & PVC Fabric Shades",
+      sections: HOME_GUIDE.sections,
+      h1: "Tensile Shades, Car Parking Shades & PVC Fabric Shades",
       text: "TSP Tensile (Tensile Shed & PVC Fabric) designs, fabricates and installs car parking shades, porch and wall mounted shades, tensile structures and steel sheds in Lahore, Islamabad and Rawalpindi. Workshops on Ferozepur Road, Lahore and in G-12/4, Islamabad. We use international grade PVC coated tensile fabric that is waterproof, heat proof and UV-protected, on steel frames made in our own workshops. Choose from cantilever shades with no front columns, wall mounted shades for narrow driveways, 4-pole and double-side parking shades for offices and plazas, and sail, arch and pyramid shapes where the look matters. Every job starts with a free site survey by our engineer, led by Engr. Shaukat Rauf, followed by a written quotation. Open 24 hours — call or WhatsApp 0302 4001063.",
-      sections: [
-        { h2: "What we build", items: [
-          "Car parking shades and sheds for homes, offices, plazas, hospitals and factories: cantilever, wall mounted, 4-post and double-side frames.",
-          "Car porch shades for houses, sized for one, two or three cars and shaped to match the elevation.",
-          "Tensile structures for schools, mosques, walkways, entrances, pools, rooftops and sports courts.",
-          "Steel sheds for warehouses, workshops and farms.",
-        ] },
-        { h2: "Tensile shades we make", paras: [
-          "Our tensile shades come in sail and hyper shapes for lawns and cafés, pyramid and dome shapes for porches and courtyards, arch shapes for long parking rows, umbrella shades for rooftops and gardens, and cantilever shades where front columns would get in the way. All of them use the same waterproof PVC coated fabric, tensioned on a steel frame so it stays tight in wind and sheds rain.",
-        ] },
-        { h2: "How a project runs, from survey to handover", items: [
-          "Free site survey: our engineer measures the space, checks the wall or ground for foundations, notes sun, wind and drainage, and talks through designs and colours.",
-          "Written quotation: shape, size, fabric, frame details and warranty terms on paper.",
-          "Fabrication: the steel frame is cut, welded and painted in our own workshop while the fabric is cut and welded to pattern.",
-          "Installation: footings and anchor bolts, frame erection, then the fabric is fitted and tensioned on site.",
-          "Handover: we check tension, drainage and fixings with you and explain simple care.",
-        ] },
-        { h2: "Areas we serve in Lahore, Islamabad and Rawalpindi", paras: [
-          "In Lahore we work from our Ferozepur Road workshop across DHA, Bahria Town, Gulberg, Model Town, Johar Town, Valencia, Wapda Town, Cantt and the industrial estates. In Islamabad and Rawalpindi we cover the F, E, G and I sectors, DHA, Bahria Town, Gulberg Greens, Saddar, Chaklala and the farmhouses on Park Road.",
-        ] },
-      ],
-      links: [...CITY_LINKS, ["/car-parking-shades", "Car parking shades"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/sail-shade", "Sail and hyper tensile shades"], ["/pyramid-and-dome-shades", "Pyramid and dome shades"], ["/arch-parking-shade", "Arch parking shades"], ["/umbrella-shade", "Umbrella shades"], ["/process", "How a project runs"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/contact", "Free site survey"]],
+      links: [...CITY_LINKS, ["/car-parking-shades", "Car parking shades"], ["/tensile-shade-lahore", "Tensile shade Lahore"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/contact", "Free site survey"]],
     },
-    faqs: [
-      { q: "Where can I get a tensile shade near me?", a: "Call or WhatsApp 0302 4001063 and we will book a free site survey at your home or site anywhere in Lahore, Islamabad or Rawalpindi. Our Lahore workshop is on Ferozepur Road and we are open 24 hours." },
-      { q: "Kya aap ka PVC fabric waterproof aur heat proof hai?", a: "Ji haan, hum international grade PVC coated tensile fabric istemal karte hain jo barish ko rokta hai aur dhoop ko wapas phenkta hai, is liye neeche jagah thandi rehti hai." },
-      { q: "How long does a car parking shade last?", a: "International grade PVC fabric lasts about 20 years when it is tensioned correctly and cared for, and our structural work carries a warranty of up to 15 years, with the terms written into the quotation." },
-    ],
   },
   { path: "/solutions", title: "Shade Solutions: Parking, Porch, Tensile, Sheds | TSP Tensile", description: "Car parking shades, porch shades, tensile canopies, walkways, pool and sail shades and steel sheds, in waterproof PVC fabric.", priority: 0.8, summary: { h1: "Our Shade Solutions", text: "We build every type of fabric shade and light steel structure that homes, businesses and institutions in Lahore, Islamabad and Rawalpindi ask for. Car parking shades come as cantilever designs with no front columns, wall mounted shades for narrow driveways, simple 4-pole shades and double-side shades for offices and plazas. For houses we make porch and garage shades in arch, pyramid and sail shapes that match the elevation. For schools, mosques and hospitals we cover assembly areas, courtyards, walkways and drop-off points. For cafés, rooftops, lawns and pools we install umbrella, sail and hyper shades. For industry we build steel sheds for storage, workshops and farms. Every structure uses international grade PVC coated tensile fabric that is waterproof and heat proof, on steel frames made in our own workshops, with a structural warranty of up to 15 years.", links: [["/car-parking-shades", "Car parking shades"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/walkway-canopy", "Walkway canopies"], ["/entrance-canopy", "Entrance canopies"]] } },
   { path: "/projects", title: "Projects | Car Parking & Tensile Shades | TSP Tensile", description: "Photos of car parking shades, porch shades and tensile structures built by TSP Tensile.", priority: 0.7, summary: { h1: "Projects", text: "These photos show the kind of work we do across Lahore, Islamabad and Rawalpindi: cantilever car parking shades for offices and plazas, porch and wall mounted shades for houses in DHA, Bahria Town and the city’s older neighbourhoods, walkway and entrance canopies, pool and rooftop shades, and steel sheds. Every project starts with a free site survey, where our engineer measures the space, checks walls and ground for foundations, and discusses colours and design. Frames are then fabricated and painted in our own workshop on Ferozepur Road, Lahore or in G-12/4, Islamabad, and the fabric is installed and tensioned on site so it sheds rain and does not flap in the wind. If you would like a shade like one of these, call or WhatsApp 0302 4001063." } },
-  { path: "/locations", title: "Areas We Serve: Lahore, Islamabad, Rawalpindi | TSP Tensile", description: "Car parking and tensile shades across Lahore, Islamabad and Rawalpindi, with Karachi projects on request.", priority: 0.7, summary: { h1: "Areas We Serve", text: "Our Lahore workshop is on Ferozepur Road and our Islamabad workshop is in G-12/4 near Suzuki Stop, so we can survey, fabricate and install quickly in both cities and in Rawalpindi. In Lahore we work across DHA, Bahria Town, Gulberg, Model Town, Johar Town, Valencia, Wapda Town, Cantt and the industrial estates. In Islamabad we cover all F, E, G and I sectors, DHA, Bahria Town, Gulberg Greens, B-17 and the farmhouses on Park Road. In Rawalpindi we serve Bahria Town, DHA, Saddar, Chaklala, Satellite Town and Westridge. Karachi projects are taken on request with corrosion-protected frames for the coastal air. Every city page explains the local weather, the designs that suit local houses, and the society rules to check before building.", links: [...CITY_LINKS, ["/car-parking-shades-karachi", "Karachi"]] } },
-  { path: "/car-parking-shades-lahore", title: "Car Parking Sheds & Shades in Lahore | TSP Tensile", description:
-      "Car parking sheds and shades in Lahore: waterproof, heat proof PVC fabric, cantilever and porch designs. Own workshop on Ferozepur Road, open 24 hours.", priority: 0.95, summary: { h1: "Car Parking Sheds & Shades in Lahore", text: "Car parking shades, car porch and wall mounted shades, cantilever sheds and tensile canopies made in our own workshop on Ferozepur Road, Lahore. International grade PVC fabric: waterproof and heat proof.", links: [["/tensile-shade-lahore", "Tensile shade Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade Lahore"], ["/car-porch-shade-lahore", "Car porch shade Lahore"], ["/wall-mounted-shade-lahore", "Wall mounted shade Lahore"], ["/car-parking-shade-dha-lahore", "DHA Lahore"], ["/car-parking-shade-bahria-town-lahore", "Bahria Town Lahore"], ["/car-parking-shade-johar-town", "Johar Town"], ["/car-parking-shade-gulberg-lahore", "Gulberg"]] } },
-  { path: "/car-parking-shades-islamabad", title: "Car Parking Sheds & Shades in Islamabad | TSP Tensile", description:
-      "Car parking shades and tensile structures in Islamabad, built for wind, hail and monsoon rain. Workshop in G-12/4. Free site survey: 0302 4001063.", priority: 0.95, summary: { h1: "Car Parking Shades & Tensile Structures in Islamabad", text: "Car parking shades, porch shades and tensile canopies for homes, offices and plazas across Islamabad, made at our G-12/4 workshop and designed for wind, hail and monsoon rain.", links: [["/tensile-shade-islamabad", "Tensile shade Islamabad"], ["/tensile-structure-islamabad", "Tensile structures Islamabad"], ["/car-parking-shade-dha-islamabad", "DHA Islamabad"], ["/car-parking-shade-bahria-town-islamabad", "Bahria Town"], ["/car-parking-shade-g-sectors-islamabad", "G sectors"], ["/car-porch-shade-islamabad", "Car porch shade Islamabad"], ["/hail-proof-shade-islamabad", "Hail proof shade"]] } },
+  { path: "/locations", title: "Areas We Serve: Lahore, Islamabad, Rawalpindi | TSP Tensile", description: "Car parking and tensile shades across Lahore, Islamabad and Rawalpindi, with Karachi projects on request.", priority: 0.7, summary: { h1: "Areas We Serve", text: "Our Lahore workshop is on Ferozepur Road and our Islamabad workshop is in G-12/4 near Suzuki Stop, so we can survey, fabricate and install quickly in both cities and in Rawalpindi. In Lahore we work across DHA, Bahria Town, Gulberg, Model Town, Johar Town, Valencia, Wapda Town, Cantt and the industrial estates. In Islamabad we cover all F, E, G and I sectors, DHA, Bahria Town, Gulberg Greens, B-17 and the farmhouses on Park Road. In Rawalpindi we serve Bahria Town, DHA, Saddar, Chaklala, Satellite Town and Westridge. Karachi projects are taken on request with corrosion-protected frames for the coastal air. Every city page explains the local weather, the designs that suit local houses, and the society rules to check before building.", links: [...CITY_LINKS, ["/car-parking-shades-karachi", "Karachi"], ["/car-parking-shades-multan", "Multan"], ["/car-parking-shades-faisalabad", "Faisalabad"], ["/car-parking-shades-sialkot", "Sialkot"], ["/car-parking-shades-peshawar", "Peshawar"]] } },
+  { path: "/car-parking-shades-lahore", title: "Car Parking Shades Lahore | Sheds & Free Survey | TSP Tensile", description:
+      "Car parking sheds and shades in Lahore: waterproof, heat proof PVC fabric, up to 15 years structural warranty. Workshop on Ferozepur Road, open 24 hours.", priority: 0.95, summary: { h1: "Car Parking Sheds & Shades in Lahore", text: "Car parking shades, car porch and wall mounted shades, cantilever sheds and tensile canopies made in our own workshop on Ferozepur Road, Lahore. International grade PVC fabric: waterproof and heat proof.", links: [["/tensile-shade-lahore", "Tensile shade Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade Lahore"], ["/car-porch-shade-lahore", "Car porch shade Lahore"], ["/wall-mounted-shade-lahore", "Wall mounted shade Lahore"], ["/car-parking-shade-dha-lahore", "DHA Lahore"], ["/car-parking-shade-bahria-town-lahore", "Bahria Town Lahore"], ["/car-parking-shade-johar-town", "Johar Town"], ["/car-parking-shade-gulberg-lahore", "Gulberg"]] } },
+  { path: "/car-parking-shades-islamabad", title: "Car Parking Shades Islamabad | Free Survey | TSP Tensile", description:
+      "Car parking shades and tensile structures in Islamabad, built for wind, hail and monsoon rain. Workshop in G-12/4. Free site survey: 0302 4001063.", priority: 0.95, summary: { h1: "Car Parking Sheds & Shades in Islamabad", text: "Car parking shades, porch shades and tensile canopies for homes, offices and plazas across Islamabad, made at our G-12/4 workshop and designed for wind, hail and monsoon rain.", links: [["/apartment-parking-shade", "Apartment parking shade"], ["/arch-parking-shade", "Arch parking shade"], ["/tensile-shade-islamabad", "Tensile shade Islamabad"], ["/tensile-structure-islamabad", "Tensile structures Islamabad"], ["/car-parking-shade-dha-islamabad", "DHA Islamabad"], ["/car-parking-shade-bahria-town-islamabad", "Bahria Town"], ["/car-parking-shade-g-sectors-islamabad", "G sectors"], ["/car-porch-shade-islamabad", "Car porch shade Islamabad"], ["/hail-proof-shade-islamabad", "Hail proof shade"]] } },
   { path: "/car-parking-shades-rawalpindi", title: "Car Parking Shades in Rawalpindi | Tensile Sheds | TSP Tensile", description:
       "Car parking and porch shades in Rawalpindi: Bahria Town, DHA, Saddar, Chaklala. Waterproof PVC fabric, free site survey. Call 0302 4001063.", priority: 0.9, summary: { h1: "Car Parking Shades & Tensile Sheds in Rawalpindi", text: "Car parking and porch shades for Rawalpindi homes, plus shades for schools, hospitals, showrooms and plazas, served from our Islamabad workshop in G-12/4.", links: [["/tensile-shade-rawalpindi", "Tensile shade Rawalpindi"], ["/car-porch-shade-rawalpindi", "Car porch shade Rawalpindi"]] } },
   { path: "/car-parking-shades-karachi", title: "Car Parking Shades for Karachi | Tensile Structures | TSP Tensile", description: "Car parking shades and tensile structures for Karachi projects, with rust-protected frames for the coastal climate. Call 0302 4001063 to discuss.", priority: 0.6, summary: { h1: "Car Parking Shades & Tensile Structures for Karachi", text: "We take on Karachi projects on request, with corrosion-protected frames and UV-stable fabric for the coastal climate." } },
   { path: "/process", title: "Our Process: Survey to Installation | TSP Tensile", description: "How a TSP Tensile shade is made: free site survey, design and written quotation, workshop fabrication, installation and tensioning.", priority: 0.6, summary: { h1: "Our Process", text: "Every TSP Tensile shade follows the same four steps. First, a free site survey: our engineer visits, measures the space, checks the wall or ground for foundations, notes the sun direction and drainage, and talks through designs and colours. Second, design and a written quotation: you receive the shape, size, fabric and frame details along with the warranty terms. Third, fabrication: the steel frame is cut, welded, primed and painted in our own workshop on Ferozepur Road, Lahore or in G-12/4, Islamabad, while the fabric is cut and welded to the pattern. Fourth, installation: footings and anchor bolts go in, the frame is erected, and the fabric is fitted and tensioned so it stays tight, sheds rain and does not flap in the wind. Call or WhatsApp 0302 4001063 to book step one." } },
   { path: "/engineering", title: "Engineering: Steel Frames, Foundations & Fabric | TSP Tensile", description: "How we engineer tensile shades: steel frames, foundations and anchor bolts, fabric tension, slope and wind design.", priority: 0.6, summary: { h1: "Engineering", text: "A tensile shade looks light, but it is an engineered structure. The fabric only works in tension, so its shape is chosen to stay tight in every direction and to give rain and hail a clear path to run off. The steel frame and cables hold that shape and carry wind loads down into the foundations. Posts sit on concrete footings with anchor bolts sized for the height, the span and the wind exposure of the site, and a cantilever post carries more load than a 4-pole post, so it is designed heavier. Wall mounted shades are only fixed to solid brick or RCC; weaker walls get a steel back-frame or a slim column. Frames are primed and painted, or galvanized for coastal and humid sites. Our engineer checks all of this on site before fabrication starts." } },
-  { path: "/about", title: "About TSP Tensile — Tensile Shed & PVC Fabric", description: "TSP Tensile (Tensile Shed & PVC Fabric) is led by Engr. Shaukat Rauf, with workshops in Lahore and Islamabad, open 24 hours.", priority: 0.6, summary: { h1: "About TSP Tensile", text: "TSP Tensile is the Tensile Shed & PVC Fabric business led by Engr. Shaukat Rauf. We design, fabricate and install car parking shades, porch and wall mounted shades, tensile canopies, walkway and entrance shades, school and mosque shades, pool and rooftop shades, and steel sheds. Our workshops are on Ferozepur Road in Lahore and in G-12/4, Islamabad, and we are open 24 hours. We use international grade PVC coated tensile fabric that is waterproof, heat proof and UV-protected, with about 20 years of life when correctly tensioned and cared for. Steel frames are made in-house, and our structural work carries a warranty of up to 15 years with the exact terms written into each quotation. Every job begins with a free site survey." } },
+  { path: "/about", title: "About TSP Tensile — Tensile Shed & PVC Fabric", description: "TSP Tensile (Tensile Shed & PVC Fabric) is led by Engr. Shaukat Rauf, with workshops in Lahore and Islamabad, open 24 hours.", priority: 0.6, summary: { h1: "About TSP Tensile", text: "TSP Tensile is the Tensile Shed & PVC Fabric business led by Engr. Shaukat Rauf. We design, fabricate and install car parking shades, porch and wall mounted shades, tensile canopies, walkway and entrance shades, school and mosque shades, pool and rooftop shades, and steel sheds. Our workshops are on Ferozepur Road in Lahore and in G-12/4, Islamabad, and we are open 24 hours. We use international grade PVC coated tensile fabric that is waterproof, heat proof and UV-protected, that performs well for many years when correctly tensioned and cared for. Steel frames are made in-house, and our structural work carries a warranty of up to 15 years with the exact terms written into each quotation. Every job begins with a free site survey." } },
   { path: "/about/ceo", title: "Engr. Shaukat Rauf | TSP Tensile", description: "Engr. Shaukat Rauf leads design and engineering at TSP Tensile (Tensile Shed & PVC Fabric).", priority: 0.4, summary: { h1: "Engr. Shaukat Rauf", text: "Engr. Shaukat Rauf leads design and engineering at TSP Tensile. He has more than 18 years of experience in structural steel and tensile work in Saudi Arabia and Pakistan, including work with Haif Trading & Contracting in Riyadh, SAJCO, Sarwar & Company, FWO and Descon. That background shapes how TSP Tensile works: every shade starts with a site survey, foundations and wall fixings are checked before anything is fabricated, frames are made in the company’s own workshops, and the fabric is tensioned properly so it lasts. Customers in Lahore, Islamabad and Rawalpindi can reach the team any time on 0302 4001063." } },
-  { path: "/faq", title: "FAQs: Car Parking & Tensile Shades | TSP Tensile", description: "Answers about car parking and tensile shades: fabric, waterproofing, heat, life, approvals, surveys and installation time.", priority: 0.6, summary: { h1: "Frequently Asked Questions", text: "Common questions we answer every day. How is the price decided? By the number of cars, the size and design, the fabric and the foundation; we give a written quotation after a free site survey. Is the fabric waterproof and heat proof? Yes, international grade PVC coated tensile fabric keeps out rain and reflects sun. How long does it last? About 20 years with correct tension and basic care, and our structural work carries a warranty of up to 15 years. Which design fits a narrow driveway? A wall mounted or cantilever shade. Do I need society approval? Rules differ in DHA, Bahria Town and CDA sectors, so check before work; we help. How long does installation take? A typical home shade is fabricated and installed within days of approving the design." } },
-  { path: "/shade-selector", title: "Which Shade Do I Need? Shade Selector | TSP Tensile", description: "Answer four questions about your place, space, cars and priority to see which car parking, porch, tensile or sail shade suits you. Free, no prices.", priority: 0.7, summary: { h1: "Which shade do I need?", text: "A free planning tool: answer four quick questions about where the shade is going (home, office, school, factory, rooftop or pool), what the space is like (narrow driveway, along a wall or open area), how many cars it covers and what matters most (rain and hail protection, looks or free space), and see which shade type fits. Narrow driveways usually suit wall mounted or cantilever shades; one or two cars at home suit a porch shade in an arch, pyramid or sail shape; long rows of cars suit cantilever or double-side parking shades; rooftops and lawns suit umbrella and sail shades. For full rain protection choose PVC coated fabric rather than shade net. Our engineer confirms the choice at a free site survey.", links: [["/car-parking-shades", "Car parking shades"], ["/wall-mounted-shade-lahore", "Wall mounted shades"], ["/cantilever-parking-shade", "Cantilever shades"], ["/contact", "Free site survey"]] } },
+  { path: "/faq", title: "FAQs: Car Parking & Tensile Shades | TSP Tensile", description: "Answers about car parking and tensile shades: fabric, waterproofing, heat, life, approvals, surveys and installation time.", priority: 0.6, summary: { h1: "Frequently Asked Questions", text: "Common questions we answer every day. How is the price decided? By the number of cars, the size and design, the fabric and the foundation; we give a written quotation after a free site survey. Is the fabric waterproof and heat proof? Yes, international grade PVC coated tensile fabric keeps out rain and reflects sun. How long does it last? Many years with correct tension and basic care, and our structural work carries a warranty of up to 15 years. Which design fits a narrow driveway? A wall mounted or cantilever shade. Do I need society approval? Rules differ in DHA, Bahria Town and CDA sectors, so check before work; we help. How long does installation take? A typical home shade is fabricated and installed within days of approving the design." } },
+  { path: "/shade-selector", title: "Which Shade Do I Need? Shade Selector | TSP Tensile", description: "Answer four questions about your place, space, cars and priority to see which car parking, porch, tensile or sail shade suits you. Free, no prices.", priority: 0.7, summary: { h1: "Which shade do I need?", text: "A free planning tool: answer four quick questions about where the shade is going (home, office, school, factory, rooftop or pool), what the space is like (narrow driveway, along a wall or open area), how many cars it covers and what matters most (rain and hail protection, looks or free space), and see which shade type fits. Narrow driveways usually suit wall mounted or cantilever shades; one or two cars at home suit a porch shade in an arch, pyramid or sail shape; long rows of cars suit cantilever or double-side parking shades; rooftops and lawns suit umbrella and sail shades. For full rain protection choose PVC coated fabric rather than shade net. Our engineer confirms the choice at a free site survey.", links: [["/car-parking-shades", "Car parking shades"], ["/wall-mounted-shade-lahore", "Wall mounted shades"], ["/cantilever-parking-shade", "Cantilever shades"], ["/contact", "Free site survey"], ["/sloping-driveway-shade", "Sloping driveway shade"], ["/rooftop-gazebo-shade", "Rooftop gazebo shade"]], sections: [PARKING_DESIGNS] }, faqs: [
+    { q: "What shade is best for a narrow driveway?", a: "A wall mounted or cantilever shade, because neither needs posts at the front where the car drives in." },
+    { q: "Shade net or PVC fabric?", a: "Shade net lets air and some rain through and suits nurseries and sports areas. For cars and porches where you want to stay dry, PVC coated fabric is the right choice." },
+    { q: "Ghar ke porch ke liye kaunsa shade behtar hai?", a: "Agar deewar mazboot ho to wall mounted shade, warna 2 ya 4 poles wala porch shade. Arch ya pyramid shape ghar ke front ke sath acha lagta hai. Final faisla site survey par hota hai." },
+    { q: "Which parking shed design should I choose for my car?", a: "Choose a wall mounted shed when the wall is strong and the driveway is narrow, a cantilever shed when you want no post in front of the car, a 4-post shed for a free-standing bay, and a double-side shed for rows of cars. Our engineer confirms the design at a free site survey." },
+  ] },
   { path: "/contact", title: "Contact TSP Tensile | Free Site Survey | 0302 4001063", description: "Call or WhatsApp 0302 4001063 (open 24 hours) for a free site survey in Lahore, Islamabad or Rawalpindi. Workshops: Ferozepur Road and G-12/4.", priority: 0.7, summary: { h1: "Contact TSP Tensile", text: "Call or WhatsApp 0302 4001063 at any time — we are open 24 hours. Tell us your city and area, roughly how many cars or how much space you want to cover, and send a photo of the space if you can. We will book a free site survey, where our engineer measures, checks the wall or ground, and discusses designs and colours, and then send a written quotation. Lahore workshop: Ferozepur Road, Lahore. Islamabad workshop: G-12/4, near Suzuki Stop, Islamabad. We serve Lahore, Islamabad and Rawalpindi, and take on Karachi projects on request." } },
 ];
 
@@ -2116,7 +2426,7 @@ export function businessNode() {
     founder: { "@type": "Person", name: SITE.owner },
     openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" }],
     address: { "@type": "PostalAddress", streetAddress: "Ferozepur Road", addressLocality: "Lahore", addressRegion: "Punjab", postalCode: "54000", addressCountry: "PK" },
-    department: [{ "@type": "LocalBusiness", name: "TSP Tensile Islamabad", telephone: SITE.phoneIntl, address: { "@type": "PostalAddress", streetAddress: "G-12/4, near Suzuki Stop", addressLocality: "Islamabad", addressRegion: "Islamabad Capital Territory", addressCountry: "PK" } }],
+    department: [{ "@type": "LocalBusiness", "@id": `${SITE.url}/#branch-islamabad`, url: `${SITE.url}/tensile-shade-islamabad`, name: "TSP Tensile Islamabad", areaServed: ["Islamabad", "Rawalpindi"].map((name) => ({ "@type": "City", name })), parentOrganization: { "@id": `${SITE.url}/#business` }, telephone: SITE.phoneIntl, address: { "@type": "PostalAddress", streetAddress: "G-12/4, near Suzuki Stop", addressLocality: "Islamabad", addressRegion: "Islamabad Capital Territory", addressCountry: "PK" } }],
     areaServed: ["Lahore", "Islamabad", "Rawalpindi"].map((name) => ({ "@type": "City", name })),
     knowsAbout: ["car parking shades", "tensile structures", "PVC fabric shades", "car porch shades", "wall mounted shades", "steel sheds"],
   };
@@ -2127,10 +2437,15 @@ export function jsonLd(route: SeoRoute) {
   const graph: unknown[] = [businessNode(), { "@type": "WebSite", "@id": `${SITE.url}/#website`, url: SITE.url, name: SITE.name, publisher: { "@id": `${SITE.url}/#business` } }];
   const crumbs = [{ name: "Home", url: SITE.url + "/" }];
   if (route.path !== "/") crumbs.push({ name: route.page?.h1 || route.summary?.h1 || route.title, url });
-  graph.push({ "@type": "BreadcrumbList", itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: c.url })) });
-  if (route.page) {
+  graph.push({ "@type": "WebPage", "@id": `${url}#webpage`, url, name: route.title, description: route.description, isPartOf: { "@id": `${SITE.url}/#website` }, about: { "@id": `${SITE.url}/#business` }, breadcrumb: { "@id": `${url}#breadcrumb` } });
+  graph.push({ "@type": "BreadcrumbList", "@id": `${url}#breadcrumb`, itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: c.url })) });
+  const city = cityFor(route.path);
+  if (city) {
+    graph.push({ "@type": "Service", "@id": `${url}#service`, name: city.h1, serviceType: "Car parking shades", provider: { "@id": `${SITE.url}/#business` }, areaServed: { "@type": "City", name: city.name }, url, description: route.description });
+  } else if (route.page) {
     graph.push({
       "@type": "Service",
+      "@id": `${url}#service`,
       name: route.page.h1,
       serviceType: route.page.h1,
       provider: { "@id": `${SITE.url}/#business` },
@@ -2139,13 +2454,9 @@ export function jsonLd(route: SeoRoute) {
       description: route.description,
     });
   }
-  const city = cityFor(route.path);
-  if (city) {
-    graph.push({ "@type": "Service", name: city.h1, serviceType: "Car parking shades", provider: { "@id": `${SITE.url}/#business` }, areaServed: { "@type": "City", name: city.name }, url, description: route.description });
-  }
   const faqs = route.page?.faqs || route.faqs || city?.faqs.map((f) => ({ q: f.question, a: f.answer }));
   if (faqs?.length) {
-    graph.push({ "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) });
+    graph.push({ "@type": "FAQPage", "@id": `${url}#faq`, mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) });
   }
   return { "@context": "https://schema.org", "@graph": graph };
 }
@@ -2176,6 +2487,7 @@ export function headHtml(route: SeoRoute) {
 }
 
 /** Static HTML placed inside #root so crawlers read the content before JS runs. Same text the app renders. */
+const figHtml = (figs?: Fig[]) => (figs || []).map((f) => `<figure><img src="${f.src}" alt="${esc(f.alt)}" width="1024" height="449" loading="lazy"><figcaption>${esc(f.caption)}${f.link ? ` <a href="${f.link[0]}">${esc(f.link[1])}</a>` : ""}</figcaption></figure>`).join("");
 export function bodyHtml(route: SeoRoute) {
   const link = ([href, label]: [string, string]) => `<li><a href="${href}">${esc(label)}</a></li>`;
   const nav = `<nav><a href="/">TSP Tensile</a> · <a href="/car-parking-shades">Car parking shades</a> · <a href="/pvc-fabric-shades">PVC fabric shades</a> · <a href="/solutions">Solutions</a> · <a href="/projects">Projects</a> · <a href="/locations">Locations</a> · <a href="/contact">Contact</a> · <a href="tel:${SITE.phoneIntl}">${SITE.phone}</a></nav>`;
@@ -2188,7 +2500,7 @@ export function bodyHtml(route: SeoRoute) {
   const footerWithCta = cta + footer;
   if (route.page) {
     const p = route.page;
-    const secs = p.sections.map((s) => `<h2>${esc(s.h2)}</h2>${(s.paras || []).map((x) => `<p>${esc(x)}</p>`).join("")}${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}`).join("");
+    const secs = p.sections.map((s) => `<h2>${esc(s.h2)}</h2>${(s.paras || []).map((x) => `<p>${esc(x)}</p>`).join("")}${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}${figHtml(s.figs)}`).join("");
     const faqs = p.faqs.length ? `<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}` : "";
     const img = p.image ? `<img src="${p.image}" alt="${esc(p.h1)}" width="1200" height="800" loading="eager">` : "";
     return `${nav}<main><p>${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lead)}</p>${img}${secs}${faqs}<h2>Related</h2><ul>${p.links.map(link).join("")}</ul></main>${footerWithCta}`;
@@ -2199,6 +2511,7 @@ export function bodyHtml(route: SeoRoute) {
     return `${nav}<main><p>${esc(city.tagline)}</p><h1>${esc(city.h1)}</h1><p>${esc(city.heroSub)}</p>` +
       `<img src="/images/project_cantilever_parking.jpg" alt="Cantilever car parking shade" width="1200" height="800" loading="eager">` +
       `<h2>Built for ${esc(city.name)}’s weather</h2><p>${esc(city.climateChallenge)}</p>` +
+      (city.extraSections || []).map((x) => `<h2>${esc(x.h2)}</h2>${(x.paras || []).map((q) => `<p>${esc(q)}</p>`).join("")}${x.items ? `<ul>${x.items.map(li).join("")}</ul>` : ""}`).join("") +
       `<h2>Why TSP Tensile in ${esc(city.name)}</h2><ul>${city.whyChoosePoints.map((w) => `<li><strong>${esc(w.title)}:</strong> ${esc(w.desc)}</li>`).join("")}</ul>` +
       `<h2>Areas we serve in ${esc(city.name)}</h2><ul>${city.serviceAreas.map(li).join("")}</ul>` +
       `<h2>Which fabric is right for your shade?</h2><ul>${city.pricingGuide.map((f) => `<li><strong>${esc(f.material)}</strong> — ${esc(f.durability)}. Best for: ${esc(f.bestFor)}.</li>`).join("")}</ul>` +
@@ -2207,9 +2520,9 @@ export function bodyHtml(route: SeoRoute) {
   }
   const s = route.summary;
   if (!s) return nav + footerWithCta;
-  const ssecs = (s.sections || []).map((x) => `<h2>${esc(x.h2)}</h2>${(x.paras || []).map((t) => `<p>${esc(t)}</p>`).join("")}${x.items ? `<ul>${x.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}`).join("");
+  const secs = (s.sections || []).map((x) => `<h2>${esc(x.h2)}</h2>${x.paras.map((q) => `<p>${esc(q)}</p>`).join("")}${x.links ? `<ul>${x.links.map(link).join("")}</ul>` : ""}${figHtml(x.figs)}`).join("");
   const sfaqs = route.faqs?.length ? `<h2>Frequently asked questions</h2>${route.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}` : "";
-  return `${nav}<main><h1>${esc(s.h1)}</h1><p>${esc(s.text)}</p>${ssecs}${sfaqs}${s.links ? `<ul>${s.links.map(link).join("")}</ul>` : ""}</main>${footerWithCta}`;
+  return `${nav}<main><h1>${esc(s.h1)}</h1><p>${esc(s.text)}</p>${s.links ? `<ul>${s.links.map(link).join("")}</ul>` : ""}${secs}${sfaqs}</main>${footerWithCta}`;
 }
 
 export function sitemapXml(today: string) {
