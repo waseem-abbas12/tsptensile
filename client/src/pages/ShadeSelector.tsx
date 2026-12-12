@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { Link } from "wouter";
 import { useSEO } from "@/hooks/useSEO";
 import { SITE } from "@/seo/site";
+import { PARKING_DESIGNS } from "@/seo/homeGuide";
 
 type Place = "home" | "office" | "institution" | "factory" | "leisure";
 type Space = "narrow" | "wall" | "open";
@@ -150,6 +151,17 @@ export default function ShadeSelectorPage() {
         </div>
       </section>
 
+      <section className="container sel-faq" aria-label="Parking shed designs">
+        <h2>{PARKING_DESIGNS.h2}</h2>
+        {PARKING_DESIGNS.paras.map((p) => <p key={p}>{p}</p>)}
+        {PARKING_DESIGNS.figs?.map((f) => (
+          <figure key={f.src} style={{ margin: "20px 0" }}>
+            <img src={f.src} alt={f.alt} width={1024} height={449} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: 8 }} />
+            <figcaption style={{ fontSize: 14, marginTop: 6 }}>{f.caption}{f.link && <> <Link href={f.link[0]}>{f.link[1]}</Link></>}</figcaption>
+          </figure>
+        ))}
+      </section>
+
       <section className="container sel-faq">
         <h2>Questions people ask</h2>
         <h3>What shade is best for a narrow driveway?</h3>
@@ -158,6 +170,8 @@ export default function ShadeSelectorPage() {
         <p>Shade net lets air and some rain through and suits nurseries and sports areas. For cars and porches where you want to stay dry, PVC coated fabric is the right choice.</p>
         <h3>Ghar ke porch ke liye kaunsa shade behtar hai?</h3>
         <p>Agar deewar mazboot ho to wall mounted shade, warna 2 ya 4 poles wala porch shade. Arch ya pyramid shape ghar ke front ke sath acha lagta hai. Final faisla site survey par hota hai.</p>
+        <h3>Which parking shed design should I choose for my car?</h3>
+        <p>Choose a wall mounted shed when the wall is strong and the driveway is narrow, a cantilever shed when you want no post in front of the car, a 4-post shed for a free-standing bay, and a double-side shed for rows of cars. Our engineer confirms the design at a free site survey.</p>
       </section>
     </div>
   );
