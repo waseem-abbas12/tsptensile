@@ -475,6 +475,10 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       lead: "We are Tensile Shed & PVC Fabric: our work is turning coated PVC tensile fabric and steel into shades that last. Car parking, porches, walkways, school grounds, mosque courtyards, pools and rooftops — the fabric changes little, the design changes everything.",
       image: "/images/detail_structure.jpg",
       sections: [
+        { h2: "What is PVC tensile fabric?", paras: [
+          "PVC tensile fabric is a polyester base cloth coated on both sides with PVC, then welded at the seams and pulled tight over a steel frame. The polyester carries the load and the PVC coating makes it waterproof and UV-protected, which is why it is used for car parking, porch and walkway shades.",
+          "It is not the same as a tarpal or plain shade net: those are loose and sag, while tensile fabric is tensioned on an engineered frame so rain runs off. See PVC vs PVDF fabric and HDPE shade net below for the differences.",
+        ] },
         { h2: "What decides tensile fabric price", items: ["Fabric weight and coating: heavier PVC fabric costs more than a light grade, and a PVDF top coat adds to the price.","Roll width and metres needed: wider rolls mean fewer seams, and the cut layout decides how much fabric is wasted.","Welded seams and edge details: reinforced edges, cable pockets and keder add fabrication work.","The steel frame and foundations: span, height and wind exposure set the steel weight.","Site access and installation: crane or lifting needs and working height change the labour."] },
         { h2: "Before comparing per sq ft rates, ask", items: [
           "Does the quote include the steel frame, or only the fabric?",
@@ -505,6 +509,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Tensile fabric ki qeemat kis cheez par depend karti hai?", a: "Fabric ki weight aur coating (PVC ya PVDF), kitne meter fabric lagta hai, seams aur edges ka kaam, steel frame aur foundation, aur site par installation. Free site survey ke baad hum likhit quotation dete hain. Call: 0302 4001063." },
         { q: "Kya aap sirf fabric bhi dete hain?", a: "Hum mukammal shade banate hain: design, steel frame, fabric aur installation. Sirf fabric ya purane shade ka fabric badalne ke liye bhi call karke pooch lein: 0302 4001063." },
         { q: "Tensile fabric ka per sq ft rate kaise compare karein?", a: "Sirf rate nahi, poora scope dekhein: steel frame, foundation, fabric grade, welding aur installation shamil hain ya nahi. Is list par sawal poochein, phir do quotations ko barabar cheezon par compare karein. Call: 0302 4001063." },
+        { q: "PVC tensile fabric aur tarpal mein kya farq hai?", a: "Tarpal dheela hota hai aur dhoop barish mein jaldi kharab ho jata hai. PVC tensile fabric polyester base par dono taraf PVC coating wala fabric hai, jo steel frame par tension ke saath lagta hai, is liye paani nahi rukta aur surface seedha rehta hai. Farq samajhne ke liye PVC vs PVDF aur HDPE shade net ke pages dekhein, ya free survey ke liye 0302 4001063 par call karein." },
         { q: "Which fabric is best for car parking?", a: "PVC coated tensile fabric in a light colour: it is waterproof, reflects heat and protects paint from UV." },
       ],
       links: [["/shade-net-hdpe", "HDPE shade net vs PVC fabric"], ["/tensile-shade-cost-factors", "What changes a shade quotation"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/sail-shade", "Sail & hyper shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/school-and-mosque-shades", "School & mosque shades"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
@@ -562,6 +567,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Is your wall suitable?", paras: [
           "Solid brick or RCC walls with a sound foundation can carry a wall mounted shade. Cracked, damp or thin partition walls should not carry the load alone; for those we add a steel back-frame or one slim column at the outer edge.",
         ] },
+        { h2: "Simplest car parking shed design for a home", paras: [
+          "A wall mounted shade is one of the simplest car parking shed designs for a house: the wall carries one side, so there are fewer posts and less steel on the ground. It works only if the wall passes the check above, and the survey decides this. Not sure which design suits you? Use the shade selector.",
+        ] },
         { h2: "What you get", items: [
           "Steel brackets and arms, primed and painted against rust.",
           "Waterproof, heat proof PVC tensile fabric in your chosen colour.",
@@ -571,9 +579,10 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       ],
       faqs: [
         { q: "Wall mounted shade kis deewar par lag sakta hai?", a: "Mazboot brick ya RCC deewar par. Kamzor deewar par hum steel frame ya ek patla column laga kar load deewar se hata dete hain." },
+        { q: "What is the simplest car parking shed design for a home?", a: "For many houses it is a wall mounted shade, because the wall carries one side and fewer posts are needed, as long as the wall is sound. Wide or double-car driveways may need a cantilever or a post; the free survey decides." },
         { q: "Does a wall mounted shade need any posts?", a: "Usually none. For wide spans or weaker walls we may add one slim column at the outer edge." },
       ],
-      links: [["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
+      links: [["/shade-selector", "Which shade do I need?"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
     },
   },
   {
@@ -1215,7 +1224,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
     page: {
       eyebrow: "Arch parking shades",
       h1: "Arch Car Parking Shade",
-      lead: "An arch shade uses curved steel members so the fabric rises in a smooth bow over the cars instead of sitting flat or peaked. The curve suits modern house elevations, glass-fronted offices and plazas, and it gives the fabric a natural shape for tension and rain run-off. It can be built as a single bay, a long row or a double-side layout.",
+      lead: "An arch is one of the most popular car parking shed designs for modern homes: it uses curved steel members so the fabric rises in a smooth bow over the cars instead of sitting flat or peaked. The curve suits modern house elevations, glass-fronted offices and plazas, and it gives the fabric a natural shape for tension and rain run-off. It can be built as a single bay, a long row or a double-side layout.",
       image: "/images/luxury_car_parking.jpg",
       sections: [
         { h2: "Why people choose an arch", items: [
@@ -1234,9 +1243,10 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       ],
       faqs: [
         { q: "Arch shade flat shade se behtar kyun hai?", a: "Arch mein fabric ka curve paani ko kinaron par bhej deta hai, beech mein unchai zyada milti hai aur modern ghar ke saath dekhne mein bhi acha lagta hai." },
+        { q: "Does an arch design suit a single car porch?", a: "Yes, a single bay can use a small arch, and it looks good on modern elevations. For two cars side by side see the two car parking shade; the survey fixes the span and posts." },
         { q: "Can an arch shade cover two rows of cars?", a: "Yes. Arches can be set back to back for double-side parking; the layout is fixed after the site survey." },
       ],
-      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/car-parking-shades", "Car parking shades"]],
+      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/two-car-parking-shade", "Two car parking shade"], ["/car-parking-shades", "Car parking shades"]],
     },
   },
   {
