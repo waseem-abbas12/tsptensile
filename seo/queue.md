@@ -72,12 +72,12 @@
 [x] 2026-12-05 farmhouse parking shade islamabad park road | /farmhouse-parking-shade | many cars, open wind, guest parking
 [x] 2026-12-05 padel court shade canopy | /padel-court-shade | cover over courts, height, rain, lighting
 [x] rooftop gazebo tensile shade | /rooftop-gazebo-shade | homes, terraces, roof slab fixing checks
-[ ] plaza parking shade lahore | /plaza-parking-shade-lahore | tenants, visitor bays, double-side rows
+[x] 2026-12-12 done (sprint day 6) plaza parking shade lahore | /plaza-parking-shade-lahore | tenants, visitor bays, double-side rows
 [x] 2026-12-05 shade for sloping driveway / ramp parking | /sloping-driveway-shade | posts on a ramp, level roof vs following slope, basement ramps in DHA
 [ ] 2026-12-05 shade over solar panels or under solar roof | /solar-carport-shade | can fabric and solar share a frame; confirm service scope with owner first
 [x] 2026-12-05 how to clean tensile fabric shade | /clean-tensile-shade | smog and dust, what not to use, care before monsoon
-[ ] 2026-12-05 shade height for SUV, Hiace, Coaster | /high-vehicle-parking-shade | clear height for vans, school buses, delivery vehicles
-[ ] 2026-12-05 society approval for car shade (DHA, Bahria, CDA) | /car-shade-society-approval | what to ask the society, drawings, height and projection limits (no invented rules)
+[x] 2026-12-12 done (sprint day 6) 2026-12-05 shade height for SUV, Hiace, Coaster | /high-vehicle-parking-shade | clear height for vans, school buses, delivery vehicles
+[x] 2026-12-12 done (sprint day 6) 2026-12-05 society approval for car shade (DHA, Bahria, CDA) | /car-shade-society-approval | what to ask the society, drawings, height and projection limits (no invented rules)
 [ ] 2026-12-05 shade over front gate and boundary wall | /gate-entrance-shade | wall strength, gate swing, rain onto street
 [ ] 2026-12-05 school bus and van parking shade | /school-bus-parking-shade | long bays, morning drop-off, height
 [ ] 2026-12-05 shade for EV charging point | /ev-charging-shade | cable routing, charger placement, lighting (image project_ev_charging_canopy.jpg)
