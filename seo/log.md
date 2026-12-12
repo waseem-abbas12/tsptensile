@@ -40,3 +40,4 @@
 2026-12-12: refreshed: https://www.tsptensile.com/tensile-shade-cost-factors (before-quotation checklist, Roman Urdu FAQ, links to new plaza and approval pages)
 2026-12-12: city pages for Multan, Sialkot, Faisalabad, Peshawar indexed; Karachi updated and re-requested. Measured volumes added to seo/cities.md.
 2026-12-12: refreshed: https://www.tsptensile.com/ (home: H1 now leads with 'Tensile Shades', 'What is a tensile shade?' 2-sentence answer, PVC coated vs HDPE net section, 'Is a tensile shade waterproof?' FAQ; title unchanged). GSC 14 Nov-10 Dec: 'tensile shade' 223 impr, pos 8.4, 1 click.
+2026-12-12: refreshed: https://www.tsptensile.com/pvc-fabric-shades (pos 37: 'What is PVC tensile fabric?' 2-sentence answer + Roman Urdu tarpal FAQ; title untouched), /wall-mounted-shade-lahore (simplest car parking shed design section + FAQ), /arch-parking-shade (car parking shed design wording + single-car FAQ). Add-only, no prices.
