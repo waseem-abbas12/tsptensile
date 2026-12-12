@@ -65,3 +65,5 @@ Ready-to-paste articles are in seo/offpage/. Each is unique.
 | Foursquare | not done yet (MTE done first) |
 | UrduPoint business directory | bot check blocks automation; owner submits form by hand (Lahore + Islamabad) |
 | Bizpages, Pakistani Yellow Pages | not loading from automation browser; skipped |
+
+Run 2026-12-12 (daily off-page task): built-in browser aur Chrome dono unreachable (Waseem ka computer offline/sleep). Koi listing, pin ya article submit nahi hua; next rows wohi rahengi (lookup.pk, pakbd.com).
