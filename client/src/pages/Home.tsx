@@ -75,6 +75,7 @@ export default function Home() {
           <div key={f.q}>
             <h3>{f.q}</h3>
             <p>{f.a}</p>
+            {f.links && <p>{f.links.map(([h, t], i) => (<span key={h}>{i > 0 && " · "}<Link href={h}>{t}</Link></span>))}</p>}
           </div>
         ))}
       </section>

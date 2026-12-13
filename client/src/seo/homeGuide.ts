@@ -1,7 +1,7 @@
 // Single source for the home page guide: rendered visibly by Home.tsx and in the prerendered HTML.
 export type GuideFig = { src: string; alt: string; caption: string; link?: [string, string] };
 export type GuideSection = { h2: string; paras: string[]; links?: [string, string][]; figs?: GuideFig[] };
-export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: string }[] } = {
+export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: string; links?: [string, string][] }[] } = {
   sections: [
     {
       h2: "What is a tensile shade?",
@@ -17,6 +17,8 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
       ],
       links: [
         ["/cantilever-parking-shade", "Cantilever parking shade: no column in front of the car"],
+        ["/sail-shade", "Sail shade"],
+        ["/arch-parking-shade", "Arch parking shade"],
         ["/wall-mounted-shade-lahore", "Wall mounted shade for narrow driveways"],
         ["/car-porch-shade-lahore", "Car porch shade for homes"],
         ["/two-car-parking-shade", "Two car parking shade"],
@@ -126,6 +128,7 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
     },
   ],
   faqs: [
+    { q: "Tensile shade kya hai?", a: "Tensile shade PVC coated fabric hota hai jo steel frame par khinch kar lagaya jata hai. Isse car parking, porch aur walkway ko dhoop aur barish se cover kiya jata hai; Lahore aur Islamabad ke pages neeche link hain.", links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/tensile-shade-islamabad", "Tensile shade in Islamabad"]] },
     { q: "Is a tensile shade waterproof?", a: "Yes, when it is made from PVC coated tensile fabric on a sloped, properly tensioned frame, rain runs off instead of pooling. HDPE shade net is different: it is breathable and does not stop rain. Free site survey on 0302 4001063 (open 24 hours)." },
     { q: "Where can I get a tensile shade near me?", a: "We have a workshop on Ferozepur Road, Lahore and another in G-12/4, Islamabad, and we also work in Rawalpindi. Call or WhatsApp 0302 4001063 (open 24 hours) and our engineer will arrange a free site survey." },
     { q: "Which shade shape is best for a home car park?", a: "A cantilever shade keeps the space in front of the car free of columns, a wall mounted shade suits a narrow driveway, and a porch shade covers the car and the entrance together. The survey decides which fits your gate, wall and driveway width." },
