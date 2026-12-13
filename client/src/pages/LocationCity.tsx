@@ -482,6 +482,11 @@ export default function LocationCityPage(props?: LocationCityProps) {
                     {x.items.map((it, j) => <li key={j}>{it}</li>)}
                   </ul>
                 ) : null}
+                {x.links ? (
+                  <p style={{ fontSize: "15px", lineHeight: 1.7 }}>
+                    {x.links.map(([href, label], j) => <span key={j}>{j ? " · " : "Related: "}<Link href={href} style={{ color: "var(--accent)" }}>{label}</Link></span>)}
+                  </p>
+                ) : null}
               </div>
             ))}
           </div>
