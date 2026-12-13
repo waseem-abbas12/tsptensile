@@ -130,6 +130,7 @@ export const CITIES_DATA: Record<string, CityData> = {
       { question: "Can you fix a shade to my house wall?", answer: "Yes, if the wall is solid brick or RCC. Our engineer checks it during the survey; for weak walls we add a steel back-frame or a slim column." },
       { question: "What size car parking shed do I need in Lahore for 1, 2 or 3+ cars?", answer: "Plan roughly 2.5 to 3 metres of width and 5 to 6 metres of depth per car, plus a little overhang on the open side. One car usually fits a wall mounted or 2-post cantilever shade, two cars suit a wide cantilever or 4-post shade, and three or more cars are laid out as a double-side or multi-bay structure. Column positions are fixed at the free survey so gates and turning space stay clear." },
       { question: "Which Lahore society or area should I choose a design for: DHA, Bahria Town or Johar Town?", answer: "DHA and Bahria Town homes usually have wide frontages, so cantilever and porch designs work well; Johar Town plots are often narrower, so wall mounted shades are common. Rules on height and projection differ by society, so confirm them first. See our DHA, Bahria Town, Johar Town and Gulberg Lahore pages for area notes." },
+      { question: "Lahore mein free survey kaise hota hai?", answer: "Hamara engineer aapki site par aata hai, jagah ki measurements leta hai aur deewar ya zameen check karta hai, phir aapko likhit quotation di jati hai. Survey ke dauran design, fabric aur colour par bhi baat hoti hai; survey free hai. Booking ke liye call ya WhatsApp karein: 0302 4001063." },
     ],
   },
 
@@ -212,7 +213,7 @@ export const CITIES_DATA: Record<string, CityData> = {
     metaDescription:
       "Car parking shades, porch shades, tensile sheds and PVC fabric canopies in Rawalpindi: Bahria Town, DHA, Saddar, Chaklala and more. Free site survey, call 0302 4001063.",
     heroSub:
-      "Car parking and porch shades for Rawalpindi homes, plus shades for schools, hospitals, showrooms and plazas, served from our nearby Islamabad workshop in G-12/4.",
+      "TSP Tensile makes car parking shades for Rawalpindi, served from our Islamabad workshop in G-12/4. We offer a free site survey before any quotation. Car parking and porch shades for Rawalpindi homes, plus shades for schools, hospitals, showrooms and plazas, served from our nearby Islamabad workshop in G-12/4.",
     phone: PHONE,
     whatsapp: WA,
     address: "Served from G-12/4, Islamabad",
