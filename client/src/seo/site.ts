@@ -91,6 +91,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Size it by the number of cars", paras: [
           "Plan for the bay, not just the car. A common rule is about 2.5 to 3 m of width per car so the doors open fully, and 5 to 5.5 m of depth so the bonnet and boot stay dry. Two cars side by side, two in tandem and three in a row each suit a different frame, and the post positions should be marked on the ground before fabrication starts.",
         ] },
+        { h2: "Car parking shade for 1, 2 or 3 cars", items: [
+          "1 car: about 3 m wide x 5.5 m deep. A wall mounted frame needs no posts if the house wall is brick or RCC; otherwise a slim 2-post frame.",
+          "2 cars: about 5.5 to 6 m wide x 5.5 m deep. A 4-post frame suits an open lawn; a cantilever with posts on one side lets both doors open freely.",
+          "3 or more cars: a cantilever row with posts every 5 to 6 m along the back, or a double-side shade from a central spine for plazas and offices.",
+          "Not sure which layout fits your gate and wall? Use the shade selector, or see the two car parking shade page for column positions car by car.",
+        ] },
         { h2: "How it works", items: [
           "Free site survey and measurements.",
           "Design and written quotation.",
@@ -108,7 +114,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Is a car parking shed the same as a car parking shade?", a: "Mostly yes. People use both words for a roof over parked cars. A shed often means a sheet roof and a shade means tensile fabric; fabric stays cooler, is fully waterproof and looks lighter. We build both and help you choose at the free site survey." },
         { q: "Is car parking shade ki warranty hai?", a: "Ji, structural warranty up to 15 saal tak hai. Fabric international-grade PVC hai jo waterproof aur heat proof hai." },
       ],
-      links: [["/apartment-parking-shade", "Apartment and society parking shade"], ["/arch-parking-shade", "Arch parking shade"], ["/bus-shelter-shade", "Bus shelter and bus stop shade"], ["/factory-parking-shade", "Factory parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ...CITY_LINKS, ["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/farmhouse-parking-shade", "Farmhouse parking shade"], ["/sloping-driveway-shade", "Sloping driveway shade"], ["/rooftop-gazebo-shade", "Rooftop gazebo shade"], ["/car-parking-shades-multan", "Car parking shades in Multan"], ["/car-parking-shades-faisalabad", "Car parking shades in Faisalabad"], ["/car-parking-shades-sialkot", "Car parking shades in Sialkot"], ["/car-parking-shades-peshawar", "Car parking shades in Peshawar"], ["/car-parking-shades-karachi", "Car parking shades in Karachi"]],
+      links: [["/shade-selector", "Shade selector"], ["/apartment-parking-shade", "Apartment and society parking shade"], ["/arch-parking-shade", "Arch parking shade"], ["/bus-shelter-shade", "Bus shelter and bus stop shade"], ["/factory-parking-shade", "Factory parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ...CITY_LINKS, ["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/farmhouse-parking-shade", "Farmhouse parking shade"], ["/sloping-driveway-shade", "Sloping driveway shade"], ["/rooftop-gazebo-shade", "Rooftop gazebo shade"], ["/car-parking-shades-multan", "Car parking shades in Multan"], ["/car-parking-shades-faisalabad", "Car parking shades in Faisalabad"], ["/car-parking-shades-sialkot", "Car parking shades in Sialkot"], ["/car-parking-shades-peshawar", "Car parking shades in Peshawar"], ["/car-parking-shades-karachi", "Car parking shades in Karachi"]],
     },
   },
   {
@@ -538,6 +544,13 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "1 kanal and above: cantilever, arch or sail designs that suit a larger elevation.",
           "Gate entrance: a neat pyramid or arch shade over the gate.",
         ] },
+        { h2: "Porch width and post placement", items: [
+          "One car: plan about 3 m wide x 5.5 m deep so the doors open fully and the bonnet and boot stay covered.",
+          "Two cars side by side: about 5.5 to 6 m wide x 5.5 m deep. A cantilever or wall mounted frame keeps the middle free.",
+          "Posts go to one side or against the house wall, never in the door-swing zone or in front of the gate.",
+          "Clear height is usually 2.4 to 2.7 m at the low side so SUVs fit. The survey marks post positions on your porch before fabrication.",
+          "See car parking shades in Lahore for sizes by number of cars, and the shade selector to pick a design.",
+        ] },
         { h2: "Society rules", paras: [
           "DHA, Bahria Town and most Lahore societies allow a light porch shade inside your boundary, but height, projection and colour rules can apply. Check before installation; we can guide you.",
         ] },
@@ -679,6 +692,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       faqs: [
         { q: "What is a cantilever parking shed?", a: "It is a parking shed with posts on one side and a roof that reaches out over the cars, so there is no column in front. It suits busy parking where cars must drive in and doors must open freely." },
         { q: "Cantilever shade aur 4 pole shade mein kya farq hai?", a: "Cantilever mein column sirf peeche ek taraf hote hain aur aage sab khula rehta hai. 4 pole mein chaaron konon par column hote hain." },
+        { q: "Cantilever vs two-post: which one should I choose?", a: "A cantilever has posts on one side only, so the front stays open and doors clear any column; a two-post shade puts a post at each end of the bay. For one car plan about 3 m wide x 5.5 m deep, and for two cars about 5.5 to 6 m wide x 5.5 m deep. For rows of cars on both sides, see the double-side parking shade." },
         { q: "How far can a cantilever shade reach?", a: "It depends on the design and site; our engineer confirms the reach after the survey." },
         { q: "Can a cantilever shade cover a van or a coaster?", a: "Yes, with a taller and wider bay. Tell us the tallest vehicle and we set the height and reach at the free survey." },
       ],
