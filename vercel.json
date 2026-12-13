@@ -5,6 +5,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "tensile-architectural-site.vercel.app"
+        }
+      ],
+      "destination": "https://www.tsptensile.com/:path",
+      "permanent": true
+    },
+    {
       "source": "/locations/lahore",
       "destination": "/car-parking-shades-lahore",
       "permanent": true
