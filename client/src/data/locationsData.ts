@@ -48,7 +48,7 @@ export interface CityData {
   climateChallenge: string;
   whyChoosePoints: { title: string; desc: string }[];
   faqs: CityFaq[];
-  extraSections?: { h2: string; paras?: string[]; items?: string[] }[];
+  extraSections?: { h2: string; paras?: string[]; items?: string[]; links?: [string, string][] }[];
 }
 
 const PHONE = "0302 4001063";
@@ -311,6 +311,16 @@ export const CITIES_DATA: Record<string, CityData> = {
         ],
       },
       {
+        h2: "What to check before building a shade in Karachi",
+        items: [
+          "Distance from the sea: the closer the plot, the more the frame depends on galvanizing or a full coating system and stainless fixings.",
+          "Wind exposure: open plots and rooftops catch steady sea breezes, so ask how footings, post sections and fabric tension are sized for wind.",
+          "Humidity and standing water: check roof slope and drainage so salt water does not sit at the posts and base plates.",
+          "Society rules: if you live in a society or cantonment area, confirm with your management whether a structure needs their permission before work starts.",
+        ],
+        links: [["/car-parking-shades", "Car parking shades in Pakistan"], ["/shade-selector", "Shade selector"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
+      },
+      {
         h2: "How a Karachi project is surveyed",
         paras: [
           "We do not have an office in Karachi. Our workshops are on Ferozepur Road in Lahore and in G-12/4, Islamabad, and Karachi projects are taken on request. Start with photos and rough measurements on WhatsApp 0302 4001063; we confirm the design direction and arrange the free site survey and written quotation from there. Our quotation lists the frame steel and coating system, fixings, fabric, foundations and structural warranty up to 15 years.",
@@ -328,6 +338,8 @@ export const CITIES_DATA: Record<string, CityData> = {
       { question: "How do you stop rust near the sea?", answer: "By using galvanized steel or a proper epoxy primer and paint system, and stainless fittings in exposed spots." },
       { question: "Which parts of a shade rust first in coastal air?", answer: "Weld joints, cut edges, bolt holes and the base of the posts, where salt and water stay longest. Those get sealing and extra coating, and stainless or galvanized fixings." },
       { question: "Do you have an office in Karachi?", answer: "No. Our workshops are in Lahore (Ferozepur Road) and Islamabad (G-12/4). Karachi projects start with photos and measurements on WhatsApp 0302 4001063, followed by a free survey." },
+      { question: "Does salt air damage a tensile shade frame?", answer: "It can rust bare or thinly painted steel, mainly at welds, cut edges, bolt holes and post bases. Galvanized or multi-coat painted steel with stainless fixings is the usual protection. Call 0302 4001063 for a site visit arrangement." },
+      { question: "Karachi mein shed lagwane se pehle kya check karein?", answer: "Samandar se faasla, hawa ka zor, paani ke nikas ka dhalwan, aur society ki ijazat agar zaroori ho. 0302 4001063 par photos WhatsApp karein." },
       { question: "Karachi mein samandari hawa se shed ko kaise bachate hain?", answer: "Frame galvanized ya epoxy primer aur paint se tayyar hota hai, fittings stainless lagti hain aur fabric UV-stable hota hai. Free survey ke liye 0302 4001063 par call/WhatsApp karein." },
     ],
   },
