@@ -36,8 +36,8 @@ NAP (copy exactly):
 | 20 | Houzz free pro profile | NEEDS WASEEM: https://www.houzz.com/pro?source=header (Houzz signed out; TSP ke liye alag free pro account khud banayein (sirf free basic), Terms khud accept karein aur Chrome mein signed in rehne dein, phir Claude profile bharega) (2026-12-11) | free basic profile with project photos (no paid trial) | Claude (browser) |
 | 21 | Source of Sources / Qwoted (expert quotes) | NEEDS WASEEM: https://app.qwoted.com/users/sign_in (signed out; TSP ke liye alag free expert account khud banayein, phir Claude profile bharega) (2026-12-11) | Engr. Shaukat Rauf expert profile; answer relevant journalist requests on shade/heat/construction | Waseem login, then Claude |
 | 22 | Client & partner mentions | TODO | ask real clients (schools, plazas, societies, architects) for a project mention with link; no link swaps | Waseem login, then Claude |
-| 23 | lookup.pk (phonebook.com.pk) | TODO | free basic listing; Cloudflare check needs Waseem once | Claude (browser) |
-| 24 | pakbd.com | TODO | free Pakistan business directory | Claude (browser) |
+| 23 | lookup.pk (phonebook.com.pk) | NEEDS WASEEM: https://www.lookup.pk/ (Cloudflare 'security verification' built-in browser aur Chrome dono mein 403 par ruka; Chrome mein yeh page khol kar check khud pass karein aur tab khula chhor dein, phir Claude free listing bharega) (2026-12-13) | free basic listing; Cloudflare check needs Waseem once | Claude (browser) |
+| 24 | pakbd.com | NEEDS WASEEM: https://www.pakbd.com/signup (free listing ke liye sitebuilder.pakbd.com par email + password se account banana parta hai; khud account bana kar Chrome mein signed in rehne dein, phir Claude profile bharega. Purani 2012 site, low priority) (2026-12-13) | free Pakistan business directory | Claude (browser) |
 | 25 | directpk.com | TODO | free Pakistan directory | Claude (browser) |
 | 26 | Tuugo | TODO | free international directory with Pakistan section | Claude (browser) |
 | 27 | bizpages.org Pakistan | TODO | free company listing | Claude (browser) |
@@ -67,3 +67,5 @@ Ready-to-paste articles are in seo/offpage/. Each is unique.
 | Bizpages, Pakistani Yellow Pages | not loading from automation browser; skipped |
 
 Run 2026-12-12 (daily off-page task): built-in browser aur Chrome dono unreachable (Waseem ka computer offline/sleep). Koi listing, pin ya article submit nahi hua; next rows wohi rahengi (lookup.pk, pakbd.com).
+
+Run 2026-12-13 (daily off-page task): lookup.pk Cloudflare par ruka, pakbd.com account maangta hai (dono NEEDS WASEEM). TSP Pinterest/Quora abhi bhi alag account ka intezar.
