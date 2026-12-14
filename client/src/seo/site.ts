@@ -199,6 +199,23 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Rooftop café or restaurant: wind-rated frames with waterproof fabric so the space works in summer and in monsoon.",
           "Not sure? Our free shade selector suggests a type in four questions, and the survey confirms it.",
         ] },
+        { h2: "Wind, dust storms and hail: how a Lahore tensile shade should cope", paras: [
+          "Wind pushes a fabric roof upwards as well as sideways, so the footings, anchor bolts and tensioning fittings matter as much as the fabric. A slack panel flaps in a dust storm and wears at its edges and corners; a tight, curved panel stays steadier. Hail and rain run off a sloped, tensioned surface, although very large hail or flying objects can damage any roof.",
+        ], items: [
+          "After a storm, look for sagging, water pooling, a loose cable or bolt, a torn edge or rust at the base plate, and call us before the next rain if you see any of these.",
+          "On a rooftop, the slab and parapet are checked before anything is fixed; a thin parapet wall alone is not a safe anchor for a fabric roof.",
+          "Heat: keep the fabric high and the sides open where you can, so hot air moves out instead of collecting under the shade.",
+        ], figs: [
+          { src: "/images/project_residence_porch.jpg", alt: "Underside of a light fabric porch shade on a white curved steel frame at a house under construction", caption: "Light coloured fabric on a curved steel frame over a house porch, seen from below." },
+          { src: "/images/project_dha_street_villas.jpg", alt: "Cream and green fabric shades fixed to the front of houses above their gates on a residential street", caption: "Fabric shades fixed to house fronts above the gates on a residential street." },
+        ] },
+        { h2: "What to check in a tensile shade quotation", items: [
+          "Covered size, clear height and shape, with the post or wall fixing positions.",
+          "Fabric type (PVC or PVDF coated, or HDPE net) and colour, chosen from samples.",
+          "Steel sections, paint or primer system, footing and anchor details.",
+          "Where rain water leaves the fabric and whether a gutter or spout is included.",
+          "Warranty terms in writing, timeline, and what is not included, such as civil work or electrical lighting.",
+        ] },
         { h2: "Book a free survey", paras: [CALL] },
       ],
       faqs: [
@@ -210,8 +227,11 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Lahore mein aap ki workshop kahan hai?", a: "Ferozepur Road, Lahore. Visit se pehle 0302 4001063 par call kar lein." },
         { q: "What is a tensile shade made of?", a: "A tensile shade is PVC coated polyester fabric stretched over a steel frame and held tight with cables and fittings. The steel carries the load into concrete footings, and the fabric's tension gives the shade its shape and lets it shed rain." },
         { q: "Tensile shade kitne saal chalta hai?", a: "Sahi tension aur thori dekh bhaal ke saath fabric lambi umar tak chalta hai. Hamari structural warranty 15 saal tak hai, jis ki tafseel quotation mein likhi hoti hai." },
+        { q: "Can a tensile shade handle strong wind and hail in Lahore?", a: "It can when the frame, footings and fabric tension are designed for the site: the sloped, tight surface lets rain and hail run off. Very large hail or flying objects can damage any roof, so check the shade after a severe storm." },
+        { q: "Can a tensile shade be installed on a Lahore rooftop?", a: "Usually yes, after the engineer checks the roof slab, parapet and waterproofing. Where the roof cannot take a direct fixing, the frame layout is changed to carry the load onto suitable points." },
+        { q: "Purana tensile shade dheela ho jaye to kya karein?", a: "Fabric dheela ho ya pani ruknay lage to jaldi tension theek karwayein, warna kinaray kharab hote hain. 0302 4001063 par photo WhatsApp kar dein." },
       ],
-      links: [["/shade-selector", "Which shade do I need?"], ["/two-car-parking-shade", "Two car parking shade sizes"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-shade-cost-factors", "What changes the cost of a tensile shade"]],
+      links: [["/shade-selector", "Which shade do I need?"], ["/two-car-parking-shade", "Two car parking shade sizes"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-shade-cost-factors", "What changes the cost of a tensile shade"], ["/rooftop-restaurant-shade-lahore", "Rooftop restaurant shade in Lahore"]],
     },
   },
   {
