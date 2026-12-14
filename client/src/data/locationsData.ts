@@ -122,7 +122,19 @@ export const CITIES_DATA: Record<string, CityData> = {
       { title: "Engineer on every job", desc: "Engr. Shaukat Rauf’s team checks walls, foundations and wind before anything is fabricated." },
       { title: "Open 24 hours", desc: "Call or WhatsApp 0302 4001063 any time to book a free site survey anywhere in Lahore." },
     ],
+    extraSections: [
+      {
+        h2: "Parking sheds in Lahore: how many cars and what size",
+        paras: ["Most Lahore parking sheds are planned by the number of cars first, then by the bay size and the design that fits the plot. The final layout follows your driveway, gate and wall after the free site survey."],
+        items: [
+          "One car: a wall mounted or 2-post cantilever shade usually fits a narrow driveway.",
+          "Two cars: a wide cantilever or 4-post shade gives each car its own bay.",
+          "Plan about 2.5 to 3 metres of width and 5 to 6 metres of depth per car, plus overhang on the open side.",
+        ],
+      },
+    ],
     faqs: [
+      { question: "Parking shed ka size kaise decide hota hai?", answer: "Pehle gaariyon ki tadaad aur har gaari ki bay ki chaurai dekhi jati hai, phir design (wall mounted, 4 pole ya cantilever) aur plot ki jagah. Aam taur par har gaari ke liye 2.5 se 3 meter chaurai aur 5 se 6 meter gehraai rakhi jati hai. Final size free site survey ke baad tay hota hai." },
       { question: "Lahore mein car parking shade ki qeemat kaise tay hoti hai?", answer: "Qeemat gaariyon ki tadaad, shade ke size, design (wall mounted, 4 pole ya cantilever), fabric aur foundation par depend karti hai. Hum free site survey ke baad likhit quotation dete hain. Call ya WhatsApp: 0302 4001063." },
       { question: "Do you install car parking shades in DHA and Bahria Town Lahore?", answer: "Yes. We work across DHA, Bahria Town, Gulberg, Johar Town, Model Town, Valencia and the rest of Lahore. Check your society’s rules on height and projection before work starts; we can guide you." },
       { question: "Kya ye shade barish mein leak karta hai?", answer: "Nahi. Coated PVC fabric poori tarah waterproof hai aur design mein slope rakha jata hai taake paani beh jaye aur kahin jama na ho." },
