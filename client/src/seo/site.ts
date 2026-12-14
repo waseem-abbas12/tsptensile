@@ -85,6 +85,20 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Steel frame and foundations", paras: [
           "Frames are made in our own workshop and primed and painted against rust. Every post sits on a concrete footing with anchor bolts sized for the height and wind at your site.",
         ] },
+        { h2: "Wind, rain and hail: how a parking shade is designed for them", items: [
+          "Wind: the frame, post size and footing are chosen for the height of the shade and how open the site is, not copied from another job.",
+          "Rain: the fabric is pulled into a curved, tensioned shape so water runs off to the low edge instead of pooling in the middle.",
+          "Hail: tensioned PVC fabric flexes under impact instead of cracking like a rigid sheet; a lighter fabric on a short span is checked at the survey.",
+          "Heat: light-coloured fabric reflects most of the sun, so the car and the air under the shade stay cooler than under a sheet roof.",
+        ] },
+        { h2: "What decides the cost of a car parking shade", items: [
+          "Number of cars and the covered area.",
+          "Design: wall mounted, cantilever, 4-pole or double-side.",
+          "Fabric type and colour.",
+          "Steel size, height and footing depth for your site.",
+          "Access for the crew and the finishing you want.",
+          "We give a written quotation after the free site survey, so you compare like with like.",
+        ] },
         { h2: "Car parking shed or car parking shade?", paras: [
           "Buyers search for both, and they usually mean the same thing: a roof over parked cars. In practice a ‘shed’ is often a steel sheet roof, while a ‘shade’ is tensile fabric. A sheet roof gets hot in the sun and radiates that heat onto the car; light-coloured PVC fabric reflects most of the sun, lets soft light through and needs a lighter frame. If you want a hard sheet roof, for example for a workshop or storage, we build those too, but for parking most customers choose fabric.",
         ] },
