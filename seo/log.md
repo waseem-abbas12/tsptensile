@@ -54,3 +54,4 @@
 2026-12-14: new: https://www.tsptensile.com/ev-charging-shade (charger position, cable routing, night lighting, electrician scope; Roman Urdu FAQ; no prices)
 2026-12-14: refreshed: https://www.tsptensile.com/car-parking-shades-lahore (H2 'Parking sheds in Lahore: how many cars and what size' + FAQ 'Parking shed ka size kaise decide hota hai?'; lead and title unchanged)
 2026-12-14: refreshed: https://www.tsptensile.com/car-parking-shades (section 'SUVs, vans and delivery vehicles' + Roman Urdu society-rules FAQ + links to high-vehicle and society-approval pages; lead, title, H1 unchanged)
+2026-12-13 https://www.tsptensile.com/car-parking-shades (added wind/rain/hail design + cost factors sections)
