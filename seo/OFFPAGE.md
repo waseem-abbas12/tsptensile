@@ -38,14 +38,19 @@ NAP (copy exactly):
 | 22 | Client & partner mentions | TODO | ask real clients (schools, plazas, societies, architects) for a project mention with link; no link swaps | Waseem login, then Claude |
 | 23 | lookup.pk (phonebook.com.pk) | NEEDS WASEEM: https://www.lookup.pk/ (Cloudflare 'security verification' built-in browser aur Chrome dono mein 403 par ruka; Chrome mein yeh page khol kar check khud pass karein aur tab khula chhor dein, phir Claude free listing bharega) (2026-12-13) | free basic listing; Cloudflare check needs Waseem once | Claude (browser) |
 | 24 | pakbd.com | NEEDS WASEEM: https://www.pakbd.com/signup (free listing ke liye sitebuilder.pakbd.com par email + password se account banana parta hai; khud account bana kar Chrome mein signed in rehne dein, phir Claude profile bharega. Purani 2012 site, low priority) (2026-12-13) | free Pakistan business directory | Claude (browser) |
-| 25 | directpk.com | TODO | free Pakistan directory | Claude (browser) |
-| 26 | Tuugo | TODO | free international directory with Pakistan section | Claude (browser) |
+| 25 | directpk.com | SKIP (directpk.com sirf blank IIS server page dikhata hai, directory band; 2026-12-14) | free Pakistan directory | Claude (browser) |
+| 26 | Tuugo | SKIP (tuugo.pk ab gambling/APK site hai aur tuugo.com load nahi hua; wahan listing nahi; 2026-12-14) | free international directory with Pakistan section | Claude (browser) |
 | 27 | bizpages.org Pakistan | TODO | free company listing | Claude (browser) |
-| 28 | ExportHub (exporthub.com) | TODO | free supplier profile only (Pakistan B2B), no paid plan; added 2026-12-07 | Claude (browser) |
+| 28 | ExportHub (exporthub.com) | NEEDS WASEEM: https://www.exporthub.com/signup.html (signed out; TSP ke liye alag free seller account khud banayein (paid plan nahi), Terms khud accept karein, phir Claude free supplier profile bharega) (2026-12-14) | free supplier profile only (Pakistan B2B), no paid plan; added 2026-12-07 | Claude (browser) |
 | 29 | TradeWheel (tradewheel.com) | TODO | free basic seller profile only, skip premium; added 2026-12-07 | Claude (browser) |
 | 30 | Architizer firm profile | TODO | free firm/brand profile + real project photos; added 2026-12-07 | Claude (browser) |
 | 31 | OpenStreetMap POI | TODO | add Ferozepur Road office POI with website + phone; needs OSM account; added 2026-12-07 | Claude (browser) |
 | 32 | Trustpilot business profile | TODO | free business account; only invite real clients, never write reviews; added 2026-12-07 | Claude (browser) |
+| 33 | GoAfrica Pakistan directory (goafricaonline.com/pk) | TODO | free company listing; real directory with Pakistan sections (construction category); added 2026-12-14 | Claude (browser) |
+| 34 | ProTenders contractor/supplier profile (protenders.com) | TODO | free construction supplier/contractor profile; skip paid plan; added 2026-12-14 | Claude (browser) |
+| 35 | ensun.io B2B supplier search | TODO | free company profile/claim for tensile structure supplier; added 2026-12-14 | Claude (browser) |
+| 36 | Waze Map Editor place | TODO | add Ferozepur Road office as a place (Google-owned map data); needs Waze/Google sign-in; added 2026-12-14 | Claude (browser) |
+| 37 | D&B D-U-N-S number (dnb.com) | TODO | free D-U-N-S request (feeds many B2B directories); skip paid services; added 2026-12-14 | Claude (browser) |
 
 ## B. Own-profile publishing ("parasite" pages)
 Ready-to-paste articles are in seo/offpage/. Each is unique.
@@ -69,3 +74,5 @@ Ready-to-paste articles are in seo/offpage/. Each is unique.
 Run 2026-12-12 (daily off-page task): built-in browser aur Chrome dono unreachable (Waseem ka computer offline/sleep). Koi listing, pin ya article submit nahi hua; next rows wohi rahengi (lookup.pk, pakbd.com).
 
 Run 2026-12-13 (daily off-page task): lookup.pk Cloudflare par ruka, pakbd.com account maangta hai (dono NEEDS WASEEM). TSP Pinterest/Quora abhi bhi alag account ka intezar.
+
+Run 2026-12-14 (daily off-page task): directpk band, tuugo.pk ab gambling site (dono SKIP); ExportHub account maangta hai (NEEDS WASEEM). TSP Pinterest/Quora abhi bhi alag account ka intezar. Weekly research: 5 new TODO rows (33-37).
