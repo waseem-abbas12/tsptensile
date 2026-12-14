@@ -389,6 +389,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Link href="/tensile-shade-rawalpindi">Tensile Shade Rawalpindi</Link>
             <Link href="/car-porch-shade-rawalpindi">Car Porch Shade Rawalpindi</Link>
             <Link href="/car-parking-shades-karachi">Karachi (on request)</Link>
+            <Link href="/car-parking-shades-multan">Car Parking Shades Multan</Link>
+            <Link href="/car-parking-shades-faisalabad">Car Parking Shades Faisalabad</Link>
+            <Link href="/car-parking-shades-sialkot">Car Parking Shades Sialkot</Link>
+            <Link href="/car-parking-shades-peshawar">Car Parking Shades Peshawar</Link>
             <Link href="/locations" style={{ color: "var(--accent)", fontWeight: 600 }}>All Cities & Site Survey ↗</Link>
           </div>
           <div>

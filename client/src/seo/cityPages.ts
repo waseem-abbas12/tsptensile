@@ -50,6 +50,12 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
         { h2: "Care in a dusty climate", paras: [
           "Rinse the fabric with clean water and a soft brush after dust storms or before the rains. Avoid harsh solvents or stiff scrubbing. Our cleaning guide covers what to use and what to skip.",
         ] },
+        { h2: "What to check before building a shade in Multan", items: [
+          "Sun direction through the day: the west side takes the hottest afternoon sun, so note where the car actually sits at 3 to 5 pm before choosing the roof position.",
+          "Fabric colour: ask to see a light and a mid-tone sample outdoors at noon, not under shop lights.",
+          "Airflow: leave the roof high with open sides or a gap at the top so hot air can leave, rather than trapping it over the car.",
+          "Frame finish: in strong sun, a light-coloured frame is more comfortable to touch than dark steel.",
+        ] },
       ],
       faqs: [
         { q: "What is the right car parking shade for Multan heat?", a: "A light-coloured, tensioned PVC tensile fabric on a steel frame, set high enough for airflow. It reflects more sun than a sheet roof and stays cooler underneath. Call 0302 4001063 for a free survey." },
@@ -57,8 +63,10 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
         { q: "Which fabric colour is better in strong sun?", a: "Lighter colours reflect more sun and show less dust. Darker colours look bolder but take in more heat, so we suggest them mainly for short walkways." },
         { q: "How do I get a quotation for a Multan driveway?", a: "Send photos, the approximate width and depth and the number of cars to 0302 4001063 on WhatsApp. After a free survey you receive a written quotation." },
         { q: "Multan mein car parking shade ke liye kaunsa rang theek rehta hai?", a: "Garmi mein halka rang (cream, white ya light grey) dhoop zyada wapas karta hai aur dhool kam nazar aati hai. Survey par hum rang ka sample dikha kar tay karte hain. Call/WhatsApp 0302 4001063." },
+        { q: "Does a tensile shade help against Multan summer heat?", a: "It cuts direct sun on the car and driveway, and light-coloured fabric reflects more of it than a sheet roof, which soaks up heat and radiates it down. It will not air-condition the space, so height and open sides still matter. Call 0302 4001063 for a site visit arrangement." },
+        { q: "Multan ki garmi mein shade ki height aur khulay side kitne zaroori hain?", a: "Garmi mein hawa ka guzar bohat zaroori hai. Roof unchi aur sides khuli hon to garam hawa upar se nikal jati hai aur neeche thanda rehta hai. Free survey ke liye 0302 4001063 par call ya WhatsApp karein." },
       ],
-      links: [["/shade-fabric-colours", "Choosing a shade fabric colour"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/clean-tensile-shade", "How to clean a tensile shade"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/contact", "Free site survey"]],
+      links: [["/car-parking-shades", "Car parking shades in Pakistan"], ["/shade-selector", "Shade selector"], ["/shade-fabric-colours", "Choosing a shade fabric colour"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/clean-tensile-shade", "How to clean a tensile shade"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/contact", "Free site survey"]],
     },
   },
   {
@@ -110,6 +118,12 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
         { h2: "Related options", paras: [
           "For long staff rows read our factory parking shade guide, and for motorcycle bays see the motorcycle parking page. A cantilever design is often the neatest option when the boundary wall is nearby.",
         ] },
+        { h2: "What to check before building a shade in Sialkot", items: [
+          "Who parks there: staff cars, motorcycles, visitor cars and delivery vans need different bay widths and entry routes.",
+          "Phasing: if the unit is still growing, ask for a design that can be built in stages and extended later.",
+          "Clearances: check gate height, delivery truck paths and any overhead lines before fixing roof height.",
+          "Drainage: decide where roof water runs, so it does not collect at the posts or enter the factory yard.",
+        ] },
       ],
       faqs: [
         { q: "Can you build staff parking shades for a factory in Sialkot?", a: "Yes. We plan long cantilever or double-side rows for cars and motorcycles after a free survey, with posts out of the driving line. Call 0302 4001063." },
@@ -117,8 +131,10 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
         { q: "What should I send first for a Sialkot quotation?", a: "Photos of the area, a rough sketch or plan with width and length, and the number of vehicles, on WhatsApp 0302 4001063. We then arrange the free site survey." },
         { q: "Can a shade be built in phases for an export unit?", a: "Yes. We can design the full row and build it in stages, so the first section serves staff now and the rest follows later." },
         { q: "Sialkot mein factory ki parking shed kitne din mein lagti hai?", a: "Muddat size, design aur site access par depend karti hai. Survey ke baad hum likhit quotation mein schedule bata dete hain. Call/WhatsApp 0302 4001063." },
+        { q: "Can a shade be designed so the factory yard stays open for trucks?", a: "Yes. A cantilever or wide-span design keeps posts to one side or in a short line, so trucks and vans can pass. We confirm the truck path and gate height at the site visit. Call 0302 4001063 for a site visit arrangement." },
+        { q: "Sialkot mein factory ya ghar ki parking shed ke liye pehle kya check karein?", a: "Gaariyon ki tadaad, gate ki unchai, truck ka raasta aur barish ke paani ka nikas. Ye cheezein pehle tay hon to design asaan ho jata hai. 0302 4001063 par photos WhatsApp karein." },
       ],
-      links: [["/factory-parking-shade", "Factory parking shade"], ["/motorcycle-parking-shade", "Motorcycle parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/contact", "Free site survey"]],
+      links: [["/car-parking-shades", "Car parking shades in Pakistan"], ["/shade-selector", "Shade selector"], ["/car-parking-shades-faisalabad", "Car parking shades in Faisalabad"], ["/factory-parking-shade", "Factory parking shade"], ["/motorcycle-parking-shade", "Motorcycle parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/contact", "Free site survey"]],
     },
   },
   {
@@ -173,6 +189,12 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
           "Installation timing around operations.",
           "Structural warranty up to 15 years, in writing.",
         ] },
+        { h2: "What to check before building a shade in Faisalabad", items: [
+          "Loading and truck routes: keep roof lines and posts clear of the lanes trucks use, and check turning space.",
+          "Span: wide bays mean fewer posts in the yard; ask what span the frame is designed for and where the posts land.",
+          "Lint and dust: choose a smooth coated fabric and a slope that lets rain wash the roof, and plan cleaning access.",
+          "Working hours: agree installation timing so it does not stop shifts or deliveries.",
+        ] },
       ],
       faqs: [
         { q: "Can you shade staff parking at a textile mill in Faisalabad?", a: "Yes. We plan wide-span rows that leave truck and loading routes clear, after a free survey. Call 0302 4001063." },
@@ -180,8 +202,10 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
         { q: "Can one frame cover two rows of cars?", a: "Yes. A double-side shade serves two rows from one line of posts, which suits offices, plazas and factory yards." },
         { q: "What should I send for a Faisalabad quotation?", a: "Photos, a rough plan, vehicle count and any loading routes, on WhatsApp 0302 4001063. We then book the free site survey." },
         { q: "Faisalabad mein mill ki parking ke liye shed kaise banta hai?", a: "Hum pehle truck aur loading ka raasta dekhte hain, phir kam posts wala wide-span frame design karte hain. Free survey ke liye 0302 4001063 par call/WhatsApp karein." },
+        { q: "Can a shade cover staff parking inside a textile or industrial compound?", a: "Yes. We plan wide-span or double-side rows that leave truck and loading lanes clear, after a survey of the yard. Call 0302 4001063 for a site visit arrangement." },
+        { q: "Faisalabad mein factory parking shade lagwane se pehle kya dekhna chahiye?", a: "Truck aur loading ka raasta, post kahan lagenge, dhool aur rui ke liye safai ka tareeqa, aur kaam ka waqt jo shift ko disturb na kare. Details ke liye 0302 4001063 par WhatsApp karein." },
       ],
-      links: [["/factory-parking-shade", "Factory parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/industrial-shed-lahore", "Industrial sheds"], ["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/contact", "Free site survey"]],
+      links: [["/car-parking-shades", "Car parking shades in Pakistan"], ["/car-parking-shades-sialkot", "Car parking shades in Sialkot"], ["/factory-parking-shade", "Factory parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/industrial-shed-lahore", "Industrial sheds"], ["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/contact", "Free site survey"]],
     },
   },
   {
@@ -237,6 +261,12 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
           "Fabric type and colour sample.",
           "Structural warranty up to 15 years, in writing.",
         ] },
+        { h2: "What to check before building a shade in Peshawar", items: [
+          "Hail and rain: a sloped, tight roof sheds hail and water; ask where the slope runs and where water is released.",
+          "Wind: check that footings and anchor bolts are sized for the exposure of your plot, not just the car count.",
+          "Dust: a smooth coated fabric washes clean more easily after dusty spells.",
+          "Neighbours and street: confirm boundaries and where runoff goes, so the roof does not drain onto a neighbour or the road.",
+        ] },
       ],
       faqs: [
         { q: "Will a tensile shade stand up to hail in Peshawar?", a: "A sloped, tightly tensioned PVC roof lets hail bounce and slide off. Loose or flat fabric is what gets damaged. We confirm slope and footings at the survey." },
@@ -244,8 +274,10 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
         { q: "How do you handle strong wind?", a: "We size footings and anchor bolts for wind, keep the fabric tight and use fewer, stronger posts on open plots." },
         { q: "What do you need for a quotation?", a: "Photos, the approximate width and depth and the number of cars on WhatsApp 0302 4001063. After the free survey you get a written quotation." },
         { q: "Peshawar mein ole aur barish ke liye shed kaisa hona chahiye?", a: "Fabric tight ho, munasib dhalwan ho aur paani ke liye drain ya gutter ho. Footings hawa ke hisaab se bante hain. Free survey ke liye 0302 4001063 par call/WhatsApp karein." },
+        { q: "Is a tensile shade suitable where hail and heavy rain are possible?", a: "A tight, sloped PVC roof on a properly anchored steel frame is designed to shed rain and let hail bounce off, but a loose fabric or weak footing is the usual weak point. We check slope, tension and footings at the survey. Call 0302 4001063 for a site visit arrangement." },
+        { q: "Peshawar mein garmi, dhool aur barish ke liye shade mein kya khayal rakhein?", a: "Garmi ke liye halka rang, dhool ke liye smooth fabric, aur barish/ole ke liye munasib dhalwan aur mazboot footings. 0302 4001063 par photos bhej kar free survey tay karein." },
       ],
-      links: [["/hail-proof-shade-islamabad", "Hail-proof shades"], ["/monsoon-waterproof-shade", "Monsoon and waterproof shades"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/clean-tensile-shade", "How to clean a tensile shade"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/contact", "Free site survey"]],
+      links: [["/car-parking-shades", "Car parking shades in Pakistan"], ["/shade-selector", "Shade selector"], ["/hail-proof-shade-islamabad", "Hail-proof shades"], ["/monsoon-waterproof-shade", "Monsoon and waterproof shades"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/clean-tensile-shade", "How to clean a tensile shade"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/contact", "Free site survey"]],
     },
   },
 ];

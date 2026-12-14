@@ -48,7 +48,7 @@ export interface CityData {
   climateChallenge: string;
   whyChoosePoints: { title: string; desc: string }[];
   faqs: CityFaq[];
-  extraSections?: { h2: string; paras?: string[]; items?: string[] }[];
+  extraSections?: { h2: string; paras?: string[]; items?: string[]; links?: [string, string][] }[];
 }
 
 const PHONE = "0302 4001063";
@@ -122,7 +122,19 @@ export const CITIES_DATA: Record<string, CityData> = {
       { title: "Engineer on every job", desc: "Engr. Shaukat Rauf’s team checks walls, foundations and wind before anything is fabricated." },
       { title: "Open 24 hours", desc: "Call or WhatsApp 0302 4001063 any time to book a free site survey anywhere in Lahore." },
     ],
+    extraSections: [
+      {
+        h2: "Parking sheds in Lahore: how many cars and what size",
+        paras: ["Most Lahore parking sheds are planned by the number of cars first, then by the bay size and the design that fits the plot. The final layout follows your driveway, gate and wall after the free site survey."],
+        items: [
+          "One car: a wall mounted or 2-post cantilever shade usually fits a narrow driveway.",
+          "Two cars: a wide cantilever or 4-post shade gives each car its own bay.",
+          "Plan about 2.5 to 3 metres of width and 5 to 6 metres of depth per car, plus overhang on the open side.",
+        ],
+      },
+    ],
     faqs: [
+      { question: "Parking shed ka size kaise decide hota hai?", answer: "Pehle gaariyon ki tadaad aur har gaari ki bay ki chaurai dekhi jati hai, phir design (wall mounted, 4 pole ya cantilever) aur plot ki jagah. Aam taur par har gaari ke liye 2.5 se 3 meter chaurai aur 5 se 6 meter gehraai rakhi jati hai. Final size free site survey ke baad tay hota hai." },
       { question: "Lahore mein car parking shade ki qeemat kaise tay hoti hai?", answer: "Qeemat gaariyon ki tadaad, shade ke size, design (wall mounted, 4 pole ya cantilever), fabric aur foundation par depend karti hai. Hum free site survey ke baad likhit quotation dete hain. Call ya WhatsApp: 0302 4001063." },
       { question: "Do you install car parking shades in DHA and Bahria Town Lahore?", answer: "Yes. We work across DHA, Bahria Town, Gulberg, Johar Town, Model Town, Valencia and the rest of Lahore. Check your society’s rules on height and projection before work starts; we can guide you." },
       { question: "Kya ye shade barish mein leak karta hai?", answer: "Nahi. Coated PVC fabric poori tarah waterproof hai aur design mein slope rakha jata hai taake paani beh jaye aur kahin jama na ho." },
@@ -311,6 +323,16 @@ export const CITIES_DATA: Record<string, CityData> = {
         ],
       },
       {
+        h2: "What to check before building a shade in Karachi",
+        items: [
+          "Distance from the sea: the closer the plot, the more the frame depends on galvanizing or a full coating system and stainless fixings.",
+          "Wind exposure: open plots and rooftops catch steady sea breezes, so ask how footings, post sections and fabric tension are sized for wind.",
+          "Humidity and standing water: check roof slope and drainage so salt water does not sit at the posts and base plates.",
+          "Society rules: if you live in a society or cantonment area, confirm with your management whether a structure needs their permission before work starts.",
+        ],
+        links: [["/car-parking-shades", "Car parking shades in Pakistan"], ["/shade-selector", "Shade selector"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
+      },
+      {
         h2: "How a Karachi project is surveyed",
         paras: [
           "We do not have an office in Karachi. Our workshops are on Ferozepur Road in Lahore and in G-12/4, Islamabad, and Karachi projects are taken on request. Start with photos and rough measurements on WhatsApp 0302 4001063; we confirm the design direction and arrange the free site survey and written quotation from there. Our quotation lists the frame steel and coating system, fixings, fabric, foundations and structural warranty up to 15 years.",
@@ -328,6 +350,8 @@ export const CITIES_DATA: Record<string, CityData> = {
       { question: "How do you stop rust near the sea?", answer: "By using galvanized steel or a proper epoxy primer and paint system, and stainless fittings in exposed spots." },
       { question: "Which parts of a shade rust first in coastal air?", answer: "Weld joints, cut edges, bolt holes and the base of the posts, where salt and water stay longest. Those get sealing and extra coating, and stainless or galvanized fixings." },
       { question: "Do you have an office in Karachi?", answer: "No. Our workshops are in Lahore (Ferozepur Road) and Islamabad (G-12/4). Karachi projects start with photos and measurements on WhatsApp 0302 4001063, followed by a free survey." },
+      { question: "Does salt air damage a tensile shade frame?", answer: "It can rust bare or thinly painted steel, mainly at welds, cut edges, bolt holes and post bases. Galvanized or multi-coat painted steel with stainless fixings is the usual protection. Call 0302 4001063 for a site visit arrangement." },
+      { question: "Karachi mein shed lagwane se pehle kya check karein?", answer: "Samandar se faasla, hawa ka zor, paani ke nikas ka dhalwan, aur society ki ijazat agar zaroori ho. 0302 4001063 par photos WhatsApp karein." },
       { question: "Karachi mein samandari hawa se shed ko kaise bachate hain?", answer: "Frame galvanized ya epoxy primer aur paint se tayyar hota hai, fittings stainless lagti hain aur fabric UV-stable hota hai. Free survey ke liye 0302 4001063 par call/WhatsApp karein." },
     ],
   },
