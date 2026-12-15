@@ -204,6 +204,17 @@ export const CITIES_DATA: Record<string, CityData> = {
         ],
       },
       {
+        h2: "Types of car parking sheds we build in Islamabad",
+        paras: ["Choose the type by the space you have. The free survey confirms which one suits your wall, lawn or plaza."],
+        items: [
+          "Cantilever: one row of posts at the side, so the bay in front of the car stays open.",
+          "Wall mounted: fixed to a strong house wall, no posts on the driveway.",
+          "4-post: a free standing frame for open lawns and long driveways.",
+          "Double-side: a central spine with bays on both sides, for plazas, offices and apartment parking.",
+        ],
+        links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"]],
+      },
+      {
         h2: "What changes for a parking shed in Islamabad",
         items: [
           "Wind: open plots in DHA, Bahria Town, Gulberg Greens and Park Road catch Margalla gusts, so footings and anchor bolts are sized for wind, not just the fabric weight.",

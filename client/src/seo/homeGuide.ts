@@ -128,6 +128,7 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
     },
   ],
   faqs: [
+    { q: "Tensile shade aur car parking shade mein kya farq hai?", a: "Tensile shade ek PVC coated fabric wali chhat hai jo steel frame par khinch kar lagayi jati hai. Car parking shade isi tarah ki chhat hai jo khaas tor par gaari ke liye banayi jati hai, jiski height, posts aur shape gaari aur jagah ke hisaab se survey mein tay hote hain. Call: 0302 4001063." },
     { q: "Tensile shade kya hai?", a: "Tensile shade PVC coated fabric hota hai jo steel frame par khinch kar lagaya jata hai. Isse car parking, porch aur walkway ko dhoop aur barish se cover kiya jata hai; Lahore aur Islamabad ke pages neeche link hain.", links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/tensile-shade-islamabad", "Tensile shade in Islamabad"]] },
     { q: "Is a tensile shade waterproof?", a: "Yes, when it is made from PVC coated tensile fabric on a sloped, properly tensioned frame, rain runs off instead of pooling. HDPE shade net is different: it is breathable and does not stop rain. Free site survey on 0302 4001063 (open 24 hours)." },
     { q: "Where can I get a tensile shade near me?", a: "We have a workshop on Ferozepur Road, Lahore and another in G-12/4, Islamabad, and we also work in Rawalpindi. Call or WhatsApp 0302 4001063 (open 24 hours) and our engineer will arrange a free site survey." },

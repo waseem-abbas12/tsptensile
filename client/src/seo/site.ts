@@ -2401,6 +2401,130 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       links: [["/shade-selector", "Shade selector"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-parking-shades", "Car parking shades"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
     },
   },
+  {
+    path: "/illuminated-tensile-shade",
+    title: "Illuminated Tensile Shade with Night Lighting | TSP Tensile",
+    description: "Tensile shade with night lighting: where the lights go, how cables run through the frame, and what to plan before fabrication. Free survey, call 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Night lighting for tensile shades",
+      h1: "Illuminated Tensile Shades for Night Use",
+      lead: "A tensile shade can be lit at night so a driveway, entrance or seating area stays safe and usable after dark. Fixtures are placed in the frame or below the fabric, and the cable is routed inside the steel so the wiring stays neat and protected. The exact position of each light depends on the space, so we plan it on a free site survey before any steel is cut.",
+      image: "/images/project_night_illuminated_canopy.jpg",
+      sections: [
+        { h2: "How the lights are placed", items: [
+          "Downlights under the fabric light the parking bay or seating area.",
+          "Fixtures are set on the beams so the light falls on the ground, not into the eyes of drivers or guests.",
+          "Spacing is planned from the width and height of the shade, not from a fixed count.",
+        ] },
+        { h2: "Cable routing inside the frame", paras: [
+          "The supply cable runs through conduit inside the posts and along the beam. An accessible junction box sits at each joint, so a fault can be found and fixed without cutting the fabric.",
+        ] },
+        { h2: "Fabric colour and light", paras: [
+          "Light coloured fabric lets more light through and spreads it more evenly, while darker fabric blocks more of it. We discuss this balance during the survey, because the fabric colour also affects the heat under the shade.",
+        ] },
+        { h2: "Electrical work and safety", items: [
+          "A licensed electrician makes the connection to your supply and checks earthing and the isolator.",
+          "Outdoor rated fittings and cable are used for an open shade.",
+          "The cable is kept away from places where people lean on or hold the frame.",
+        ] },
+        { h2: "Where night lighting is used", items: [
+          "Parking bays, house entrances and guest seating.",
+          "Switching from a wall switch or a timer, set up by your electrician.",
+        ] },
+        { h2: "Book a free site survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "Can a tensile shade have lights built into it?", a: "Yes. Lights are planned into the frame during the design, and the cable is routed inside the steel. Your electrician makes the final connection to the supply after the shade is installed." },
+        { q: "Tensile shade par light kaise lagti hai?", a: "Light fixtures frame ke beams par lagaye jate hain aur cable steel ke andar chalta hai, taake wiring bahar se nazar na aaye. Light ki jagah aur tadad survey mein tay hoti hai, aur connection licensed electrician karta hai. Call ya WhatsApp: 0302 4001063." },
+        { q: "Will the fabric block the light at night?", a: "Some light passes through light coloured fabric, while darker fabric blocks more of it. The fixture position and the fabric colour are chosen together on the survey, so the area gets enough light without glare." },
+      ],
+      links: [["/cantilever-parking-shade", "Cantilever parking shade"], ["/ev-charging-shade", "EV charging shade"], ["/tensile-shade-lahore", "Tensile shade Lahore"], ["/shade-selector", "Shade selector"]],
+    },
+  },
+  {
+    path: "/shade-installation-time",
+    title: "How Long a Tensile Shade Installation Takes | TSP Tensile",
+    description: "How a tensile or car parking shade is installed: survey, fabrication, foundations, tensioning and what can delay the job. Free survey, call 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Installation timeline",
+      image: "/images/project_villa_driveway.jpg",
+      h1: "How Long a Tensile Shade Installation Takes",
+      lead: "The installation time depends on the size of the shade, how much site preparation the foundations need, and how quickly any approvals are completed. Most of the time goes into the workshop and the foundations rather than the fixing itself, so the schedule is set at the free site survey. The written quotation lists each step and what it needs from you.",
+      sections: [
+        { h2: "Steps from survey to handover", items: [
+          "Free site survey: measurements, a check of the wall or ground, and notes on sun and drainage.",
+          "Design and written quotation, with the shape, fabric and frame confirmed.",
+          "Approvals where the society or housing scheme requires them.",
+          "Workshop fabrication of the steel frame and cutting of the fabric.",
+          "Foundation work and site preparation.",
+          "Erection, fabric fitting and tensioning, then a handover check.",
+        ] },
+        { h2: "What can delay a job", items: [
+          "Society or CDA approval waiting for drawings or a signature.",
+          "Foundations that need time to cure before the steel is loaded.",
+          "Site access problems, such as a blocked gate or no space to stage materials.",
+          "Wind or rain that stops the fabric being fitted safely.",
+          "Design changes made after the quotation is approved.",
+        ] },
+        { h2: "What you need to arrange", items: [
+          "A clear route for the steel and a place to stage the materials.",
+          "Your own electrician for the supply connection, if lights are wanted.",
+        ] },
+        { h2: "Why we do not quote a fixed day count here", paras: [
+          "Every site is different, so a number of days written on a general page would be a guess. The written quotation gives the timeline for your specific project after the survey.",
+        ] },
+        { h2: "Book a free site survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "How many days does a tensile shade installation take?", a: "It depends on the size, the foundations and any approvals. The written quotation gives a timeline for your project after the free site survey, rather than a general number." },
+        { q: "Shade lagne mein kitna time lagta hai?", a: "Time project ke size, foundation ki zaroorat aur society ki approval par depend karta hai. Survey ke baad likhit quotation mein har step ka timeline diya jata hai. Call: 0302 4001063." },
+        { q: "What is the biggest cause of delay?", a: "Usually the approvals and the foundation work, because both must be finished before the steel can be fixed. Clear drawings and a site ready for work keep the job moving." },
+      ],
+      links: [["/roof-slab-shade-fixing", "Roof slab shade fixing"], ["/car-shade-society-approval", "Car shade society approval"], ["/process", "Our process"], ["/contact", "Contact us"]],
+    },
+  },
+  {
+    path: "/roof-slab-shade-fixing",
+    title: "Shade Fixing on a Roof Slab or Terrace | TSP Tensile",
+    description: "Fixing a tensile shade to a terrace or roof slab: checking the slab, sealing around bolts, parapet fixing and drainage. Free survey, call 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Roof and terrace fixing",
+      image: "/images/project_residence_porch.jpg",
+      h1: "Fixing a Tensile Shade on a Roof Slab or Terrace",
+      lead: "A shade on a roof slab or terrace is fixed to the structure, so the slab must be checked before any drilling. We look at the slab, the waterproofing and the parapet on the survey, then choose a fixing method that does not break the membrane or leave a leak path. Most terrace problems come from fixings placed without checking what lies underneath.",
+      sections: [
+        { h2: "Check the slab first", items: [
+          "Slab condition: cracks, damp patches or old repairs.",
+          "Beam and reinforcement positions, found before any hole is drilled.",
+          "The load the shade puts on the slab, including wind uplift.",
+        ] },
+        { h2: "Waterproofing around the bolts", paras: [
+          "Every bolt that passes through the membrane is a possible leak. The fixing is planned so the waterproofing is lifted, sealed and reinstated around each base plate, and the seal is checked before the shade is loaded.",
+        ] },
+        { h2: "Parapet and edge fixing", items: [
+          "Fix to the parapet only where it is strong enough to take the load.",
+          "Keep the fabric clear of the parapet top so water can drain.",
+          "Check the parapet height against the edge of the shade.",
+        ] },
+        { h2: "Drainage on the terrace", paras: [
+          "The shade must not block the roof drain or direct rain onto a stair door. Gutters and the fall of the fabric are set on the survey.",
+        ] },
+        { h2: "Existing waterproofing", paras: [
+          "If the terrace membrane is already in poor condition, we recommend a waterproofing contractor repairs it before the shade is fixed.",
+        ] },
+        { h2: "Book a free site survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "Can a tensile shade be fixed directly to a roof slab?", a: "Yes, when the slab is checked and the fixing points are chosen to suit the beams and the waterproofing. The survey confirms the fixing method before any work starts." },
+        { q: "Roof slab par shade lagane se chhat ko nuqsan hoga?", a: "Agar fixing galat jagah ho to membrane ko nuqsan ho sakta hai. Isi liye survey mein slab, beams aur waterproofing check hoti hai aur har bolt ke aas paas sealing ka plan diya jata hai. Call: 0302 4001063." },
+        { q: "Will a shade on the terrace stop rain from draining?", a: "Not if it is planned well. The fabric is sloped so rain runs off, and the roof drain is kept clear so water does not pond on the slab." },
+      ],
+      links: [["/rooftop-gazebo-shade", "Rooftop gazebo shade"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/clean-tensile-shade", "Cleaning tensile shade"], ["/shade-selector", "Shade selector"]],
+    },
+  },
 ];
 
 // ─── Existing app pages (meta + short prerendered summary) ──────────────────
