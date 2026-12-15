@@ -169,6 +169,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Umbrella: a single central post, easy to place between tables or beside a pool.",
           "Arch: a curved roof line that suits modern house elevations and long parking rows.",
         ] },
+        { h2: "Sail shades for Lahore terraces", paras: [
+          "Sail and hyper shades are twisted fabric panels fixed at corner points on steel posts or to walls. In Lahore they suit café terraces, rooftop seating and lawns, where the shape adds to the look. The fabric is the same PVC coated grade as our other tensile shades, and the corner heights are set on the site survey.",
+        ] },
+        { h2: "Umbrella shades for courtyards and pools", paras: [
+          "Umbrella shades use one central post, so tables and seating can be placed around them without columns in the way. They suit pool sides, café courtyards and garden seating in Lahore. Canopy size and post depth are set on the site survey.",
+        ] },
         { h2: "Choosing fabric for Lahore heat, smog and monsoon", paras: [
           "Lahore asks a lot of a fabric: summer sun well above 40°C, dust and winter smog that settle on the surface, and heavy monsoon downpours. International grade PVC coated tensile fabric is waterproof, heat proof and UV-protected, and light colours such as white, off-white and beige reflect the most sun, so the space underneath stays noticeably cooler.",
           "A PVDF top coat is an upgrade on the same PVC base. Its smoother surface holds less dust and smog residue, so light colours stay cleaner between washes. HDPE shade net is a different product: it gives shade and air flow but lets rain through, so it suits nurseries and play areas, not car parking that must stay dry.",
@@ -219,6 +225,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Book a free survey", paras: [CALL] },
       ],
       faqs: [
+        { q: "Lahore mein sail ya umbrella shade kaunsa behtar hai?", a: "Dono ka faisla jagah aur kaam par hota hai. Sail shade terrace ke look ke liye acha hai, umbrella shade ek central post se tables ke beech jagah deta hai. Survey mein dono ka plan dekh kar bata diya jata hai. Call: 0302 4001063." },
         { q: "What is a tensile shed in Lahore?", a: "A tensile shed is another name for a tensile shade: PVC coated fabric tensioned over a steel frame. It is used over car parking, porches, lawns and commercial entrances, and stays cooler and quieter in rain than a sheet roof." },
         { q: "Which tensile shade is best for a small Lahore driveway?", a: "Usually a wall mounted or cantilever shade, because neither needs posts at the front where the car drives in. The engineer checks the wall and ground at the free survey." },
         { q: "Tensile shade aur fiber shade mein kya farq hai?", a: "Fiberglass sheet dhoop mein khud garam ho kar neeche garmi deti hai. Halke rang ka tensile fabric dhoop wapas karta hai, is liye neeche thanda rehta hai. Ye waterproof bhi hai aur dekhne mein bhi behtar lagta hai." },
@@ -519,7 +526,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
     page: {
       eyebrow: "PVC fabric · Tensile fabric",
       h1: "PVC Fabric Shades & Tensile Fabric Structures",
-      lead: "We are Tensile Shed & PVC Fabric: our work is turning coated PVC tensile fabric and steel into shades that last. Car parking, porches, walkways, school grounds, mosque courtyards, pools and rooftops — the fabric changes little, the design changes everything.",
+      lead: "We are Tensile Shed & PVC Fabric: our work is turning coated PVC tensile fabric and steel into shades that last. Car parking, porches, walkways, school grounds, mosque courtyards, pools and rooftops — the fabric changes little, the design changes everything. People often call this material a tensile sheet: it is the same coated fabric, not a rigid sheet.",
       image: "/images/detail_structure.jpg",
       sections: [
         { h2: "What is PVC tensile fabric?", paras: [
@@ -553,6 +560,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "Is tensile sheet the same as PVC tensile fabric?", a: "Mostly yes. Buyers often say tensile sheet for the PVC coated fabric that is tensioned over a steel frame. It is a flexible fabric, not a rigid sheet, so it is the right product for shades that need to let light through and shed rain." },
         { q: "Tensile fabric ki qeemat kis cheez par depend karti hai?", a: "Fabric ki weight aur coating (PVC ya PVDF), kitne meter fabric lagta hai, seams aur edges ka kaam, steel frame aur foundation, aur site par installation. Free site survey ke baad hum likhit quotation dete hain. Call: 0302 4001063." },
         { q: "Kya aap sirf fabric bhi dete hain?", a: "Hum mukammal shade banate hain: design, steel frame, fabric aur installation. Sirf fabric ya purane shade ka fabric badalne ke liye bhi call karke pooch lein: 0302 4001063." },
         { q: "Tensile fabric ka per sq ft rate kaise compare karein?", a: "Sirf rate nahi, poora scope dekhein: steel frame, foundation, fabric grade, welding aur installation shamil hain ya nahi. Is list par sawal poochein, phir do quotations ko barabar cheezon par compare karein. Call: 0302 4001063." },
@@ -2399,6 +2407,124 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Will rain reach the charger under the shade?", a: "The fabric is sloped to shed rain away from the bay. Where the charger faces the prevailing wind, its position is checked on the survey so water does not run down onto its face." },
       ],
       links: [["/shade-selector", "Shade selector"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-parking-shades", "Car parking shades"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
+    },
+  },
+  {
+    path: "/illuminated-tensile-shade",
+    title: "Illuminated Tensile Shade with Night Lighting | TSP Tensile",
+    description: "Tensile shades with night lighting: where the lights go, cable routing in the frame and the electrician's scope. Free site survey, call 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Tensile shade · Night lighting",
+      h1: "Illuminated Tensile Shade for Night Use",
+      lead: "A tensile shade can be lit at night so the seating, entrance or parking bay stays usable after dark. Lighting is planned together with the frame, not added afterwards: fixtures are placed so they do not glare into the eyes of visitors, and cables run inside the posts or along the beam. The layout is settled on a free site survey before any steel is fixed.",
+      image: "/images/project_night_illuminated_canopy.jpg",
+      sections: [
+        { h2: "Where the lights go", items: [
+          "Fixtures sit under the fabric, so the canopy glows softly rather than showing bare lamps.",
+          "Positions are chosen to light the walkway, seating or bay, not the road outside.",
+          "Glare is checked from the seating or driving position during the survey.",
+        ] },
+        { h2: "Cable routing", paras: [
+          "The supply cable runs through conduit inside the posts or along the beam, with an accessible box at each joint. If a fault ever happens, the cable can be reached without taking down the fabric.",
+        ] },
+        { h2: "Fabric colour and light", paras: [
+          "Light coloured PVC fabric diffuses lamp light well and gives an even glow. Darker colours give deeper shadow and less glow. Ask for a colour sample before you choose.",
+        ] },
+        { h2: "Who does the electrical work", paras: [
+          "We build the steel and fabric. A licensed electrician makes the supply connection, sets the circuit and earthing, and should confirm the isolator before the lights are switched on.",
+        ] },
+        { h2: "Book a free site survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "Can a tensile shade be lit at night?", a: "Yes. Lighting is planned with the frame during the free site survey, and a licensed electrician makes the supply connection." },
+        { q: "Raat ko tensile shade ki light kaise lagti hai?", a: "Light shade ke frame ke saath plan hoti hai: fixtures fabric ke neeche lagte hain jo aankhon mein nahi chubhte, aur cable post ya beam ke andar conduit mein jata hai. Electrician ka connection alag se hota hai. Survey ke liye call ya WhatsApp: 0302 4001063." },
+        { q: "Will the lights damage the fabric?", a: "Fixtures are mounted on the frame, not pressed against the fabric, so they do not rub or load the cover. The position is confirmed on the survey." },
+      ],
+      links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/ev-charging-shade", "EV charging shade"], ["/shade-selector", "Shade selector"]],
+    },
+  },
+  {
+    path: "/shade-installation-time",
+    title: "Shade Installation Time: Survey to Handover | TSP Tensile",
+    description: "How long a shade installation takes, step by step from free site survey to handover, and what can delay a job. Call 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Shade installation · Timeline",
+      h1: "How Long Shade Installation Takes",
+      lead: "Installation time depends on the size of the shade, the type of foundation and how ready the site is, so we do not promise a fixed number of days before the survey. The work moves through clear steps: survey, quotation, workshop fabrication, foundation, erection and fabric fitting, then handover. Each step is planned with you in advance so you know what happens next.",
+      image: "/images/hero_canopy.jpg",
+      sections: [
+        { h2: "Steps from survey to handover", items: [
+          "Free site survey: measurements, ground or wall check, and the shade type agreed.",
+          "Written quotation: scope, fabric grade and warranty terms listed.",
+          "Workshop fabrication: steel cut and welded in our Lahore and Islamabad workshops.",
+          "Foundation and fixing: footings or wall plates prepared on site.",
+          "Erection and fabric fitting: frame raised, fabric tensioned and seams checked.",
+          "Handover: walk-through with you and the warranty terms explained.",
+        ] },
+        { h2: "What can delay a job", items: [
+          "Site not cleared, or access blocked for the crew and materials.",
+          "Society or building approval still pending when work is due to start.",
+          "Underground pipes or cables found at the footing position.",
+          "Changes to size or height after fabrication has started.",
+        ] },
+        { h2: "How to keep the job on schedule", items: [
+          "Confirm the survey date and clear the parking bay or roof area beforehand.",
+          "Decide the fabric colour and grade before fabrication starts.",
+          "Book the electrician early if lights or a charger are included.",
+        ] },
+        { h2: "Why we give a date in the quotation", paras: [
+          "A small porch and a long school walkway need very different work. The planned timeline goes into the written quotation after we have seen the site, and we tell you early if anything changes it.",
+        ] },
+        { h2: "Book a free site survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "How many days does a shade installation take?", a: "It depends on size, foundation and site readiness. We give a planned timeline in the written quotation after the free site survey, rather than a fixed number before we have seen the site." },
+        { q: "Shade lagne mein kitna waqt lagta hai?", a: "Waqt shade ke size, foundation aur site ki tayari par depend karta hai. Survey ke baad likhit quotation mein planned timeline di jati hai. Call ya WhatsApp: 0302 4001063." },
+        { q: "What is the first step to get a shade installed?", a: "Book a free site survey. We measure the area, check the ground or wall, agree the shade type and then send a written quotation." },
+      ],
+      links: [["/shade-selector", "Shade selector"], ["/car-parking-shades", "Car parking shades"], ["/pvc-fabric-shades", "PVC fabric shades"]],
+    },
+  },
+  {
+    path: "/roof-slab-shade-fixing",
+    title: "Shade Fixing on Roof Slab and Terrace | TSP Tensile",
+    description: "How a shade is fixed on a terrace or roof slab: slab check, waterproofing around bolts, parapet fixing and load points. Call 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Roof and terrace shades",
+      h1: "Shade Fixing on a Roof Slab or Terrace",
+      lead: "A shade on a terrace or roof slab must be fixed without cutting the waterproofing or overloading the slab. Before any drilling we check the slab, the parapet and the existing layers, then choose base plates or a frame that spreads the load. Most leaks around a roof shade start at the bolt holes, so each fixing point is planned with the waterproofing in mind and confirmed on a free site survey.",
+      image: "/images/detail_structure.jpg",
+      sections: [
+        { h2: "Check the slab first", items: [
+          "Confirm the slab's age, condition and any existing cracks.",
+          "Note the load the slab already carries, such as water tanks or solar panels.",
+          "Check the parapet height and whether it can take a fixing.",
+        ] },
+        { h2: "Fixing points and waterproofing", paras: [
+          "Bolts are set on base plates with the waterproofing kept intact around each point. Where the membrane has to be opened, it is sealed again with a compatible material before the frame is loaded.",
+        ] },
+        { h2: "Spreading the load", items: [
+          "Base plates spread the load over a wider area of the slab.",
+          "Fixing points are placed where the slab can carry them, not at random.",
+          "Where the slab cannot take fixings, a freestanding frame on its own footings may be the better choice.",
+        ] },
+        { h2: "Wind and rain on a roof", paras: [
+          "A roof shade catches more wind than a ground-level shade. The frame and fixings are chosen for the wind exposure of your building, and the fabric is sloped so rain runs off away from the slab edge.",
+        ] },
+        { h2: "Who confirms the slab", paras: [
+          "Your structural engineer or builder should confirm that the slab can take the added load. We share the frame layout and fixing points so that check can be made.",
+        ] },
+        { h2: "Book a free site survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "Will a shade on my roof cause leaks?", a: "It can if fixings are placed carelessly. We plan each bolt position with the waterproofing in mind and seal any opened membrane again before the frame is loaded." },
+        { q: "Chhat par shade lagane se slab ko nuqsan to nahi hoga?", a: "Slab ki halat, parapet aur existing waterproofing survey mein check hoti hai. Fixing points aisi jagah rakhe jate hain jo slab utha sake, aur structural engineer ya builder slab ki capacity confirm karein. Call ya WhatsApp: 0302 4001063." },
+        { q: "Can you fix a shade to an existing terrace wall?", a: "Sometimes. A wall mounted shade needs a wall that can carry the fixings. We check the wall and parapet on the free site survey and tell you if a freestanding frame is the safer choice." },
+      ],
+      links: [["/wall-mounted-shade-lahore", "Wall mounted shade Lahore"], ["/rooftop-restaurant-shade-lahore", "Rooftop restaurant shade in Lahore"], ["/shade-selector", "Shade selector"]],
     },
   },
 ];

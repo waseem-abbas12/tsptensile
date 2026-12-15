@@ -57,3 +57,8 @@
 2026-12-13 https://www.tsptensile.com/car-parking-shades (added wind/rain/hail design + cost factors sections)
 2026-12-14 daily-kw tensile shade level A https://www.tsptensile.com/tensile-shade-lahore
 2026-12-15 daily-kw car parking shade level A https://www.tsptensile.com/car-parking-shades-lahore
+2026-12-15: new (content run, sprint day 9): https://www.tsptensile.com/illuminated-tensile-shade (night lighting, cable in frame, electrician scope; Roman Urdu FAQ; no prices)
+2026-12-15: new: https://www.tsptensile.com/shade-installation-time (survey-to-handover steps, delay causes, no invented day counts; Roman Urdu FAQ; no prices)
+2026-12-15: new: https://www.tsptensile.com/roof-slab-shade-fixing (slab check, waterproofing at bolts, load spreading; Roman Urdu FAQ; no prices)
+2026-12-15: refreshed: https://www.tsptensile.com/pvc-fabric-shades (lead sentence on 'tensile sheet' + FAQ 'Is tensile sheet the same as PVC tensile fabric?'; title, H1, description unchanged)
+2026-12-15: refreshed: https://www.tsptensile.com/tensile-shade-lahore (sail and umbrella shade sections linking /sail-shade and /umbrella-shade + Roman Urdu FAQ; title, H1, lead unchanged)
