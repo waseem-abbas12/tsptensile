@@ -56,3 +56,4 @@
 2026-12-14: refreshed: https://www.tsptensile.com/car-parking-shades (section 'SUVs, vans and delivery vehicles' + Roman Urdu society-rules FAQ + links to high-vehicle and society-approval pages; lead, title, H1 unchanged)
 2026-12-13 https://www.tsptensile.com/car-parking-shades (added wind/rain/hail design + cost factors sections)
 2026-12-14 daily-kw tensile shade level A https://www.tsptensile.com/tensile-shade-lahore
+2026-12-15 daily-kw car parking shade level A https://www.tsptensile.com/car-parking-shades-lahore

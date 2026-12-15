@@ -124,6 +124,13 @@ export const CITIES_DATA: Record<string, CityData> = {
     ],
     extraSections: [
       {
+        h2: "Which car parking shade is best for a Lahore house?",
+        paras: [
+          "For most Lahore houses the best car parking shade is a waterproof PVC fabric shade on a steel frame, with the design chosen by driveway width: wall mounted when the boundary or house wall is solid, cantilever when you want no post in front of the car, and a 4-post frame when the space is wide and you want to cover two or more cars.",
+        ],
+        links: [["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/two-car-parking-shade", "Two car parking shade"]],
+      },
+      {
         h2: "Parking sheds in Lahore: how many cars and what size",
         paras: ["Most Lahore parking sheds are planned by the number of cars first, then by the bay size and the design that fits the plot. The final layout follows your driveway, gate and wall after the free site survey."],
         items: [
@@ -131,6 +138,29 @@ export const CITIES_DATA: Record<string, CityData> = {
           "Two cars: a wide cantilever or 4-post shade gives each car its own bay.",
           "Plan about 2.5 to 3 metres of width and 5 to 6 metres of depth per car, plus overhang on the open side.",
         ],
+      },
+      {
+        h2: "Lahore monsoon, heat and storms: what the design has to handle",
+        items: [
+          "Rain: the fabric needs a clear slope, with the low edge falling towards a drain or lawn and not towards the gate or a neighbour's wall.",
+          "Wind and dust storms: tight fabric flaps less, and posts need foundations suited to the ground and the size of the roof.",
+          "Summer heat: a light coloured roof reflects more sun, and open sides with enough height let hot air escape.",
+          "Hail: a sloped, tensioned surface helps hailstones roll off instead of collecting.",
+          "After a heavy storm: look for pooled water, a loose edge or cable, and rust or movement at the base plates, and call for a check if you see any.",
+        ],
+        links: [["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"], ["/tensile-shade-lahore", "Tensile shade in Lahore"]],
+      },
+      {
+        h2: "Before you order: what to measure and what to ask",
+        paras: ["A few details make the first drawing and the written quotation much closer to what you need."],
+        items: [
+          "Measure driveway width, depth and the gate opening, and note how the gate swings.",
+          "List the cars to cover now and later, including SUVs and double cabins that need more height.",
+          "Mark drains, gas and water meters and any underground line near a possible post.",
+          "Ask which fabric and weight, which steel sections, what paint or rust protection and what foundation the quotation includes.",
+          "Ask what the structural warranty covers: ours is up to 15 years on the structure.",
+        ],
+        links: [["/tensile-shade-cost-factors", "What changes the cost of a shade"], ["/high-vehicle-parking-shade", "Shade height for high vehicles"], ["/shade-selector", "Which shade do I need?"]],
       },
     ],
     faqs: [
@@ -143,6 +173,8 @@ export const CITIES_DATA: Record<string, CityData> = {
       { question: "What size car parking shed do I need in Lahore for 1, 2 or 3+ cars?", answer: "Plan roughly 2.5 to 3 metres of width and 5 to 6 metres of depth per car, plus a little overhang on the open side. One car usually fits a wall mounted or 2-post cantilever shade, two cars suit a wide cantilever or 4-post shade, and three or more cars are laid out as a double-side or multi-bay structure. Column positions are fixed at the free survey so gates and turning space stay clear." },
       { question: "Which Lahore society or area should I choose a design for: DHA, Bahria Town or Johar Town?", answer: "DHA and Bahria Town homes usually have wide frontages, so cantilever and porch designs work well; Johar Town plots are often narrower, so wall mounted shades are common. Rules on height and projection differ by society, so confirm them first. See our DHA, Bahria Town, Johar Town and Gulberg Lahore pages for area notes." },
       { question: "Lahore mein free survey kaise hota hai?", answer: "Hamara engineer aapki site par aata hai, jagah ki measurements leta hai aur deewar ya zameen check karta hai, phir aapko likhit quotation di jati hai. Survey ke dauran design, fabric aur colour par bhi baat hoti hai; survey free hai. Booking ke liye call ya WhatsApp karein: 0302 4001063." },
+      { question: "Shade net ya PVC fabric, car parking ke liye kya behtar hai?", answer: "Agar gaari ko dhoop aur barish dono se bachana hai to coated PVC fabric behtar hai, kyun ke ye waterproof hota hai. Shade net dhoop kam karta hai lekin barish ka pani neeche aata hai." },
+      { question: "How high should a car parking shade be?", answer: "The low edge should clear your tallest car, including an open boot or a roof rack if you use one, with extra margin for SUVs and vans. The final height is fixed at the site survey together with the slope, the gate and the wall." },
     ],
   },
 
