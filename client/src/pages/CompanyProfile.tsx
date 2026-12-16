@@ -41,12 +41,12 @@ const chapters: Chapter[] = [
     summary:
       "TSP Tensile Structures is Pakistan's premier specialized engineering practice dedicated exclusively to architectural design, finite-element computational analysis, precision steel fabrication, and tensioned membrane installation.",
     keyPoints: [
-      "18+ Years combined international & domestic engineering leadership",
+      "15+ Years combined international & domestic engineering leadership",
       "Over 150+ completed installations across Lahore, Islamabad, Karachi & nationwide",
       "Turnkey single-source delivery: Zero 3rd-party subcontractor handovers",
       "Headquartered in Lahore with regional project liaisons in Islamabad & Rawalpindi",
     ],
-    image: "/images/hero_flagship.jpg",
+    image: "/images/hero_flagship.webp",
     caption: "Flagship Hyperbolic Paraboloid Tensile Installation — Engineered by TSP Tensile",
     tag: "Corporate Dossier",
   },
@@ -63,7 +63,7 @@ const chapters: Chapter[] = [
       "Pillar 03 — Uncompromising Material Science: Genuine European PVDF & PTFE membranes",
       "Pillar 04 — Lifetime Engineering Accountability: 15–25 years design life",
     ],
-    image: "/images/luxury_car_parking.jpg",
+    image: "/images/luxury_car_parking.webp",
     caption: "Architectural Cantilever Parking System — Unobstructed 2-Car Clear Clearance",
     tag: "Core Philosophy",
   },
@@ -71,7 +71,7 @@ const chapters: Chapter[] = [
     id: "leadership",
     num: "CH. 03",
     title: "Executive Leadership & Track Record",
-    subtitle: "Led by Engr. Shaukat Rauf — 18+ Years Pedigree",
+    subtitle: "Led by Engr. Shaukat Rauf — 15+ Years Pedigree",
     summary:
       "The engineering practice is directed by Shaukat Rauf, whose professional career spans over nearly two decades across mega infrastructure projects in Saudi Arabia and Pakistan.",
     keyPoints: [
@@ -116,7 +116,7 @@ const chapters: Chapter[] = [
       "Architectural PTFE 1250 GSM: Teflon-coated woven fiberglass, non-combustible, 25-30+ yr life",
       "100% UV-blockout, self-cleaning fluoropolymer coating repels Pakistani smog and dust",
     ],
-    image: "/images/engineering_detail.jpg",
+    image: "/images/engineering_detail.webp",
     caption: "Micro-Engineered Cable Tensioners & Marine-Grade Stainless Steel Turnbuckles",
     tag: "Material Science",
   },
@@ -133,7 +133,7 @@ const chapters: Chapter[] = [
       "Optional two-pack marine epoxy primer + aliphatic polyurethane topcoat (RAL matched)",
       "Grade 316 / 304 marine-grade stainless steel cables, swaged studs, and clevis pins",
     ],
-    image: "/images/project_cantilever_parking.jpg",
+    image: "/images/project_cantilever_parking.webp",
     caption: "Heavy-Gauge Cantilever Armature — Withstands 160 km/h Monsoonal Gale Winds",
     tag: "Corrosion Science",
   },
@@ -152,7 +152,7 @@ const chapters: Chapter[] = [
       "Phase 5: High-Frequency Radio-Frequency (RF) Membrane Seaming",
       "Phase 6: Hydraulic & Turnbuckle Rigging, Pre-Tensioning & Final Load Handover",
     ],
-    image: "/images/luxury_walkway.jpg",
+    image: "/images/luxury_walkway.webp",
     caption: "Covered Walkway Canopy — Continuous Shade Link for Institutional Campuses",
     tag: "Engineering Protocol",
   },
@@ -220,7 +220,7 @@ const chapters: Chapter[] = [
       "ASTM D4851: Standard test methods for coated and laminated architectural fabrics",
       "Written 10 to 15-year warranty certificate with registered corporate warranty seal",
     ],
-    image: "/images/detail.jpg",
+    image: "/images/detail.webp",
     caption: "High-Load Base Plate & High-Tensile Anchor Bolts Chemical-Anchored to Foundation",
     tag: "Standards & Codes",
   },
@@ -237,7 +237,7 @@ const chapters: Chapter[] = [
       "Direct WhatsApp Hotline: 0302 4001063 (Engr. Shaukat Rauf Direct)",
       "Instant 24-Hour Quotation & 3D Concept Visualization upon receipt of site dimensions",
     ],
-    image: "/images/luxury_pool.jpg",
+    image: "/images/luxury_pool.webp",
     caption: "Swimming Pool Leisure Canopy — Installed for Luxury Estate Club",
     tag: "Contact & Booking",
   },
@@ -345,7 +345,7 @@ export default function CompanyProfilePage() {
               }}
             >
               Pakistan's premier single-source tensile architecture practice. Engineered under Engr.
-              Shaukat Rauf with 18+ years of international & national engineering pedigree. View the
+              Shaukat Rauf with 15+ years of international & national engineering pedigree. View the
               complete 12-chapter dossier online or download the high-resolution executive PDF.
             </motion.p>
 
@@ -501,7 +501,7 @@ export default function CompanyProfilePage() {
             }}
           >
             <div>
-              <div style={{ fontSize: "2rem", fontWeight: 900, color: "#F59E0B" }}>18+ Years</div>
+              <div style={{ fontSize: "2rem", fontWeight: 900, color: "#F59E0B" }}>15+ Years</div>
               <div style={{ fontSize: 13, color: "#94A3B8", marginTop: 2 }}>
                 Structural Engineering Pedigree
               </div>

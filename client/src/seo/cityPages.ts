@@ -217,7 +217,7 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
       eyebrow: "Car parking shade · Peshawar",
       h1: "Car Parking Shade in Peshawar: Hail, Wind and Rain Ready",
       lead: "A car parking shade for Peshawar should have a sloped, tightly tensioned PVC fabric roof and strong footings, because hail, wind gusts and heavy rain matter more than sun there. We fabricate the frame in our Islamabad workshop, travel to Peshawar after photos and measurements on WhatsApp, and quote in writing after a free survey.",
-      image: "/images/project_cantilever_parking.jpg",
+      image: "/images/project_cantilever_parking.webp",
       sections: [
         { h2: "Weather first: hail, wind and rain", paras: [
           "In Peshawar we design for storms before sunshine. Hail falls on a roof harder than rain, and gusts load the fabric like a sail. A tensioned, sloped PVC roof lets hail bounce and slide, whereas loose or flat fabric collects it. A tensile structure is also light, so the frame can resist the wind with sound footings rather than heavy mass.",

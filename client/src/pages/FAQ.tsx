@@ -1,3 +1,4 @@
+import { GuideBlock } from "@/components/GuideBlock";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Minus, Plus } from "lucide-react";
@@ -84,6 +85,7 @@ export default function FaqPage() {
           </motion.div>
         </div>
       </section>
+      <GuideBlock path="/faq" />
     </div>
   );
 }

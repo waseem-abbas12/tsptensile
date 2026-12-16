@@ -4,7 +4,7 @@ import { useScrollAnimation, staggerContainer, fadeUp, slideInLeft, slideInRight
 import { ZoomableImage } from "@/components/ZoomableImage";
 
 const images = {
-  detail: "/images/detail.jpg",
+  detail: "/images/detail.webp",
 };
 
 interface EngineeringSectionProps {

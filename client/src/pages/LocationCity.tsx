@@ -203,7 +203,7 @@ export default function LocationCityPage(props?: LocationCityProps) {
             <div style={{ position: "relative" }}>
               <div style={{ borderRadius: "10px", overflow: "hidden", boxShadow: "0 20px 50px rgba(20,45,60,0.18)" }}>
                 <ZoomableImage
-                  src={city.localProjects[0]?.image || "/images/hero.jpg"}
+                  src={city.localProjects[0]?.image || "/images/hero.webp"}
                   alt={`${city.name} Tensile Fabric Cantilever Shade`}
                   caption={`${city.name} — Tensile Engineering Installation`}
                   zoomScale={2.4}
@@ -382,7 +382,7 @@ export default function LocationCityPage(props?: LocationCityProps) {
               All Types of Industrial, Commercial &amp; Residential Sheds
             </h2>
             <p style={{ color: "var(--ink-soft)", fontSize: "14.5px", lineHeight: 1.6 }}>
-              From custom car porches in residential sectors to 50,000+ sq.ft industrial warehouse PEB sheds and wedding marquees, TSP Tensile fabricates every type of structural steel and PVC membrane structure across {city.name} and surrounding industrial zones.
+              From custom car porches in residential sectors to industrial sheds and marquees, TSP Tensile makes new structural steel and PVC membrane structures across {city.name} and surrounding industrial zones.
             </p>
           </div>
 

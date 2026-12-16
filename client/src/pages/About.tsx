@@ -1,3 +1,4 @@
+import { GuideBlock } from "@/components/GuideBlock";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowUpRight, FileText, Download } from "lucide-react";
@@ -18,7 +19,7 @@ const timeline = [
   { year: "2019", event: "Joins Descon Engineering Ltd. as Foreman — Pakistan's largest engineering company — bringing 11 years of combined international and local experience." },
   { year: "2021", event: "Landmark institutional project: tensile shade structures for PAF (Pakistan Air Force). Government House and Pakistan Radio – Islamabad projects completed." },
   { year: "2023", event: "Portfolio grows to include Nestlé, KFC, ECS, Emporium Tower, Hamid Latif Hospital, Beaconhouse / BNU and multiple DHA & Bahria Town housing societies." },
-  { year: "2025", event: "120+ projects delivered. Clients span housing societies, corporate companies, defence establishments, hospitals, schools and private residences across Pakistan." },
+  { year: "2025", event: "100+ projects delivered. Clients span housing societies, corporate companies, defence establishments, hospitals, schools and private residences across Pakistan." },
 ];
 
 export default function AboutPage() {
@@ -46,7 +47,7 @@ export default function AboutPage() {
             We make structures that belong where they are placed.
           </motion.h1>
           <motion.p className="page-hero-sub" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6 }}>
-            Led by Shaukat Rauf — 18+ years of structural engineering experience. 120+ projects. One conviction: that the space between a structure and its site is where the real design lives.
+            Led by Shaukat Rauf — 15+ years of structural engineering experience. 100+ projects. One conviction: that the space between a structure and its site is where the real design lives.
           </motion.p>
         </div>
       </section>
@@ -115,7 +116,7 @@ export default function AboutPage() {
         <div className="container">
           <motion.div variants={staggerContainer} initial="hidden" animate={iv3 ? "visible" : "hidden"}>
             <motion.p className="eyebrow" variants={fadeUp}>Our history</motion.p>
-            <motion.h2 variants={fadeUp}>18 years of engineering excellence.</motion.h2>
+            <motion.h2 variants={fadeUp}>15+ years of engineering excellence.</motion.h2>
             <div className="about-timeline">
               {timeline.map((item, i) => (
                 <motion.div key={item.year} className="about-timeline-item" variants={fadeUp} custom={i}>
@@ -147,6 +148,7 @@ export default function AboutPage() {
           </motion.div>
         </div>
       </section>
+      <GuideBlock path="/about" />
     </div>
   );
 }

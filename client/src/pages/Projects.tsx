@@ -1,3 +1,4 @@
+import { GuideBlock } from "@/components/GuideBlock";
 import { useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
@@ -8,10 +9,10 @@ import { useSEO } from "@/hooks/useSEO";
 import { ZoomableImage } from "@/components/ZoomableImage";
 
 const images = {
-  hero: "/images/hero.jpg",
-  pool: "/images/commercial.jpg",
-  walkway: "/images/walkway.jpg",
-  detail: "/images/detail.jpg",
+  hero: "/images/hero.webp",
+  pool: "/images/commercial.webp",
+  walkway: "/images/walkway.webp",
+  detail: "/images/detail.webp",
 };
 
 const ALL_PROJECTS = [
@@ -54,7 +55,7 @@ const ALL_PROJECTS = [
     type: "Commercial",
     city: "Lahore",
     system: "PTFE Membrane · Steel Mast",
-    image: "/images/hero_luxury.jpg",
+    image: "/images/hero_luxury.webp",
     year: "2024",
     area: "420 m²",
     description: "Double-curved hyperbolic paraboloid white PTFE architectural membrane canopy suspended by tapered steel masts over a modern corporate campus entrance."
@@ -76,7 +77,7 @@ const ALL_PROJECTS = [
     type: "Commercial",
     city: "Lahore",
     system: "Heavy Steel Cantilever · PVC Membrane",
-    image: "/images/commercial.jpg",
+    image: "/images/commercial.webp",
     year: "2024",
     area: "1,200 m²",
     description: "High-end cantilevered tensile canopy sheltering luxury corporate executive parking with zero front-column obstruction for effortless vehicle maneuverability."
@@ -109,7 +110,7 @@ const ALL_PROJECTS = [
     type: "Residential",
     city: "Islamabad",
     system: "Hyperbolic Paraboloid · Tension Cable",
-    image: "/images/luxury_pool.jpg",
+    image: "/images/luxury_pool.webp",
     year: "2023",
     area: "180 m²",
     description: "Sculptural sail shade structure spanning private villa swimming pool and travertine deck in F-7 Islamabad, engineered for optimal seasonal sun protection."
@@ -131,7 +132,7 @@ const ALL_PROJECTS = [
     type: "Commercial",
     city: "Rawalpindi",
     system: "Tubular Steel · Curved PVC Membrane",
-    image: "/images/project_cantilever_parking.jpg",
+    image: "/images/project_cantilever_parking.webp",
     year: "2025",
     area: "450 m²",
     description: "Modular arch cantilever car parking shade with powder-coated steel posts and curved waterproof fabric covering multiple parking bays."
@@ -142,7 +143,7 @@ const ALL_PROJECTS = [
     type: "Hospitality",
     city: "Rawalpindi",
     system: "PTFE Tensioned · Timber & Steel",
-    image: "/images/luxury_walkway.jpg",
+    image: "/images/luxury_walkway.webp",
     year: "2024",
     area: "95 m × 3.2 m",
     description: "Undulating covered tensile walkway connecting hotel suites with lush landscaped pavilions, filtering soft natural daylight while deflecting rain."
@@ -243,6 +244,7 @@ export default function ProjectsPage() {
           </div>
         </div>
       </section>
+      <GuideBlock path="/projects" />
     </div>
   );
 }

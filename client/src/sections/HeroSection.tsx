@@ -13,19 +13,19 @@ interface HeroSlide {
 
 const HERO_SLIDES: HeroSlide[] = [
   {
-    image: "/images/hero.jpg",
+    image: "/images/hero.webp",
     project: "Flagship Project · TSP Tensile",
     title: "Executive Cantilever Car Parking Shade",
     spec: "Zero-Rust 316 Rigging",
   },
   {
-    image: "/images/hero_flagship.jpg",
+    image: "/images/hero_flagship.webp",
     project: "Commercial Landmark · DHA Lahore",
     title: "Hyperbolic Paraboloid Architectural Canopy",
     spec: "140 km/h Wind Certified",
   },
   {
-    image: "/images/hero_luxury.jpg",
+    image: "/images/hero_luxury.webp",
     project: "Private Residence · Bahria Town",
     title: "Luxury Swimming Pool Tensile Membrane",
     spec: "100% UV & Heat Shield",
@@ -109,7 +109,7 @@ export function HeroSection({ onQuoteOpen, scrollTo }: HeroSectionProps) {
             <motion.div className="hero-badges-row" variants={itemVariants}>
               <div className="hero-badge-pill">
                 <ShieldCheck size={16} />
-                <span>15-Year Fabric Warranty</span>
+                <span>Structural Warranty up to 15 Years</span>
               </div>
               <div className="hero-badge-pill">
                 <Wind size={16} />
@@ -145,7 +145,7 @@ export function HeroSection({ onQuoteOpen, scrollTo }: HeroSectionProps) {
                   exit={{ opacity: 0, scale: 0.98 }}
                   transition={{ duration: 0.75, ease: [0.23, 1, 0.32, 1] }}
                   onError={(e) => {
-                    (e.currentTarget as HTMLImageElement).src = "/images/commercial.jpg";
+                    (e.currentTarget as HTMLImageElement).src = "/images/commercial.webp";
                   }}
                 />
               </AnimatePresence>

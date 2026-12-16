@@ -142,10 +142,10 @@ export interface SiteContent {
 }
 
 const DEFAULT_IMAGES = {
-  hero: "/images/hero.jpg",
-  pool: "/images/commercial.jpg",
-  walkway: "/images/walkway.jpg",
-  detail: "/images/detail.jpg",
+  hero: "/images/hero.webp",
+  pool: "/images/commercial.webp",
+  walkway: "/images/walkway.webp",
+  detail: "/images/detail.webp",
 };
 
 export const DEFAULT_CALCULATOR_CONFIG: CalculatorConfig = {
@@ -330,12 +330,12 @@ export const DEFAULT_CONTENT: SiteContent = {
   ceo: {
     name: "Shaukat Rauf",
     title: "Founder & Chief Executive",
-    intro: "Shaukat Rauf is a Mechanical & Architectural Engineering professional with 18+ years of experience spanning Saudi Arabia and Pakistan. After a distinguished career with companies including Haif Trading & Contracting (Riyadh), SAJCO, Sarwar & Company, FWO and Descon Engineering, he channelled his deep expertise in structural steel fabrication, tensile structures and PVC fabric systems into building TSP Tensile Structures — Pakistan's premier design-led tensile architecture practice.",
-    years: "18+",
-    projects: "120+",
+    intro: "Shaukat Rauf is a Mechanical & Architectural Engineering professional with 15+ years of experience spanning Saudi Arabia and Pakistan. After a distinguished career with companies including Haif Trading & Contracting (Riyadh), SAJCO, Sarwar & Company, FWO and Descon Engineering, he channelled his deep expertise in structural steel fabrication, tensile structures and PVC fabric systems into building TSP Tensile Structures — Pakistan's premier design-led tensile architecture practice.",
+    years: "15+",
+    projects: "100+",
     teamSize: "24",
     quotes: [
-      "Eighteen years of steel and fabric have taught me one thing: precision at the connection is where every great structure begins.",
+      "Fifteen years of steel and fabric have taught me one thing: precision at the connection is where every great structure begins.",
       "We do not sell shade. We engineer solutions — from site measurement and structural design through to PVC hot-air welding and final tensioning.",
       "Pakistan's climate is demanding. That is why we specify materials and details built to last, not to impress on day one and fail by year three.",
     ],
@@ -347,7 +347,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Commercial",
       city: "Lahore",
       system: "Heavy Steel Cantilever · Architectural PVDF",
-      image: "/images/hero.jpg",
+      image: "/images/hero.webp",
       year: "2025",
       area: "850 m²",
       description: "Flagship luxury cantilevered tensile canopy sheltering executive fleet parking with zero front-column obstruction, 316 marine-grade stainless rigging, and 15-year weatherproofing."
@@ -358,7 +358,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Residential",
       city: "Islamabad",
       system: "Tubular Steel Arches · Curved PVC/PVDF",
-      image: "/images/project_cantilever_parking.jpg",
+      image: "/images/project_cantilever_parking.webp",
       year: "2025",
       area: "420 m²",
       description: "Custom-engineered arched cantilever tensile car parking structure for high-end residential estates, combining sleek white tubular framing with high UV-reflective membrane."
@@ -369,7 +369,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Commercial",
       city: "Lahore",
       system: "PTFE Membrane · Steel Mast Tensioning",
-      image: "/images/hero_luxury.jpg",
+      image: "/images/hero_luxury.webp",
       year: "2024",
       area: "560 m²",
       description: "Double-curved hyperbolic paraboloid white PTFE architectural membrane canopy suspended by tapered steel masts over a prestigious corporate campus entrance."
@@ -424,7 +424,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Residential",
       city: "Islamabad",
       system: "Hyperbolic Paraboloid · Tension Cable",
-      image: "/images/luxury_pool.jpg",
+      image: "/images/luxury_pool.webp",
       year: "2023",
       area: "180 m²",
       description: "Sculptural sail shade structure spanning private villa swimming pool and travertine deck in F-7 Islamabad, engineered for optimal seasonal sun protection."
@@ -435,7 +435,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Hospitality",
       city: "Rawalpindi",
       system: "PTFE Tensioned · Timber & Steel",
-      image: "/images/luxury_walkway.jpg",
+      image: "/images/luxury_walkway.webp",
       year: "2024",
       area: "95 m × 3.2 m",
       description: "Undulating covered tensile walkway connecting hotel suites with lush landscaped pavilions, filtering soft natural daylight while deflecting rain."
@@ -446,7 +446,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Government",
       city: "Lahore",
       system: "Heavy Steel · PVC Membrane",
-      image: "/images/hero.jpg",
+      image: "/images/hero.webp",
       year: "2023",
       area: "900 m²",
       description: "Custom tensile shade and cantilever canopy structures fabricated and installed at Pakistan Air Force base — engineered to defence-grade standards with heavy-duty galvanised steel frames and high-UV-resistant fabric."
@@ -457,7 +457,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Healthcare",
       city: "Lahore",
       system: "Cantilever Arch · Architectural Canopy",
-      image: "/images/commercial.jpg",
+      image: "/images/commercial.webp",
       year: "2023",
       area: "320 m²",
       description: "Patient-facing entrance canopy structure for Hamid Latif Hospital — providing full rain and sun protection at the main drop-off point, engineered for high foot-traffic and 24/7 operational durability."
@@ -468,7 +468,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Government",
       city: "Lahore",
       system: "Bespoke Steel · Tensile & Fabric",
-      image: "/images/walkway.jpg",
+      image: "/images/walkway.webp",
       year: "2022",
       area: "Confidential",
       description: "Custom-designed shading and architectural tensile structures installed at Governor House, Lahore — fabricated and installed to exacting government specifications with premium-grade materials."
@@ -489,7 +489,7 @@ export const DEFAULT_CONTENT: SiteContent = {
     {
       name: "Materials & Design",
       faqs: [
-        { question: "What materials do you use?", answer: "We work with PVC-coated polyester, HDPE shade cloth, PTFE-coated glass fibre, ETFE foil and polycarbonate. The right material depends on your climate, budget, lifespan requirement and aesthetic intent." },
+        { question: "What materials do you use?", answer: "We build with international grade PVC coated tensile fabric on a steel frame, and use HDPE shade net where only sun cover is needed. The right material depends on your site, weather and how you use the space." },
         { question: "Can the design be custom?", answer: "Every project we do is custom. We do not work from a fixed catalogue. The geometry, material, colour and structural system are all designed for the specific site." },
         { question: "Can you match an existing colour or finish?", answer: "Yes. PVC and HDPE fabrics are available in a wide range of standard colours. Custom colour matching is possible for PVC at a minimum order quantity." },
         { question: "How do I choose between HDPE and PVC?", answer: "HDPE is lighter, breathable and more affordable — suited for residential and recreational use. PVC is heavier, fully waterproof and longer-lasting — suited for commercial and institutional use. We will recommend the right one for your project." },
@@ -508,14 +508,13 @@ export const DEFAULT_CONTENT: SiteContent = {
       faqs: [
         { question: "What maintenance does a tensile structure require?", answer: "PVC and PTFE membranes are largely self-cleaning with rainfall. An annual inspection of cable tensions, connection hardware and drainage is recommended. HDPE shade cloth should be checked annually for UV degradation." },
         { question: "Do you offer a warranty?", answer: "Yes. We give a structural warranty of up to 15 years on our steel fabrication, and the exact warranty terms for frame and fabric are written into your quotation before work starts." },
-        { question: "Can you repair an existing structure?", answer: "We assess existing structures from other installers on a case-by-case basis. Repairs, re-tensioning and fabric replacement are all services we offer." },
+        { question: "Can you repair an existing structure?", answer: "We make and install new shades only; we do not repair or re-tension old shades. If your old shade is beyond saving, we can survey the site for free and build a new one." },
       ],
     },
   ],
   offices: [
     { city: "Lahore", address: "Ferozepur Road, Lahore, Punjab", phone: "0302 4001063", email: "info@tsptensile.pk" },
-    { city: "Islamabad", address: "F-8 Markaz, Islamabad, ICT", phone: "0302 4001063", email: "info@tsptensile.pk" },
-    { city: "Rawalpindi", address: "Saddar, Rawalpindi, Punjab", phone: "0302 4001063", email: "info@tsptensile.pk" },
+    { city: "Islamabad", address: "G-12/4, near Suzuki Stop, Islamabad", phone: "0302 4001063", email: "info@tsptensile.pk" },
   ],
   calculator: DEFAULT_CALCULATOR_CONFIG,
   appSettings: DEFAULT_APP_SETTINGS,

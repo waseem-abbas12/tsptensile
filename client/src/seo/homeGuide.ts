@@ -45,7 +45,7 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
     {
       h2: "Areas we serve in Lahore, Islamabad and Rawalpindi",
       paras: [
-        "In Lahore we work from our workshop on Ferozepur Road and cover areas such as DHA, Bahria Town, Johar Town and Gulberg. In Islamabad and Rawalpindi we work from our G-12/4 workshop near Suzuki Stop. We are open 24 hours on 0302 4001063.",
+        "In Lahore we work from our workshop on Ferozepur Road and cover areas such as DHA, Bahria Town, Johar Town and Gulberg. In Islamabad and Rawalpindi we work from our G-12/4 workshop near Suzuki Stop. We also take projects in Karachi, Multan, Peshawar, Sialkot and Faisalabad, served from those two workshops with no local office there. We are open 24 hours on 0302 4001063.",
       ],
       links: [
         ["/tensile-shade-lahore", "Tensile shade in Lahore"],
@@ -57,6 +57,11 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
         ["/car-parking-shades-lahore", "Car parking shades in Lahore"],
         ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"],
         ["/car-parking-shades-rawalpindi", "Car parking shades in Rawalpindi"],
+        ["/car-parking-shades-karachi", "Car parking shades in Karachi"],
+        ["/car-parking-shades-multan", "Car parking shades in Multan"],
+        ["/car-parking-shades-peshawar", "Car parking shades in Peshawar"],
+        ["/car-parking-shades-sialkot", "Car parking shades in Sialkot"],
+        ["/car-parking-shades-faisalabad", "Car parking shades in Faisalabad"],
       ],
     },
     {
@@ -74,7 +79,7 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
         ["/double-side-parking-shade", "Double-side parking shade"],
         ["/factory-parking-shade", "Factory parking shade"],
       ],
-      figs: [{ src: "/images/project_cantilever_parking.jpg", alt: "Cantilever car parking shade in PVC tensile fabric built by TSP Tensile", caption: "A cantilever car parking shade: posts on one side keep the front of the car free." }],
+      figs: [{ src: "/images/project_cantilever_parking.webp", alt: "Cantilever car parking shade in PVC tensile fabric built by TSP Tensile", caption: "A cantilever car parking shade: posts on one side keep the front of the car free." }],
     },
     {
       h2: "Fabric shade or sheet roof over your car?",
@@ -95,7 +100,7 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
       ],
       links: [
         ["/clean-tensile-shade", "How to clean a tensile shade"],
-        ["/tensile-fabric-replacement", "Tensile fabric replacement"],
+        ["/tensile-fabric-replacement", "New shade to replace an old one"],
         ["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"],
       ],
     },
@@ -144,9 +149,9 @@ export const PARKING_DESIGNS: GuideSection = {
     "We build four parking shed designs, and the right one depends on the wall, the driveway width and how many cars you park. Our engineer confirms the choice at a free site survey.",
   ],
   figs: [
-    { src: "/images/project_cantilever_parking.jpg", alt: "Cantilever tensile parking shed over two cars with no post in front of the cars", caption: "Cantilever parking shed: the posts stand to one side, so nothing blocks the front of the car.", link: ["/cantilever-parking-shade", "Cantilever parking shade"] },
+    { src: "/images/project_cantilever_parking.webp", alt: "Cantilever tensile parking shed over two cars with no post in front of the cars", caption: "Cantilever parking shed: the posts stand to one side, so nothing blocks the front of the car.", link: ["/cantilever-parking-shade", "Cantilever parking shade"] },
     { src: "/images/project_residential_gate.jpg", alt: "Wall mounted fabric shade over a house gate and car in Lahore", caption: "Wall mounted shade: the house wall carries one side, so it suits a narrow driveway.", link: ["/wall-mounted-shade-lahore", "Wall mounted shade"] },
     { src: "/images/project_villa_driveway.jpg", alt: "Fabric shade over a narrow side driveway of a house", caption: "A narrow side driveway covered with a fabric shade. For one or two cars in a free-standing bay we build 4-post sheds.", link: ["/two-car-parking-shade", "Two car parking shade (4-post)"] },
-    { src: "/images/luxury_car_parking.jpg", alt: "Rows of tensile parking shades over a commercial car park", caption: "Rows of tensile shades over a commercial car park. Double-side sheds cover bays on both sides of one row of posts.", link: ["/double-side-parking-shade", "Double-side parking shade"] },
+    { src: "/images/luxury_car_parking.webp", alt: "Rows of tensile parking shades over a commercial car park", caption: "Rows of tensile shades over a commercial car park. Double-side sheds cover bays on both sides of one row of posts.", link: ["/double-side-parking-shade", "Double-side parking shade"] },
   ],
 };

@@ -1,5 +1,5 @@
 // TSP Tensile Structures Pakistan — Progressive Web App Service Worker
-const CACHE_NAME = "tsp-tensile-v2";
+const CACHE_NAME = "tsp-tensile-v3";
 const STATIC_ASSETS = [
   "/",
   "/index.html",
@@ -8,10 +8,10 @@ const STATIC_ASSETS = [
   "/favicon-192x192.png",
   "/favicon-512x512.png",
   "/apple-touch-icon.png",
-  "/images/hero.jpg",
-  "/images/commercial.jpg",
-  "/images/walkway.jpg",
-  "/images/detail.jpg"
+  "/images/hero.webp",
+  "/images/commercial.webp",
+  "/images/walkway.webp",
+  "/images/detail.webp"
 ];
 
 // Install: Precache shell assets

@@ -1,3 +1,4 @@
+import { GuideBlock } from "@/components/GuideBlock";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowUpRight, Quote } from "lucide-react";
@@ -10,14 +11,14 @@ const milestones = [
   { year: "2014", text: "Moved to SAJCO (Shibh Al-Jazira Contracting Company) as Erection Engineer — deepened expertise in structural fabrication and site coordination." },
   { year: "2016", text: "Returned to Pakistan. Joined Sarwar & Company as Structural Foreman — contributed to the KOTO Hydro Power Project." },
   { year: "2018", text: "In-Charge of Structural Erection & Fabrication at FWO (Frontier Works Organization) — overseeing full site execution." },
-  { year: "2019", text: "Joined Descon Engineering Ltd. as Foreman — applying 10+ years of Pakistan and Saudi experience to landmark engineering projects." },
-  { year: "2025", text: "120+ tensile and shade projects delivered across Pakistan's most prestigious housing societies, corporations, hospitals and government institutions." },
+  { year: "2019", text: "Joined Descon Engineering Ltd. as Foreman — applying his Pakistan and Saudi experience to landmark engineering projects." },
+  { year: "2025", text: "100+ tensile and shade projects delivered across Pakistan's most prestigious housing societies, corporations, hospitals and government institutions." },
 ];
 
 export default function CeoPage() {
   useSEO({
     title: "Engr. Shaukat Rauf - Founder & CEO | TSP Tensile Pakistan",
-    description: "Meet Engr. Shaukat Rauf, Founder & CEO of TSP Tensile. 18+ years of mechanical and structural engineering experience across Haif Trading (Saudi Arabia), Descon, and FWO.",
+    description: "Meet Engr. Shaukat Rauf, Founder & CEO of TSP Tensile. 15+ years of mechanical and structural engineering experience across Haif Trading (Saudi Arabia), Descon, and FWO.",
     path: "/about/ceo",
     keywords: "shaukat rauf ceo, tsp tensile founder, structural tensile engineering expert pakistan",
     breadcrumbs: [
@@ -30,9 +31,9 @@ export default function CeoPage() {
   const ceo = content?.ceo || {
     name: "Engr. Shaukat Rauf",
     title: "Founder & Chief Executive",
-    intro: "Shaukat Rauf is a Mechanical & Architectural Engineering professional with 18+ years of experience spanning Saudi Arabia and Pakistan.",
-    years: "18+",
-    projects: "120+",
+    intro: "Shaukat Rauf is a Mechanical & Architectural Engineering professional with 15+ years of experience spanning Saudi Arabia and Pakistan.",
+    years: "15+",
+    projects: "100+",
     teamSize: "24",
     quotes: [],
   };
@@ -109,7 +110,7 @@ export default function CeoPage() {
               <h2>What TSP Tensile Structures is building toward.</h2>
             </motion.div>
             <motion.div className="ceo-vision-text" variants={fadeUp}>
-              <p>With 8 years of hands-on structural engineering in Saudi Arabia — working with companies like Haif Trading & Contracting and SAJCO — and 10+ years of Pakistan-based project execution at Sarwar & Company, FWO and Descon Engineering, Shaukat Rauf brings unmatched depth to every TSP project.</p>
+              <p>With 15+ years across hands-on structural engineering in Saudi Arabia (Haif Trading & Contracting and SAJCO) and project execution in Pakistan (Sarwar & Company, FWO and Descon Engineering), Shaukat Rauf brings unmatched depth to every TSP project.</p>
               <p>His core expertise spans the full value chain: structural steel erection, PVC fabric cutting and hot-air welding, membrane tensioning, aluminium channel fixing, MS pipe and truss planning — all carried out in-house, by a team he has built and trained personally.</p>
               <p>His vision for TSP is a practice where international-grade engineering standards meet Pakistani site realities — delivering tensile and shade structures for housing societies, corporates, hospitals, defence establishments and private clients that are built to last.</p>
             </motion.div>
@@ -150,6 +151,7 @@ export default function CeoPage() {
           </motion.div>
         </div>
       </section>
+      <GuideBlock path="/about/ceo" />
     </div>
   );
 }

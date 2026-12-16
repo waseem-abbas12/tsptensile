@@ -20,7 +20,7 @@ const VIDEOS: VideoItem[] = [
     title: "Cantilever Parking Shade · Wind Load & Rain Runoff Test",
     category: "Car Parking Shade",
     location: "DHA Phase 6, Lahore",
-    poster: "/images/luxury_car_parking.jpg",
+    poster: "/images/luxury_car_parking.webp",
     videoUrl: "https://m-a-tensile.vercel.app/assets/imgs/M.ATensil/videos/vedio1.mp4",
     duration: "0:45",
     feature: "140 km/h Wind Certified",
@@ -30,7 +30,7 @@ const VIDEOS: VideoItem[] = [
     title: "Luxury Swimming Pool Tensile Membrane Installation",
     category: "Pool Shade Structure",
     location: "Bahria Town, Islamabad",
-    poster: "/images/luxury_pool.jpg",
+    poster: "/images/luxury_pool.webp",
     videoUrl: "https://m-a-tensile.vercel.app/assets/imgs/M.ATensil/videos/vedio2.mp4",
     duration: "0:38",
     feature: "100% UV & Heat Block",
@@ -83,9 +83,13 @@ export function VideoGallerySection() {
                 <img
                   src={item.poster}
                   alt={item.title}
+                  width={1376}
+                  height={768}
+                  loading="lazy"
+                  decoding="async"
                   className="video-poster-img"
                   onError={(e) => {
-                    (e.currentTarget as HTMLImageElement).src = "/images/hero.jpg";
+                    (e.currentTarget as HTMLImageElement).src = "/images/hero.webp";
                   }}
                 />
                 <div className="video-overlay-gradient"></div>

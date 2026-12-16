@@ -1,3 +1,4 @@
+import { GuideBlock } from "@/components/GuideBlock";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowUpRight } from "lucide-react";
@@ -7,8 +8,8 @@ import { useSEO } from "@/hooks/useSEO";
 import { ZoomableImage } from "@/components/ZoomableImage";
 
 const images = {
-  detail: "/images/detail.jpg",
-  walkway: "/images/walkway.jpg",
+  detail: "/images/detail.webp",
+  walkway: "/images/walkway.webp",
 };
 
 const materials = [
@@ -138,6 +139,7 @@ export default function EngineeringPage() {
           </motion.div>
         </motion.div>
       </section>
+      <GuideBlock path="/engineering" />
     </div>
   );
 }

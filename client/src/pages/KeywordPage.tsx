@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "wouter";
 import { ArrowUpRight, Minus, Plus, Phone } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
-import { SITE, type SeoRoute } from "@/seo/site";
+import { SITE, bandAfter, imgDims, type SeoRoute } from "@/seo/site";
 
 /** Renders a keyword landing page from the SEO registry (same text the prerender writes). */
 export default function KeywordPage({ route }: { route: SeoRoute }) {
@@ -23,6 +23,10 @@ export default function KeywordPage({ route }: { route: SeoRoute }) {
         <img
           src={p.image}
           alt={p.h1}
+          width={imgDims(p.image)[0]}
+          height={imgDims(p.image)[1]}
+          fetchPriority="high"
+          decoding="async"
           style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", opacity: 0.28 }}
         />
         <div className="container page-hero-content" style={{ position: "relative" }}>
@@ -42,7 +46,7 @@ export default function KeywordPage({ route }: { route: SeoRoute }) {
 
       <section style={{ padding: "70px 0", background: "var(--paper)" }}>
         <div className="container" style={{ maxWidth: 860 }}>
-          {p.sections.map((s) => (
+          {p.sections.map((s, si) => (
             <div key={s.h2} style={{ marginBottom: 40 }}>
               <h2 style={{ fontFamily: "var(--serif)", fontWeight: 500, fontSize: "clamp(24px,3vw,34px)", margin: "0 0 14px" }}>{s.h2}</h2>
               {s.paras?.map((t) => (
@@ -50,7 +54,7 @@ export default function KeywordPage({ route }: { route: SeoRoute }) {
               ))}
               {s.figs?.map((f) => (
                 <figure key={f.src} style={{ margin: "16px 0" }}>
-                  <img src={f.src} alt={f.alt} loading="lazy" style={{ width: "100%", height: "auto", borderRadius: 8 }} />
+                  <img src={f.src} alt={f.alt} width={imgDims(f.src)[0]} height={imgDims(f.src)[1]} loading="lazy" decoding="async" style={{ width: "100%", height: "auto", borderRadius: 8 }} />
                   <figcaption style={{ fontSize: 14, color: "var(--ink-soft)", marginTop: 6 }}>{f.caption}</figcaption>
                 </figure>
               ))}
@@ -58,6 +62,13 @@ export default function KeywordPage({ route }: { route: SeoRoute }) {
                 <ul style={{ color: "var(--ink-soft)", lineHeight: 1.75, fontSize: 16, paddingLeft: 20, margin: 0 }}>
                   {s.items.map((i) => <li key={i} style={{ marginBottom: 6 }}>{i}</li>)}
                 </ul>
+              )}
+              {bandAfter(si, p.sections.length) && (
+                <div style={{ margin: "28px 0 0", padding: "16px 18px", background: "var(--ivory)", border: "1px solid var(--line)", borderRadius: 8, display: "flex", gap: 12, flexWrap: "wrap", alignItems: "center" }}>
+                  <strong>Free site survey</strong>
+                  <a className="button button-solid" href={`tel:${SITE.phoneIntl}`} style={{ padding: "8px 16px", fontSize: 13 }}><Phone size={14} /> Call {SITE.phone}</a>
+                  <a className="button button-outline-dark" href={wa} target="_blank" rel="noopener noreferrer" style={{ border: "1px solid var(--ink)", padding: "8px 16px", fontSize: 13 }}>WhatsApp</a>
+                </div>
               )}
             </div>
           ))}

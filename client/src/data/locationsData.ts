@@ -79,9 +79,9 @@ const FABRICS: CityPricing[] = [
 ];
 
 const gallery = (city: string): CityProject[] => [
-  { title: "Cantilever car parking shade", type: "Car parking", area: "", location: city, image: "/images/project_cantilever_parking.jpg", description: "Posts on one side only, so cars drive in freely and doors open without hitting a column." },
+  { title: "Cantilever car parking shade", type: "Car parking", area: "", location: city, image: "/images/project_cantilever_parking.webp", description: "Posts on one side only, so cars drive in freely and doors open without hitting a column." },
   { title: "Porch shade for a house", type: "Residential", area: "", location: city, image: "/images/project_residence_porch.jpg", description: "Wall mounted or free-standing porch shade sized to the driveway and matched to the elevation." },
-  { title: "Tensile walkway canopy", type: "Commercial", area: "", location: city, image: "/images/walkway.jpg", description: "Covered walkways for entrances, schools and hospitals: shade in summer, dry path in the monsoon." },
+  { title: "Tensile walkway canopy", type: "Commercial", area: "", location: city, image: "/images/walkway.webp", description: "Covered walkways for entrances, schools and hospitals: shade in summer, dry path in the monsoon." },
 ];
 
 export const CITIES_DATA: Record<string, CityData> = {
@@ -242,7 +242,7 @@ export const CITIES_DATA: Record<string, CityData> = {
           "Margalla wind: ask for the post section, base plate, anchor bolts and footing size in writing, especially on open corner plots.",
           "Summer: a light coloured roof with open sides feels cooler than a low, closed-in one.",
           "Winter: clear wet leaves and pine needles off the fabric and out of any gutter, so water does not back up.",
-          "Buying from a parking shed manufacturer: ask who fabricates the frame and who comes back if the fabric needs re-tensioning. Ours is fabricated at our G-12/4 workshop.",
+          "Buying from a parking shed manufacturer: ask who fabricates the frame and where it is made. Ours is fabricated at our G-12/4 workshop.",
         ],
         links: [["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/cantilever-parking-shade", "Cantilever parking shed"], ["/tensile-shade-cost-factors", "What changes the cost of a parking shed"]],
       },
@@ -300,6 +300,46 @@ export const CITIES_DATA: Record<string, CityData> = {
     localProjects: gallery("Rawalpindi"),
     climateChallenge:
       "Rawalpindi’s narrow streets and tight driveways leave little room for columns, and the summer heat is intense. Wall mounted and cantilever designs keep the driveway clear, while coated PVC fabric handles both the heat and the monsoon rain.",
+    extraSections: [
+      {
+        h2: "Which design fits a narrow Rawalpindi driveway",
+        paras: [
+          "Many Rawalpindi houses sit on narrow plots where the driveway is only a little wider than the car. Measure the clear width between the side wall and the gate pillar, and the length from the gate to the house. One car needs about 3 m of width and 5 to 5.5 m of depth, and two cars side by side need about 5.5 to 6 m.",
+          "A wall mounted shade is fixed to a solid brick or RCC wall and leaves the floor free. A cantilever shade puts the posts on one side, so the car drives in without a column in front. A slim two-post frame is the fallback when a wall is too weak. Our engineer confirms the choice on site.",
+        ],
+        links: [["/wall-mounted-shade-lahore", "Wall mounted shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/car-porch-shade-rawalpindi", "Car porch shade in Rawalpindi"]],
+      },
+      {
+        h2: "Older houses and wall strength",
+        paras: [
+          "Houses in Saddar, Cantt, Satellite Town and Westridge were built over many decades, and wall quality varies from house to house. Before a shade is designed, the engineer checks the brickwork, the wall height and whether the wall is shared with a neighbour. A weak or shared wall gets a steel back-frame or a separate column instead of a bracket fixing.",
+        ],
+      },
+      {
+        h2: "How a survey works when we come from Islamabad",
+        paras: [
+          "Rawalpindi is served from our Islamabad workshop in G-12/4, near Suzuki Stop. We book the free site survey at a time that suits you. The engineer measures the space, checks the wall or ground for footings, notes the sun direction and rain run-off, and discusses design and fabric colour. A written quotation follows, with the structural warranty terms up to 15 years.",
+          "The steel frame is then made and painted in the Islamabad workshop, while the international grade PVC fabric is cut and welded to pattern. On site the footings go in first, then the frame, and the fabric is tensioned last so it sheds rain and does not flap.",
+        ],
+        links: [["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"], ["/shade-installation-time", "How long installation takes"]],
+      },
+      {
+        h2: "Society and cantonment rules: ask first",
+        paras: [
+          "Bahria Town, DHA and cantonment areas each have their own rules on height and projection. Ask the society office for its written requirements before work starts, and bring them to the survey. We design the shade to what is allowed.",
+        ],
+        links: [["/car-shade-society-approval", "Car shade and society approval"]],
+      },
+      {
+        h2: "What to send for a free survey",
+        items: [
+          "Two or three photos of the spot: the driveway, the gate and the boundary wall.",
+          "The size of the plot or driveway, and how many cars you want to cover.",
+          "Your area or society name, such as Bahria Town, DHA, Chaklala or Satellite Town.",
+          "Send them on WhatsApp or call 0302 4001063; the line is open 24 hours.",
+        ],
+      },
+    ],
     whyChoosePoints: [
       { title: "Close to you", desc: "Our G-12/4 workshop serves Rawalpindi quickly for surveys and installation." },
       { title: "Designs for tight spaces", desc: "Wall mounted and cantilever shades that keep narrow driveways clear." },
