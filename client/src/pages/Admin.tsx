@@ -52,15 +52,15 @@ const ADMIN_PASSWORD = "formfield2026";
 
 // Built-in high-resolution project image presets for 1-click selection
 const IMAGE_PRESETS = [
-  { label: "Hero Flagship", path: "/images/hero.jpg" },
-  { label: "Commercial Canopy", path: "/images/commercial.jpg" },
-  { label: "Walkway Corridor", path: "/images/walkway.jpg" },
-  { label: "Luxury Cantilever Car Shade", path: "/images/luxury_car_parking.jpg" },
+  { label: "Hero Flagship", path: "/images/hero.webp" },
+  { label: "Commercial Canopy", path: "/images/commercial.webp" },
+  { label: "Walkway Corridor", path: "/images/walkway.webp" },
+  { label: "Luxury Cantilever Car Shade", path: "/images/luxury_car_parking.webp" },
   { label: "Industrial Warehouse PEB", path: "/images/project_industrial_warehouse.jpg" },
   { label: "Sports Padel Arena", path: "/images/project_sports_arena_padel.jpg" },
   { label: "Residential Villa Porch", path: "/images/project_residence_porch.jpg" },
   { label: "EV Charging Canopy", path: "/images/project_ev_charging_canopy.jpg" },
-  { label: "Engineering Joint Detail", path: "/images/detail.jpg" }
+  { label: "Engineering Joint Detail", path: "/images/detail.webp" }
 ];
 
 // ── Reusable Input Components ─────────────────────────────────────────────
@@ -922,7 +922,7 @@ function ProjectsSection() {
         type: "Car Parking",
         city: "Lahore",
         system: "German Mehler PVDF 900 GSM + Heavy Steel Mast",
-        image: "/images/luxury_car_parking.jpg",
+        image: "/images/luxury_car_parking.webp",
         year: "2025",
         area: "1,200 sq.ft",
         description: "Custom turnkey cantilever tensile shade engineered for high-wind deflection and thermal comfort."
@@ -989,7 +989,7 @@ function ProjectsSection() {
                   src={p.image}
                   alt=""
                   style={{ width: "42px", height: "42px", objectFit: "cover", borderRadius: "6px", border: "1px solid #E2E8F0" }}
-                  onError={(e) => { (e.target as HTMLImageElement).src = "/images/hero.jpg"; }}
+                  onError={(e) => { (e.target as HTMLImageElement).src = "/images/hero.webp"; }}
                 />
                 <div>
                   <strong>{p.title}</strong>

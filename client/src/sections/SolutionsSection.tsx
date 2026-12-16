@@ -9,7 +9,7 @@ import {
 import { ZoomableImage } from "@/components/ZoomableImage";
 
 const images = {
-  pool: "/images/commercial.jpg",
+  pool: "/images/commercial.webp",
 };
 
 const solutionItems = [

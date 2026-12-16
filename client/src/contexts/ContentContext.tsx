@@ -142,10 +142,10 @@ export interface SiteContent {
 }
 
 const DEFAULT_IMAGES = {
-  hero: "/images/hero.jpg",
-  pool: "/images/commercial.jpg",
-  walkway: "/images/walkway.jpg",
-  detail: "/images/detail.jpg",
+  hero: "/images/hero.webp",
+  pool: "/images/commercial.webp",
+  walkway: "/images/walkway.webp",
+  detail: "/images/detail.webp",
 };
 
 export const DEFAULT_CALCULATOR_CONFIG: CalculatorConfig = {
@@ -347,7 +347,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Commercial",
       city: "Lahore",
       system: "Heavy Steel Cantilever · Architectural PVDF",
-      image: "/images/hero.jpg",
+      image: "/images/hero.webp",
       year: "2025",
       area: "850 m²",
       description: "Flagship luxury cantilevered tensile canopy sheltering executive fleet parking with zero front-column obstruction, 316 marine-grade stainless rigging, and 15-year weatherproofing."
@@ -358,7 +358,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Residential",
       city: "Islamabad",
       system: "Tubular Steel Arches · Curved PVC/PVDF",
-      image: "/images/project_cantilever_parking.jpg",
+      image: "/images/project_cantilever_parking.webp",
       year: "2025",
       area: "420 m²",
       description: "Custom-engineered arched cantilever tensile car parking structure for high-end residential estates, combining sleek white tubular framing with high UV-reflective membrane."
@@ -369,7 +369,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Commercial",
       city: "Lahore",
       system: "PTFE Membrane · Steel Mast Tensioning",
-      image: "/images/hero_luxury.jpg",
+      image: "/images/hero_luxury.webp",
       year: "2024",
       area: "560 m²",
       description: "Double-curved hyperbolic paraboloid white PTFE architectural membrane canopy suspended by tapered steel masts over a prestigious corporate campus entrance."
@@ -424,7 +424,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Residential",
       city: "Islamabad",
       system: "Hyperbolic Paraboloid · Tension Cable",
-      image: "/images/luxury_pool.jpg",
+      image: "/images/luxury_pool.webp",
       year: "2023",
       area: "180 m²",
       description: "Sculptural sail shade structure spanning private villa swimming pool and travertine deck in F-7 Islamabad, engineered for optimal seasonal sun protection."
@@ -435,7 +435,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Hospitality",
       city: "Rawalpindi",
       system: "PTFE Tensioned · Timber & Steel",
-      image: "/images/luxury_walkway.jpg",
+      image: "/images/luxury_walkway.webp",
       year: "2024",
       area: "95 m × 3.2 m",
       description: "Undulating covered tensile walkway connecting hotel suites with lush landscaped pavilions, filtering soft natural daylight while deflecting rain."
@@ -446,7 +446,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Government",
       city: "Lahore",
       system: "Heavy Steel · PVC Membrane",
-      image: "/images/hero.jpg",
+      image: "/images/hero.webp",
       year: "2023",
       area: "900 m²",
       description: "Custom tensile shade and cantilever canopy structures fabricated and installed at Pakistan Air Force base — engineered to defence-grade standards with heavy-duty galvanised steel frames and high-UV-resistant fabric."
@@ -457,7 +457,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Healthcare",
       city: "Lahore",
       system: "Cantilever Arch · Architectural Canopy",
-      image: "/images/commercial.jpg",
+      image: "/images/commercial.webp",
       year: "2023",
       area: "320 m²",
       description: "Patient-facing entrance canopy structure for Hamid Latif Hospital — providing full rain and sun protection at the main drop-off point, engineered for high foot-traffic and 24/7 operational durability."
@@ -468,7 +468,7 @@ export const DEFAULT_CONTENT: SiteContent = {
       type: "Government",
       city: "Lahore",
       system: "Bespoke Steel · Tensile & Fabric",
-      image: "/images/walkway.jpg",
+      image: "/images/walkway.webp",
       year: "2022",
       area: "Confidential",
       description: "Custom-designed shading and architectural tensile structures installed at Governor House, Lahore — fabricated and installed to exacting government specifications with premium-grade materials."

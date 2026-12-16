@@ -18,7 +18,8 @@ export interface SEOProps {
 const BASE_URL = "https://www.tsptensile.com";
 
 export function useSEO(props: SEOProps) {
-  const { path = "", keywords, ogImage = "/images/hero.jpg" } = props;
+  const { path = "", keywords } = props;
+  const ogImage = (props.ogImage ?? "/images/hero.jpg").replace(/\.webp$/, ".jpg");
   // The SEO registry (client/src/seo/site.ts) is the source of truth for registered pages,
   // so the client never overrides the prerendered title/description/schema with different text.
   const registered = routeFor(path || "/");

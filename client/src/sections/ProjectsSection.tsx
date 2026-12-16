@@ -83,7 +83,7 @@ export function ProjectsSection({ onQuoteOpen }: ProjectsSectionProps) {
               >
                 <div className="project-image" style={{ position: "relative" }}>
                   <ZoomableImage
-                    src={project.image || "/images/hero.jpg"}
+                    src={project.image || "/images/hero.webp"}
                     alt={project.title}
                     caption={`${project.title} — ${project.city} (${project.type})`}
                     zoomScale={2.4}

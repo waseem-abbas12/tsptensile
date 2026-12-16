@@ -79,7 +79,7 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
         ["/double-side-parking-shade", "Double-side parking shade"],
         ["/factory-parking-shade", "Factory parking shade"],
       ],
-      figs: [{ src: "/images/project_cantilever_parking.jpg", alt: "Cantilever car parking shade in PVC tensile fabric built by TSP Tensile", caption: "A cantilever car parking shade: posts on one side keep the front of the car free." }],
+      figs: [{ src: "/images/project_cantilever_parking.webp", alt: "Cantilever car parking shade in PVC tensile fabric built by TSP Tensile", caption: "A cantilever car parking shade: posts on one side keep the front of the car free." }],
     },
     {
       h2: "Fabric shade or sheet roof over your car?",
@@ -149,9 +149,9 @@ export const PARKING_DESIGNS: GuideSection = {
     "We build four parking shed designs, and the right one depends on the wall, the driveway width and how many cars you park. Our engineer confirms the choice at a free site survey.",
   ],
   figs: [
-    { src: "/images/project_cantilever_parking.jpg", alt: "Cantilever tensile parking shed over two cars with no post in front of the cars", caption: "Cantilever parking shed: the posts stand to one side, so nothing blocks the front of the car.", link: ["/cantilever-parking-shade", "Cantilever parking shade"] },
+    { src: "/images/project_cantilever_parking.webp", alt: "Cantilever tensile parking shed over two cars with no post in front of the cars", caption: "Cantilever parking shed: the posts stand to one side, so nothing blocks the front of the car.", link: ["/cantilever-parking-shade", "Cantilever parking shade"] },
     { src: "/images/project_residential_gate.jpg", alt: "Wall mounted fabric shade over a house gate and car in Lahore", caption: "Wall mounted shade: the house wall carries one side, so it suits a narrow driveway.", link: ["/wall-mounted-shade-lahore", "Wall mounted shade"] },
     { src: "/images/project_villa_driveway.jpg", alt: "Fabric shade over a narrow side driveway of a house", caption: "A narrow side driveway covered with a fabric shade. For one or two cars in a free-standing bay we build 4-post sheds.", link: ["/two-car-parking-shade", "Two car parking shade (4-post)"] },
-    { src: "/images/luxury_car_parking.jpg", alt: "Rows of tensile parking shades over a commercial car park", caption: "Rows of tensile shades over a commercial car park. Double-side sheds cover bays on both sides of one row of posts.", link: ["/double-side-parking-shade", "Double-side parking shade"] },
+    { src: "/images/luxury_car_parking.webp", alt: "Rows of tensile parking shades over a commercial car park", caption: "Rows of tensile shades over a commercial car park. Double-side sheds cover bays on both sides of one row of posts.", link: ["/double-side-parking-shade", "Double-side parking shade"] },
   ],
 };

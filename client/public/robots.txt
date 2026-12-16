@@ -3,4 +3,24 @@ Allow: /
 Disallow: /admin
 Disallow: /Admin
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin
+Disallow: /Admin
+
 Sitemap: https://www.tsptensile.com/sitemap.xml

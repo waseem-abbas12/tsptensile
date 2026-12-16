@@ -70,7 +70,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Car parking shades · Pakistan",
       h1: "Car Parking Shades in Pakistan",
       lead: "A car parking shade (many people call it a car parking shed) is a steel frame with a waterproof fabric roof that keeps your car out of the sun, rain and hail. It protects the paint, dashboard and tyres, and keeps the cabin cooler. We design, fabricate and install car parking shades in coated PVC fabric for homes, offices, plazas, schools, hospitals and housing societies, from our workshops in Lahore and Islamabad.",
-      image: "/images/project_cantilever_parking.jpg",
+      image: "/images/project_cantilever_parking.webp",
       sections: [
         { h2: "Parking shades for offices, plazas and factories", items: ["Offices and plazas: cantilever or double-side frames with columns on one line keep the lanes clear.","Factories and warehouses: long multi-bay shades for staff and visitor parking.","Hospitals and showrooms: wide spans with open sides and good drainage.","Each site is surveyed first so column positions suit traffic flow."] },
         { h2: "Choose the right design", items: [
@@ -256,7 +256,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Tensile shades · Islamabad",
       h1: "Tensile Shade in Islamabad",
       lead: "Islamabad’s weather asks more of a shade than most cities: strong gusts, spring hail and very heavy monsoon rain. Our tensile shades for Islamabad homes, offices, schools and restaurants are designed for all three, and made at our workshop in G-12/4.",
-      image: "/images/hero_flagship.jpg",
+      image: "/images/hero_flagship.webp",
       sections: [
         { h2: "Built for the capital’s weather", items: [
           "Higher fabric tension so the shade does not flap in gusts.",
@@ -428,7 +428,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Shades · Schools and factories",
       h1: "Bus and Van Shelter Shades for Schools and Factories",
       lead: "A bus or van shelter at a school or factory keeps students and staff out of the sun and rain while they wait and board. It should run along the boarding side of the bay, leave the vehicle doors clear, be tall enough for buses and coasters, and have light for early and late shifts. These are the points we plan at the site survey.",
-      image: "/images/hero_flagship.jpg",
+      image: "/images/hero_flagship.webp",
       sections: [
         { h2: "Where the shelter goes", items: [
           "Along the boarding side, so people step from shade straight into the vehicle.",
@@ -494,7 +494,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "PVC fabric shades · Lahore",
       h1: "PVC Fabric Shade in Lahore",
       lead: "PVC fabric is a strong polyester base cloth coated with PVC on both sides. Stretched over a steel frame it becomes a shade that keeps out rain completely, blocks UV and reflects heat. It is the fabric behind almost every good car parking and porch shade in Lahore.",
-      image: "/images/detail.jpg",
+      image: "/images/detail.webp",
       sections: [
         { h2: "What makes PVC fabric work", items: [
           "Waterproof coating: no leaks in the monsoon.",
@@ -668,7 +668,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Waterproof · Heat proof",
       h1: "Waterproof & Heat Proof Car Roof Shade",
       lead: "Many people search for a ‘car roof shade’ or ‘waterproof shade’ after a cheap one leaked or faded in its first monsoon. A shade is only truly waterproof and heat proof when three things are right: the fabric, the slope and the tension.",
-      image: "/images/luxury_car_parking.jpg",
+      image: "/images/luxury_car_parking.webp",
       sections: [
         { h2: "1. The fabric", paras: [
           "Coated PVC tensile fabric is fully waterproof and blocks UV. Shade net and thin tarpaulin are not: net lets rain straight through, and tarpaulin cracks and fades in the sun.",
@@ -704,7 +704,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Commercial parking",
       h1: "Double Side Car Parking Shade",
       lead: "A double-side (T-type or Y-type) parking shade has a single row of posts down the middle and a roof that reaches out on both sides. It covers two rows of cars with half the posts, keeps the driving aisle clear and is the most efficient design for offices, plazas, hospitals and society parking.",
-      image: "/images/project_cantilever_parking.jpg",
+      image: "/images/project_cantilever_parking.webp",
       sections: [
         { h2: "Why it suits large parking", items: [
           "Two rows of cars per row of posts.",
@@ -761,7 +761,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Cantilever shades",
       h1: "Cantilever Car Parking Shade",
       lead: "In a cantilever shade the posts stand on one side and the roof reaches out over the cars. Nothing blocks the front, so cars drive in freely and doors open without hitting a column — which is why it is the most requested design for busy parking.",
-      image: "/images/project_cantilever_parking.jpg",
+      image: "/images/project_cantilever_parking.webp",
       sections: [
         { h2: "Cantilever parking shed: what to check before you order", items: ["Back foundation: the posts take the full load of the overhang, so foundation depth and size matter more than the fabric.","Overhang length: it is set by the number of cars and the clear width needed to open doors.","Slope and drainage: the roof must shed rain toward the back, with a clear route for water.","Wind and hail: a tensile parking shed needs correct tension and slope so gusts and hail do not damage the fabric.","Gate and wall clearance: check the gate swing and any boundary wall before fixing the post positions."] },
         { h2: "When to choose cantilever", items: [
@@ -850,7 +850,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Tensile structures · Islamabad",
       h1: "Tensile Structures in Islamabad",
       lead: "Tensile structures cover entrances, walkways, courtyards and rooftops with a light fabric roof. In Islamabad the design must also handle gusty wind, hail and heavy rain, which shapes every decision from fabric tension to foundations.",
-      image: "/images/luxury_walkway.jpg",
+      image: "/images/luxury_walkway.webp",
       sections: [
         { h2: "What we build in Islamabad", items: [
           "Office and plaza entrance canopies in Blue Area and the sectors.",
@@ -967,7 +967,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Sail & hyper shades",
       h1: "Sail Shade & Hyper Shade",
       lead: "Sail shades are triangular or four-cornered fabric sails stretched between posts or walls, with corners set at different heights so the fabric twists into a strong, modern shape (a ‘hyper’ or hyperbolic paraboloid). They are popular for café seating, rooftops, lawns and modern houses.",
-      image: "/images/hero_luxury.jpg",
+      image: "/images/hero_luxury.webp",
       sections: [
         { h2: "Where sails work best", items: [
           "Café and restaurant outdoor seating.",
@@ -1022,7 +1022,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Schools · Mosques",
       h1: "School & Mosque Shades",
       lead: "Children in a summer assembly and worshippers in a Jummah courtyard need the same thing: a large, cool, dry area with as few columns as possible. Tensile fabric shades cover big spaces with little steel and let soft daylight through.",
-      image: "/images/commercial.jpg",
+      image: "/images/commercial.webp",
       sections: [
         { h2: "For schools", items: [
           "Assembly-area and playground shades.",
@@ -1090,7 +1090,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Car parking shades · Bahria Town Lahore",
       h1: "Car Parking Shade in Bahria Town Lahore",
       lead: "Bahria Town Lahore mixes 5 and 10 marla homes with larger villas, and each needs a different kind of car shade. A small home needs cover without blocking a short driveway; a villa needs a shade that suits its front. We plan both, using waterproof PVC tensile fabric and steel frames made in our own Lahore workshop.",
-      image: "/images/luxury_car_parking.jpg",
+      image: "/images/luxury_car_parking.webp",
       sections: [
         { h2: "Homes vs villas", items: [
           "5 marla homes: a wall mounted shade keeps the short driveway free of posts.",
@@ -1178,7 +1178,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Commercial parking shades · Gulberg",
       h1: "Car Parking Shade in Gulberg, Lahore",
       lead: "Gulberg is offices, plazas, banks and restaurants, and their parking is used by staff and customers all day. A commercial parking shade here has to cover rows of cars, leave the driving lane free and look tidy from Main Boulevard or MM Alam Road. We design double-side and cantilever shades for exactly that.",
-      image: "/images/commercial.jpg",
+      image: "/images/commercial.webp",
       sections: [
         { h2: "Designs for commercial parking", items: [
           "Double-side parking shade: one row of posts in the middle, cars park on both sides.",
@@ -1329,7 +1329,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Umbrella shades",
       h1: "Tensile Umbrella Shade",
       lead: "An umbrella shade is a fabric canopy held up by one central post, like a large, permanent umbrella. With nothing at the edges, people can sit and walk freely underneath, which is why umbrellas are popular for café seating, lawns, rooftops, school grounds and small kiosks.",
-      image: "/images/hero_luxury.jpg",
+      image: "/images/hero_luxury.webp",
       sections: [
         { h2: "Where umbrella shades work", items: [
           "Café and restaurant outdoor seating.",
@@ -1399,7 +1399,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Arch parking shades",
       h1: "Arch Car Parking Shade",
       lead: "An arch is one of the most popular car parking shed designs for modern homes: it uses curved steel members so the fabric rises in a smooth bow over the cars instead of sitting flat or peaked. The curve suits modern house elevations, glass-fronted offices and plazas, and it gives the fabric a natural shape for tension and rain run-off. It can be built as a single bay, a long row or a double-side layout.",
-      image: "/images/luxury_car_parking.jpg",
+      image: "/images/luxury_car_parking.webp",
       sections: [
         { h2: "Why people choose an arch", items: [
           "A soft, modern line that matches curved balconies, glass and cladding.",
@@ -1433,7 +1433,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Walkway canopies",
       h1: "Walkway Canopy & Covered Walkways",
       lead: "A covered walkway keeps people dry and out of the sun on the short walks they make every day: gate to classroom, car park to hospital ward, office block to canteen. A tensile walkway canopy does this with slim steel posts and a tensioned fabric roof, so the path stays bright and open rather than dark like a tin-roofed corridor.",
-      image: "/images/walkway.jpg",
+      image: "/images/walkway.webp",
       sections: [
         { h2: "Where covered walkways help most", items: [
           "Schools and colleges: gate to blocks, and between buildings.",
@@ -1541,7 +1541,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Hospitals & clinics",
       h1: "Hospital Parking Shade & Drop-off Canopy",
       lead: "At a hospital, shade is not about looks first. Patients are helped out of cars, elderly visitors wait for a ride, and ambulances need a clear, covered bay at emergency. A tensile shade over the parking, the drop-off point and the path to the door keeps people out of the sun and rain at the moment they are least able to cope with it.",
-      image: "/images/walkway.jpg",
+      image: "/images/walkway.webp",
       sections: [
         { h2: "Areas we cover at hospitals", items: [
           "Patient drop-off and pick-up lane in front of the main entrance.",
@@ -1578,7 +1578,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Car showrooms & dealers",
       h1: "Showroom Car Shade for Display Bays",
       lead: "Cars parked outside a showroom sell better when the paint shines and the seats are cool to sit in. Hours of direct sun fade paint, crack dashboards and leave a thin layer of dust on every car. A tensile shade over the outdoor display area protects the stock and also works as a sign for the business, because a clean fabric roof is seen from the main road.",
-      image: "/images/luxury_car_parking.jpg",
+      image: "/images/luxury_car_parking.webp",
       sections: [
         { h2: "Keep the cars visible", paras: [
           "A showroom shade should not hide the cars. Cantilever designs carry the fabric from posts at the back, so there are no columns at the front edge and buyers see the whole line of cars from the road. Bay widths are planned so that cars can be moved in and out for test drives without moving the others.",
@@ -1808,7 +1808,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Fabric guide",
       h1: "PVC vs PVDF Tensile Fabric",
       lead: "When you ask for a quotation you may hear two names: PVC fabric and PVDF fabric. Both are the same kind of strong polyester base cloth coated with PVC; the difference is the thin top coat on the surface. That top coat decides how quickly dust sticks, how white the shade stays and how easy it is to clean. Here is what the choice means in plain words for a shade in Pakistan.",
-      image: "/images/detail.jpg",
+      image: "/images/detail.webp",
       sections: [
         { h2: "Standard PVC coated fabric", paras: [
           "Our standard fabric is international grade PVC coated tensile fabric: waterproof, heat proof and UV-protected. It suits most car parking, porch and walkway shades and performs well for many years with correct tension and basic care.",
@@ -2081,7 +2081,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Quotation guide",
       h1: "Tensile Shade Cost: What Changes the Quotation",
       lead: "The first question most people ask is how much a shade will cost. An honest answer needs a look at the site, because two shades covering the same number of cars can be built very differently. This guide explains the factors that change a quotation, so you can compare offers fairly and decide where it makes sense to spend and where to save. We give a written quotation only after a free site survey.",
-      image: "/images/engineering_detail.jpg",
+      image: "/images/engineering_detail.webp",
       sections: [
         { h2: "Car parking shed cost: what it depends on", items: ["Number of cars covered and the span of each bay.","Design: cantilever, 4-post, wall mounted or double-side.","Fabric grade and colour.","Foundation type for your soil and wind exposure.","Site access, working height and the number of days on site."] },
         { h2: "What decides the cost of a tensile shade?", paras: [
@@ -2195,7 +2195,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Farmhouses · Islamabad and Lahore",
       h1: "Farmhouse Parking Shade for Family and Guest Cars",
       lead: "A farmhouse parking shade works harder than a porch shade in town. The ground is open, so wind hits it from every side; guest cars arrive in numbers for weddings and weekends; and the shade is often the first thing visitors see from the gate. We design farmhouse parking shades for Park Road and Chak Shahzad in Islamabad and for farmhouses around Lahore, built for open-site wind and planned around how the farmhouse is actually used.",
-      image: "/images/luxury_car_parking.jpg",
+      image: "/images/luxury_car_parking.webp",
       sections: [
         { h2: "Plan for everyday cars and event days", paras: [
           "Most farmhouses have two kinds of parking: the family’s own cars near the house, and guest parking that fills up on event days. We usually suggest a well-finished shade for the family cars and a longer, simpler row for guests. A double-side frame, with one line of posts in the middle and cars on both sides, covers the most cars for the least ground.",
@@ -2275,7 +2275,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Plaza parking · Lahore",
       h1: "Plaza Parking Shade in Lahore",
       lead: "A plaza parking shade covers tenant and visitor bays with a tensile fabric roof on steel posts, so cars stay dry and shaded through the day. The layout is planned around how people park: double-side rows where the bays share one line of posts, clear lanes for turning, and drainage that carries monsoon water away from the bays. Send us your plot plan, the number of bays and the entry point, and we will confirm the layout at the free site survey.",
-      image: "/images/commercial.jpg",
+      image: "/images/commercial.webp",
       sections: [
         { h2: "Plan the bays first", items: [
           "Count tenant bays and visitor bays separately, because visitors need easy entry from the road.",
@@ -2313,7 +2313,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Tall vehicles · Parking shade",
       h1: "Parking Shade for SUVs, Vans and Coasters",
       lead: "A parking shade for a van, a coaster or a school bus needs more clear height and a wider bay than a car shade, or the roof will catch the vehicle or block the entry. We set the height from the tallest vehicle that will use the bay, then add room for roof racks and the wind we expect at the site.",
-      image: "/images/project_cantilever_parking.jpg",
+      image: "/images/project_cantilever_parking.webp",
       sections: [
         { h2: "Height: measure the tallest vehicle", items: [
           "Measure the roof height of the tallest vehicle, with its load and any roof rack.",
@@ -2353,7 +2353,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Approvals · Society parking",
       h1: "Car Shade Approval: What to Ask DHA, Bahria and CDA",
       lead: "Many societies and development authorities may ask for approval before a car shade is built, but the rules, the forms and the limits on height and projection differ from one society to another. Ask the society office for its current written rules, then bring those rules and your site plan to the free survey so the design fits them from the start.",
-      image: "/images/engineering_detail.jpg",
+      image: "/images/engineering_detail.webp",
       sections: [
         { h2: "Questions to ask the society office", items: [
           "Is a car shade allowed in front of the house, on the driveway, or only inside the plot line?",
@@ -2396,7 +2396,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "Rooftops · Tanks & inverters",
       h1: "Rooftop Water Tank and Solar Inverter Shade",
       lead: "A rooftop water tank or solar inverter shade is a small tensile canopy fixed over the equipment so direct summer sun no longer heats the water or the electronics. It keeps tank water noticeably cooler, protects inverters, batteries and cables from sun and rain, and leaves open sides and enough height for plumbers and technicians to work. We survey the roof, then design a light steel frame fixed to columns or the roof slab and cover it with waterproof PVC tensile fabric.",
-      image: "/images/engineering_detail.jpg",
+      image: "/images/engineering_detail.webp",
       sections: [
         { h2: "Why shade a rooftop tank or inverter?", items: [
           "Water tanks in full sun get hot in May and June; a fabric roof blocks the direct sun on the tank and lid.",
@@ -2558,7 +2558,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       eyebrow: "School bus & van parking",
       h1: "School Bus and Van Parking Shade",
       lead: "A school bus or van parking shade keeps vehicles cool and dry while they wait for the morning drop-off, and protects seats and paint from sun. These vehicles are long and tall, so the bays need more length and clear height than a car shade. The layout is set on a free site survey before any steel is cut, and we give a written quotation afterwards.",
-      image: "/images/project_cantilever_parking.jpg",
+      image: "/images/project_cantilever_parking.webp",
       sections: [
         { h2: "Bay length and layout", items: [
           "Measure the longest bus or coaster you will park, then add space at both ends for doors and turning.",
@@ -2925,9 +2925,11 @@ const APP_ROUTES: SeoRoute[] = [
 
 // Phone number in the Google result itself (title / meta description), so a searcher
 // can call before opening the site. Keeps guard limits: title <= 65, description 70-160.
+// 2026-12-16: phone dropped from these titles (not top-5, no change logged in the last 7 days).
+const NO_TITLE_PHONE = new Set(["/about", "/about/ceo", "/double-side-parking-shade", "/padel-court-shade", "/pvc-fabric-shade-lahore", "/school-and-mosque-shades", "/swimming-pool-shade"]);
 function withSerpPhone(r: SeoRoute): SeoRoute {
   let title = r.title;
-  if (!title.includes(SITE.phone) && (title + " | " + SITE.phone).length <= 60) title = `${title} | ${SITE.phone}`;
+  if (!NO_TITLE_PHONE.has(r.path) && !title.includes(SITE.phone) && (title + " | " + SITE.phone).length <= 60) title = `${title} | ${SITE.phone}`;
   let description = r.description;
   if (description.indexOf(SITE.phone) < 0 || description.indexOf(SITE.phone) > 60) {
     // drop a trailing sentence that only carries the phone, then lead with it
@@ -3035,7 +3037,7 @@ const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 
 export function headHtml(route: SeoRoute) {
   const url = `${SITE.url}${route.path === "/" ? "/" : route.path}`;
-  const img = `${SITE.url}${route.page?.image || SITE.image}`;
+  const img = `${SITE.url}${(route.page?.image || SITE.image).replace(/\.webp$/, ".jpg")}`; // social crawlers get the JPG original
   return [
     `<title>${esc(route.title)}</title>`,
     `<meta name="description" content="${esc(route.description)}" />`,
@@ -3056,7 +3058,8 @@ export function headHtml(route: SeoRoute) {
 }
 
 /** Static HTML placed inside #root so crawlers read the content before JS runs. Same text the app renders. */
-const figHtml = (figs?: Fig[]) => (figs || []).map((f) => `<figure><img src="${f.src}" alt="${esc(f.alt)}" width="1024" height="449" loading="lazy"><figcaption>${esc(f.caption)}${f.link ? ` <a href="${f.link[0]}">${esc(f.link[1])}</a>` : ""}</figcaption></figure>`).join("");
+export const imgDims = (src: string): [number, number] => (/project_cantilever_parking\./.test(src) ? [1200, 896] : [1376, 768]);
+const figHtml = (figs?: Fig[]) => (figs || []).map((f) => `<figure><img src="${f.src}" alt="${esc(f.alt)}" width="${imgDims(f.src)[0]}" height="${imgDims(f.src)[1]}" loading="lazy" decoding="async"><figcaption>${esc(f.caption)}${f.link ? ` <a href="${f.link[0]}">${esc(f.link[1])}</a>` : ""}</figcaption></figure>`).join("");
 export function bodyHtml(route: SeoRoute) {
   const link = ([href, label]: [string, string]) => `<li><a href="${href}">${esc(label)}</a></li>`;
   const nav = `<nav><a href="/">TSP Tensile</a> · <a href="/car-parking-shades">Car parking shades</a> · <a href="/pvc-fabric-shades">PVC fabric shades</a> · <a href="/solutions">Solutions</a> · <a href="/projects">Projects</a> · <a href="/locations">Locations</a> · <a href="/contact">Contact</a> · <a href="tel:${SITE.phoneIntl}">${SITE.phone}</a></nav>`;
@@ -3073,14 +3076,14 @@ export function bodyHtml(route: SeoRoute) {
     const band = `<p><strong>Free site survey:</strong> <a href="tel:${SITE.phoneIntl}">Call ${SITE.phone}</a> · <a href="https://wa.me/${SITE.whatsapp}">WhatsApp us</a> (open 24 hours)</p>`;
     const secs = p.sections.map((s, si) => `<h2>${esc(s.h2)}</h2>${(s.paras || []).map((x) => `<p>${esc(x)}</p>`).join("")}${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}${figHtml(s.figs)}${bandAfter(si, p.sections.length) ? band : ""}`).join("");
     const faqs = p.faqs.length ? `<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}` : "";
-    const img = p.image ? `<img src="${p.image}" alt="${esc(p.h1)}" width="1200" height="800" loading="eager">` : "";
+    const img = p.image ? `<img src="${p.image}" alt="${esc(p.h1)}" width="${imgDims(p.image)[0]}" height="${imgDims(p.image)[1]}" loading="eager" fetchpriority="high">` : "";
     return `${nav}<main><p>${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lead)}</p>${img}${secs}${faqs}<h2>Related</h2><ul>${p.links.map(link).join("")}</ul></main>${footerWithCta}`;
   }
   const city = cityFor(route.path);
   if (city) {
     const li = (x: string) => `<li>${esc(x)}</li>`;
     return `${nav}<main><p>${esc(city.tagline)}</p><h1>${esc(city.h1)}</h1><p>${esc(city.heroSub)}</p>` +
-      `<img src="/images/project_cantilever_parking.jpg" alt="Cantilever car parking shade" width="1200" height="800" loading="eager">` +
+      `<img src="/images/project_cantilever_parking.webp" alt="Cantilever car parking shade" width="1200" height="800" loading="eager">` +
       `<h2>Built for ${esc(city.name)}’s weather</h2><p>${esc(city.climateChallenge)}</p>` +
       (city.extraSections || []).map((x) => `<h2>${esc(x.h2)}</h2>${(x.paras || []).map((q) => `<p>${esc(q)}</p>`).join("")}${x.items ? `<ul>${x.items.map(li).join("")}</ul>` : ""}`).join("") +
       `<h2>Why TSP Tensile in ${esc(city.name)}</h2><ul>${city.whyChoosePoints.map((w) => `<li><strong>${esc(w.title)}:</strong> ${esc(w.desc)}</li>`).join("")}</ul>` +

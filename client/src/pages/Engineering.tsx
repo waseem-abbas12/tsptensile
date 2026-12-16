@@ -8,8 +8,8 @@ import { useSEO } from "@/hooks/useSEO";
 import { ZoomableImage } from "@/components/ZoomableImage";
 
 const images = {
-  detail: "/images/detail.jpg",
-  walkway: "/images/walkway.jpg",
+  detail: "/images/detail.webp",
+  walkway: "/images/walkway.webp",
 };
 
 const materials = [

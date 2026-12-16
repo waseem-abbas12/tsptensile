@@ -93,8 +93,12 @@ export default function LocationsPage() {
                 >
                   <div style={{ height: "190px", position: "relative", overflow: "hidden" }}>
                     <img
-                      src={city.localProjects[0]?.image || "/images/hero.jpg"}
+                      src={city.localProjects[0]?.image || "/images/hero.webp"}
                       alt={`${city.name} Car Parking Shades & Tensile Structures`}
+                      width={1376}
+                      height={768}
+                      loading="lazy"
+                      decoding="async"
                       style={{ width: "100%", height: "100%", objectFit: "cover" }}
                     />
                     <div style={{

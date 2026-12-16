@@ -203,7 +203,7 @@ export default function LocationCityPage(props?: LocationCityProps) {
             <div style={{ position: "relative" }}>
               <div style={{ borderRadius: "10px", overflow: "hidden", boxShadow: "0 20px 50px rgba(20,45,60,0.18)" }}>
                 <ZoomableImage
-                  src={city.localProjects[0]?.image || "/images/hero.jpg"}
+                  src={city.localProjects[0]?.image || "/images/hero.webp"}
                   alt={`${city.name} Tensile Fabric Cantilever Shade`}
                   caption={`${city.name} — Tensile Engineering Installation`}
                   zoomScale={2.4}

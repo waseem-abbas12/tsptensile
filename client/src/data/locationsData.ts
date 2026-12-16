@@ -79,9 +79,9 @@ const FABRICS: CityPricing[] = [
 ];
 
 const gallery = (city: string): CityProject[] => [
-  { title: "Cantilever car parking shade", type: "Car parking", area: "", location: city, image: "/images/project_cantilever_parking.jpg", description: "Posts on one side only, so cars drive in freely and doors open without hitting a column." },
+  { title: "Cantilever car parking shade", type: "Car parking", area: "", location: city, image: "/images/project_cantilever_parking.webp", description: "Posts on one side only, so cars drive in freely and doors open without hitting a column." },
   { title: "Porch shade for a house", type: "Residential", area: "", location: city, image: "/images/project_residence_porch.jpg", description: "Wall mounted or free-standing porch shade sized to the driveway and matched to the elevation." },
-  { title: "Tensile walkway canopy", type: "Commercial", area: "", location: city, image: "/images/walkway.jpg", description: "Covered walkways for entrances, schools and hospitals: shade in summer, dry path in the monsoon." },
+  { title: "Tensile walkway canopy", type: "Commercial", area: "", location: city, image: "/images/walkway.webp", description: "Covered walkways for entrances, schools and hospitals: shade in summer, dry path in the monsoon." },
 ];
 
 export const CITIES_DATA: Record<string, CityData> = {

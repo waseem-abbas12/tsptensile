@@ -52,11 +52,11 @@ export function ProjectsMarquee({ onQuoteOpen }: ProjectsMarqueeProps) {
             >
               <div className="project-marquee-img-wrap">
                 <img
-                  src={project.image || "/images/hero.jpg"}
+                  src={project.image || "/images/hero.webp"}
                   alt={project.title}
                   loading="lazy"
                   onError={(e) => {
-                    (e.currentTarget as HTMLImageElement).src = "/images/hero.jpg";
+                    (e.currentTarget as HTMLImageElement).src = "/images/hero.webp";
                   }}
                 />
                 <div className="project-marquee-gradient"></div>

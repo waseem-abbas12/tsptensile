@@ -8,10 +8,10 @@ import { useSEO } from "@/hooks/useSEO";
 import { ZoomableImage } from "@/components/ZoomableImage";
 
 const images = {
-  hero: "/images/hero.jpg",
-  pool: "/images/commercial.jpg",
-  walkway: "/images/walkway.jpg",
-  detail: "/images/detail.jpg",
+  hero: "/images/hero.webp",
+  pool: "/images/commercial.webp",
+  walkway: "/images/walkway.webp",
+  detail: "/images/detail.webp",
 };
 
 const solutions = [
@@ -28,7 +28,7 @@ const solutions = [
       "DHA Lahore, Bahria Town & CDA municipal guideline compliant",
       "Quotation: in writing after a free site survey"
     ],
-    image: "/images/hero.jpg",
+    image: "/images/hero.webp",
     applications: ["Executive corporate parking", "DHA & Bahria luxury villas", "Commercial plaza car bays", "EV charging terminal stations"],
   },
   {
@@ -44,7 +44,7 @@ const solutions = [
       "Self-cleaning PVDF/PTFE lacquer coating rinses clean with rain",
       "Quotation: in writing after a free site survey"
     ],
-    image: "/images/hero_flagship.jpg",
+    image: "/images/hero_flagship.webp",
     applications: ["Wedding marquee lawns & banquets", "School & university courtyards", "Hospitality & resort atriums", "Sports stadium grandstands"],
   },
   {
@@ -60,7 +60,7 @@ const solutions = [
       "High architectural sail shapes that elevate luxury farmhouses & clubs",
       "Quotation: in writing after a free site survey"
     ],
-    image: "/images/hero_luxury.jpg",
+    image: "/images/hero_luxury.webp",
     applications: ["DHA & Golf club swimming pools", "Private farmhouse aquatic retreats", "Hotel & gym wellness centers", "Children splash pads & shallow pools"],
   },
   {
@@ -92,7 +92,7 @@ const solutions = [
       "Increases monthly club court rental bookings by over 300%",
       "Quotation: in writing after a free site survey"
     ],
-    image: "/images/commercial.jpg",
+    image: "/images/commercial.webp",
     applications: ["Padel clubs in Lahore & Islamabad", "Tennis & badminton facilities", "Futsal & cricket turf enclosures", "Gymnasium outdoor workout zones"],
   },
   {
@@ -108,7 +108,7 @@ const solutions = [
       "Modern curved aesthetic that increases commercial property rental value",
       "Quotation: in writing after a free site survey"
     ],
-    image: "/images/walkway.jpg",
+    image: "/images/walkway.webp",
     applications: ["Rooftop cafes & restaurants", "Residential terrace gardens", "Penthouse entertainment decks", "Corporate rooftop break areas"],
   },
   {
@@ -124,7 +124,7 @@ const solutions = [
       "Fast prefabricated erection — reduces build time by over 50% compared to concrete",
       "Turnkey civil foundation, anchor bolting, and fabrication with structural warranty"
     ],
-    image: "/images/detail.jpg",
+    image: "/images/detail.webp",
     applications: ["Factory production floors", "Logistics & distribution warehouses", "Dairy & livestock farm sheds", "Agricultural equipment storage & workshops"],
   },
   {
@@ -140,7 +140,7 @@ const solutions = [
       "Custom dome, hyperbolic, conical, and modern arch configurations",
       "Fast seasonal installation or permanent year-round commercial operation"
     ],
-    image: "/images/hero_flagship.jpg",
+    image: "/images/hero_flagship.webp",
     applications: ["Wedding lawns & banquet halls in Lahore & Islamabad", "Corporate expo centers", "Luxury farmhouse outdoor gazebos", "Stadium & sports arena grandstands"],
   },
 ];
