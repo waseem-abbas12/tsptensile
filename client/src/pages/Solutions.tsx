@@ -1,3 +1,4 @@
+import { GuideBlock } from "@/components/GuideBlock";
 import { motion } from "framer-motion";
 import { ArrowUpRight, CheckCircle } from "lucide-react";
 import { Link } from "wouter";
@@ -224,6 +225,7 @@ export default function SolutionsPage() {
       </section>
 
       {solutions.map((sol, i) => <SolutionBlock key={sol.id} sol={sol} idx={i} />)}
+      <GuideBlock path="/solutions" />
     </div>
   );
 }

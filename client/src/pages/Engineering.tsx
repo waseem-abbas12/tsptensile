@@ -1,3 +1,4 @@
+import { GuideBlock } from "@/components/GuideBlock";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowUpRight } from "lucide-react";
@@ -138,6 +139,7 @@ export default function EngineeringPage() {
           </motion.div>
         </motion.div>
       </section>
+      <GuideBlock path="/engineering" />
     </div>
   );
 }

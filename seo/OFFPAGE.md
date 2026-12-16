@@ -78,3 +78,9 @@ Run 2026-12-13 (daily off-page task): lookup.pk Cloudflare par ruka, pakbd.com a
 Run 2026-12-14 (daily off-page task): directpk band, tuugo.pk ab gambling site (dono SKIP); ExportHub account maangta hai (NEEDS WASEEM). TSP Pinterest/Quora abhi bhi alag account ka intezar. Weekly research: 5 new TODO rows (33-37).
 
 Run 2026-12-15 (daily off-page task): Bizpages aur TradeWheel dono account/sign-in maangte hain (dono NEEDS WASEEM), koi listing submit nahi hui. TSP Pinterest/Quora abhi bhi alag account ka intezar.
+
+## Prepared, waiting owner (2026-12-16)
+- Brownbook: form step 1 filled in Chrome tab 682357852 (https://www.brownbook.net/add-business). Owner: finish step 2 (Next, sign-in/email verify, terms), submit.
+- Cybo: add form needs sign-in first ("Sign in is required to add a business"); not filled for TSP. https://www.cybo.com/add-business
+- Hotfrog: ALTCHA check then 404 in automation. Owner retry by hand.
+- Bizpages, Jamal's, Foursquare (login page), Houzz (429 error), Pinterest business (email+password+birthdate signup): need account creation by owner, skipped.

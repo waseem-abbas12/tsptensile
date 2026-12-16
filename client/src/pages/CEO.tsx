@@ -1,3 +1,4 @@
+import { GuideBlock } from "@/components/GuideBlock";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowUpRight, Quote } from "lucide-react";
@@ -150,6 +151,7 @@ export default function CeoPage() {
           </motion.div>
         </div>
       </section>
+      <GuideBlock path="/about/ceo" />
     </div>
   );
 }

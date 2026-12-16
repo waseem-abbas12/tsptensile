@@ -1,3 +1,4 @@
+import { GuideBlock } from "@/components/GuideBlock";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowUpRight, FileText, Download } from "lucide-react";
@@ -147,6 +148,7 @@ export default function AboutPage() {
           </motion.div>
         </div>
       </section>
+      <GuideBlock path="/about" />
     </div>
   );
 }

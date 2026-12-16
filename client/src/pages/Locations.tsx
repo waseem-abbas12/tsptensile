@@ -1,3 +1,4 @@
+import { GuideBlock } from "@/components/GuideBlock";
 import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowUpRight, MapPin, Phone, ShieldCheck, CheckCircle2, MessageCircle, ChevronRight, Award, Compass, Layers } from "lucide-react";
@@ -256,6 +257,7 @@ export default function LocationsPage() {
           </div>
         </div>
       </section>
+      <GuideBlock path="/locations" />
     </div>
   );
 }

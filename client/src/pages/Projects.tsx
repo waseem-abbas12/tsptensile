@@ -1,3 +1,4 @@
+import { GuideBlock } from "@/components/GuideBlock";
 import { useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
@@ -243,6 +244,7 @@ export default function ProjectsPage() {
           </div>
         </div>
       </section>
+      <GuideBlock path="/projects" />
     </div>
   );
 }

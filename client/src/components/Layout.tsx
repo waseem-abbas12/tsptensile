@@ -368,6 +368,13 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Link href="/bus-shelter-shade">Bus &amp; Van Shelter Shade</Link>
             <Link href="/rooftop-water-tank-solar-shade">Rooftop Tank &amp; Inverter Shade</Link>
             <Link href="/cricket-nets-shade">Cricket Nets Shade</Link>
+            <Link href="/gate-entrance-shade">Gate Entrance Shade</Link>
+            <Link href="/school-bus-parking-shade">School Bus Parking Shade</Link>
+            <Link href="/ev-charging-shade">EV Charging Shade</Link>
+            <Link href="/illuminated-tensile-shade">Illuminated Tensile Shade</Link>
+            <Link href="/loading-bay-canopy">Loading Bay Canopy</Link>
+            <Link href="/shop-front-awning">Shop Front Awning</Link>
+            <Link href="/corner-plot-car-shade">Corner Plot Car Shade</Link>
             <Link href="/cattle-shed-shade">Cattle &amp; Livestock Shade</Link>
             <Link href="/shade-selector">Which Shade Do I Need?</Link>
             <Link href="/projects">View Projects ↗</Link>
@@ -388,7 +395,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Link href="/car-parking-shades-rawalpindi">Car Parking Shades Rawalpindi</Link>
             <Link href="/tensile-shade-rawalpindi">Tensile Shade Rawalpindi</Link>
             <Link href="/car-porch-shade-rawalpindi">Car Porch Shade Rawalpindi</Link>
-            <Link href="/car-parking-shades-karachi">Karachi (on request)</Link>
+            <Link href="/car-parking-shades-karachi">Car Parking Shades Karachi (on request)</Link>
             <Link href="/car-parking-shades-multan">Car Parking Shades Multan</Link>
             <Link href="/car-parking-shades-faisalabad">Car Parking Shades Faisalabad</Link>
             <Link href="/car-parking-shades-sialkot">Car Parking Shades Sialkot</Link>

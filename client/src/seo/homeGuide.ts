@@ -45,7 +45,7 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
     {
       h2: "Areas we serve in Lahore, Islamabad and Rawalpindi",
       paras: [
-        "In Lahore we work from our workshop on Ferozepur Road and cover areas such as DHA, Bahria Town, Johar Town and Gulberg. In Islamabad and Rawalpindi we work from our G-12/4 workshop near Suzuki Stop. We are open 24 hours on 0302 4001063.",
+        "In Lahore we work from our workshop on Ferozepur Road and cover areas such as DHA, Bahria Town, Johar Town and Gulberg. In Islamabad and Rawalpindi we work from our G-12/4 workshop near Suzuki Stop. We also take projects in Karachi, Multan, Peshawar, Sialkot and Faisalabad, served from those two workshops with no local office there. We are open 24 hours on 0302 4001063.",
       ],
       links: [
         ["/tensile-shade-lahore", "Tensile shade in Lahore"],
@@ -57,6 +57,11 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
         ["/car-parking-shades-lahore", "Car parking shades in Lahore"],
         ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"],
         ["/car-parking-shades-rawalpindi", "Car parking shades in Rawalpindi"],
+        ["/car-parking-shades-karachi", "Car parking shades in Karachi"],
+        ["/car-parking-shades-multan", "Car parking shades in Multan"],
+        ["/car-parking-shades-peshawar", "Car parking shades in Peshawar"],
+        ["/car-parking-shades-sialkot", "Car parking shades in Sialkot"],
+        ["/car-parking-shades-faisalabad", "Car parking shades in Faisalabad"],
       ],
     },
     {
