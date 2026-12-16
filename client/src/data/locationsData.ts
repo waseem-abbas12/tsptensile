@@ -222,6 +222,9 @@ export const CITIES_DATA: Record<string, CityData> = {
       { title: "Open 24 hours", desc: "Call or WhatsApp 0302 4001063 for a free site survey." },
     ],
     faqs: [
+      { question: "Is a tensile parking shed better than a tin or chadar shed in Islamabad?", answer: "For a car at home, usually yes. Coated PVC fabric keeps rain out, is much quieter than metal sheet in rain and hail, and does not rust. A metal sheet shed can still suit a store or a work area, so compare both at the site survey." },
+      { question: "How do I choose a parking shed manufacturer in Islamabad?", answer: "Choose one that visits the site, gives a written quotation naming the fabric, steel sections and foundation, and fabricates the frame itself. TSP Tensile does the survey free and fabricates at G-12/4, near Suzuki Stop." },
+      { question: "Islamabad mein sardi ya barish ke baad parking shed ki dekh bhaal kaise karein?", answer: "Fabric se patte aur kachra hataein, gutter saaf rakhein aur dekhein ke paani kahin jama to nahi. Fabric dheela lage ya bolt hilta ho to khud na chherein, 0302 4001063 par call karein." },
       { question: "Islamabad mein shade lagwane se pehle CDA ki ijazat chahiye?", answer: "Ghar ki boundary ke andar halka porch shade aam tor par masla nahi hota, lekin har sector aur society ke apne rules hain. Kaam shuru hone se pehle hum aap ke saath ye check kar lete hain." },
       { question: "Will a tensile shade survive hail in Islamabad?", answer: "A correctly tensioned shade with enough slope lets hail bounce and slide off. Loose or flat fabric is what gets damaged, so tension and slope are part of every Islamabad design." },
       { question: "Do you cover DHA and Bahria Town Islamabad?", answer: "Yes, along with all F, E, G and I sectors, B-17, Gulberg Greens and Park Road." },
@@ -230,6 +233,19 @@ export const CITIES_DATA: Record<string, CityData> = {
       { question: "Islamabad mein hawa aur ole (hail) ke liye parking shed kaisa hona chahiye?", answer: "Fabric poori tarah tight (tensioned) ho aur us mein munasib slope ho taake ole aur paani phisal kar gir jayein. Foundation hawa ke hisaab se design hoti hai aur khule ilaqon (DHA, Bahria Town, Park Road) mein posts aur bolts zyada mazboot rakhe jaate hain." },
     ],
     extraSections: [
+      {
+        h2: "Which tensile parking shed is best for Islamabad?",
+        paras: ["For most Islamabad homes a tensile parking shed in coated PVC fabric works best: wall mounted if the house wall is sound and the driveway is narrow, cantilever if both car doors must open freely, and 4-post if there is room for posts and you want a free-standing roof. Choose the posts and slope first and the colour last, because wind, hail and monsoon water decide how the shed performs."],
+        items: [
+          "Hail season: ask for a steep, tight roof with no flat pocket where hailstones or melt water can sit.",
+          "Monsoon: ask where the whole roof will drain in a downpour, and whether a gutter and downpipe are in the quotation.",
+          "Margalla wind: ask for the post section, base plate, anchor bolts and footing size in writing, especially on open corner plots.",
+          "Summer: a light coloured roof with open sides feels cooler than a low, closed-in one.",
+          "Winter: clear wet leaves and pine needles off the fabric and out of any gutter, so water does not back up.",
+          "Buying from a parking shed manufacturer: ask who fabricates the frame and who comes back if the fabric needs re-tensioning. Ours is fabricated at our G-12/4 workshop.",
+        ],
+        links: [["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/cantilever-parking-shade", "Cantilever parking shed"], ["/tensile-shade-cost-factors", "What changes the cost of a parking shed"]],
+      },
       {
         h2: "Car parking sheds in Islamabad by number of cars",
         paras: ["These are typical starting sizes; the final layout follows your driveway, gate and wall after the free site survey."],
