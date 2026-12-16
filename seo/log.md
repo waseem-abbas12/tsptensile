@@ -70,3 +70,4 @@
 2026-12-16: refreshed: https://www.tsptensile.com/car-parking-shades-lahore (H2 'Survey se quotation tak: kya hota hai' + Roman Urdu FAQ 'Survey ke waqt kya tayar rakhein?'; title, H1, lead unchanged)
 2026-12-16 daily-kw tensile shed / parking shed level A https://www.tsptensile.com/car-parking-shades-islamabad
 2026-12-16 competitor-review tensile structure, car porch shade lahore, industrial shed lahore, parking sheds in lahore
+2026-12-16 refresh (competitor items, sections/FAQs only): https://www.tsptensile.com/tensile-structure-lahore /car-porch-shade-lahore /cantilever-parking-shade

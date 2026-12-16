@@ -600,6 +600,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Society rules", paras: [
           "DHA, Bahria Town and most Lahore societies allow a light porch shade inside your boundary, but height, projection and colour rules can apply. Check before installation; we can guide you.",
         ] },
+        { h2: "Porch shade ki dekh bhaal aur inspection", items: [
+          "Fabric ko naram brush, pani aur halke sabun se saaf karein; tez chemical nahi.",
+          "Fabric dheela ho ya pani kharra ho to tension check karwayein.",
+          "Gutter se patte aur mitti nikalein, khas tor par monsoon se pehle.",
+          "Bolts aur base dekhein; fabric phata ho to fabric replacement ke liye call karein.",
+        ] },
         { h2: "Rain water", paras: [
           "The slope should drain into your own lawn or drain — never onto the neighbour’s wall or the street. We plan this in the design and can add a gutter.",
           CALL,
@@ -608,9 +614,10 @@ const KEYWORD_ROUTES: SeoRoute[] = [
       faqs: [
         { q: "Which car parking shade is best for a home in Lahore?", a: "Wall mounted for narrow driveways, cantilever or porch for wide frontages. Our engineer checks the wall, gate and driveway width at the free survey before recommending one." },
         { q: "5 marla ghar ke porch ke liye kaun sa shade behtar hai?", a: "Wall mounted shade, kyun ke is mein driveway ke beech column nahi aata aur gaari ke darwaze aaram se khulte hain." },
+        { q: "Porch shade ko kab check karwana chahiye?", a: "Monsoon se pehle aur har tez aandhi ke baad check karwayein: fabric ki tension, gutter, bolts aur base." },
         { q: "Can the porch shade match my house colour?", a: "Yes. We offer white, off-white, beige, grey and other colours; light colours stay coolest." },
       ],
-      links: [["/shade-selector", "Shade selector"], ["/two-car-parking-shade", "Two car parking shade"], ["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-johar-town", "Car parking shade in Johar Town"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"]],
+      links: [["/shade-selector", "Shade selector"], ["/two-car-parking-shade", "Two car parking shade"], ["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-johar-town", "Car parking shade in Johar Town"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/tensile-fabric-replacement", "Tensile fabric replacement"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"]],
     },
   },
   {
@@ -739,6 +746,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "What is a cantilever parking shed?", a: "It is a parking shed with posts on one side and a roof that reaches out over the cars, so there is no column in front. It suits busy parking where cars must drive in and doors must open freely." },
         { q: "Cantilever shade aur 4 pole shade mein kya farq hai?", a: "Cantilever mein column sirf peeche ek taraf hote hain aur aage sab khula rehta hai. 4 pole mein chaaron konon par column hote hain." },
         { q: "Cantilever vs two-post: which one should I choose?", a: "A cantilever has posts on one side only, so the front stays open and doors clear any column; a two-post shade puts a post at each end of the bay. For one car plan about 3 m wide x 5.5 m deep, and for two cars about 5.5 to 6 m wide x 5.5 m deep. For rows of cars on both sides, see the double-side parking shade." },
+        { q: "Cantilever parking shade ka size kya hota hai?", a: "Ek car ke liye taqreeban 3 m chaurai x 5.5 m gehrai aur do cars ke liye 5.5 se 6 m chaurai x 5.5 m gehrai rakhein. Columns peeche ek taraf hote hain, aur final size free site survey par tay hota hai." },
         { q: "How far can a cantilever shade reach?", a: "It depends on the design and site; our engineer confirms the reach after the survey." },
         { q: "Can a cantilever shade cover a van or a coaster?", a: "Yes, with a taller and wider bay. Tell us the tallest vehicle and we set the height and reach at the free survey." },
       ],
@@ -774,6 +782,13 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Mosque courtyard (sahn) shades.",
           "Rooftop and terrace shades for restaurants.",
         ] },
+        { h2: "Quotation ke liye kya bhejein", items: [
+          "Jagah ki 2-3 photos, saamne aur side se.",
+          "Kitna area cover karna hai, lambai aur chaurai.",
+          "Neeche kitni clear height chahiye.",
+          "Columns kahan lag sakte hain aur kahan nahi.",
+          "Barish ka pani kis taraf nikalna hai. Islamabad ki site ho to tensile structures in Islamabad wala page dekhein.",
+        ] },
         { h2: "How a tensile structure is designed", paras: [
           "The fabric only works in tension, so its shape (cone, saddle, arch or sail) is chosen so it stays tight in every direction. The steel frame and cables hold that shape and carry wind loads into the foundations.",
           CALL,
@@ -786,7 +801,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Bade ilaqe ke liye tensile structure behtar kyun hai?", a: "Kyun ke ye kam steel mein bari jagah dhak leta hai, roshni andar aane deta hai aur sheet roof jitna garam nahi hota." },
         { q: "Do you build mosque and school shades in Lahore?", a: "Yes, including courtyards, assembly areas and walkways." },
       ],
-      links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/school-and-mosque-shades", "School & mosque shades"], ["/walkway-canopy", "Walkway canopies"], ["/sail-shade", "Sail & hyper shades"], ["/padel-court-shade", "Padel court shade"]],
+      links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/school-and-mosque-shades", "School & mosque shades"], ["/walkway-canopy", "Walkway canopies"], ["/sail-shade", "Sail & hyper shades"], ["/padel-court-shade", "Padel court shade"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"]],
     },
   },
   {
