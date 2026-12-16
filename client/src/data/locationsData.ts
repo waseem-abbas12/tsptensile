@@ -124,6 +124,11 @@ export const CITIES_DATA: Record<string, CityData> = {
     ],
     extraSections: [
       {
+        h2: "Survey se quotation tak: kya hota hai",
+        paras: ["The free site survey covers the number of cars, the bay size, the gate and the boundary wall, and the ground or wall where the posts or brackets will go. After the survey we send a written quotation that lists steel, fabric, foundation and installation separately, so you can compare like with like."],
+        links: [["/shade-installation-time", "Shade installation time: survey to handover"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"]],
+      },
+      {
         h2: "Which car parking shade is best for a Lahore house?",
         paras: [
           "For most Lahore houses the best car parking shade is a waterproof PVC fabric shade on a steel frame, with the design chosen by driveway width: wall mounted when the boundary or house wall is solid, cantilever when you want no post in front of the car, and a 4-post frame when the space is wide and you want to cover two or more cars.",
@@ -164,6 +169,7 @@ export const CITIES_DATA: Record<string, CityData> = {
       },
     ],
     faqs: [
+      { question: "Survey ke waqt kya tayar rakhein?", answer: "Gaadiyon ki tadad, jagah ki photos, gate ki jagah aur boundary ka simple plan tayar rakhein. Engineer survey par naap kar layout batata hai aur uske baad likhit quotation milti hai. Call ya WhatsApp: 0302 4001063." },
       { question: "Parking shed ka size kaise decide hota hai?", answer: "Pehle gaariyon ki tadaad aur har gaari ki bay ki chaurai dekhi jati hai, phir design (wall mounted, 4 pole ya cantilever) aur plot ki jagah. Aam taur par har gaari ke liye 2.5 se 3 meter chaurai aur 5 se 6 meter gehraai rakhi jati hai. Final size free site survey ke baad tay hota hai." },
       { question: "Lahore mein car parking shade ki qeemat kaise tay hoti hai?", answer: "Qeemat gaariyon ki tadaad, shade ke size, design (wall mounted, 4 pole ya cantilever), fabric aur foundation par depend karti hai. Hum free site survey ke baad likhit quotation dete hain. Call ya WhatsApp: 0302 4001063." },
       { question: "Do you install car parking shades in DHA and Bahria Town Lahore?", answer: "Yes. We work across DHA, Bahria Town, Gulberg, Johar Town, Model Town, Valencia and the rest of Lahore. Check your society’s rules on height and projection before work starts; we can guide you." },
