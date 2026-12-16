@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "wouter";
 import { ArrowUpRight, Minus, Plus, Phone } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
-import { SITE, bandAfter, imgDims, type SeoRoute } from "@/seo/site";
+import { SITE, bandAfter, imgDims, updatedLabel, type SeoRoute } from "@/seo/site";
 
 /** Renders a keyword landing page from the SEO registry (same text the prerender writes). */
 export default function KeywordPage({ route }: { route: SeoRoute }) {
@@ -46,6 +46,7 @@ export default function KeywordPage({ route }: { route: SeoRoute }) {
 
       <section style={{ padding: "70px 0", background: "var(--paper)" }}>
         <div className="container" style={{ maxWidth: 860 }}>
+          {updatedLabel(route.path) && <p style={{ color: "var(--ink-soft)", fontSize: 14, margin: "0 0 24px" }}>{updatedLabel(route.path)}</p>}
           {p.sections.map((s, si) => (
             <div key={s.h2} style={{ marginBottom: 40 }}>
               <h2 style={{ fontFamily: "var(--serif)", fontWeight: 500, fontSize: "clamp(24px,3vw,34px)", margin: "0 0 14px" }}>{s.h2}</h2>

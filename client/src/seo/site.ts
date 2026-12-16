@@ -8,6 +8,7 @@
 import { CITIES_DATA } from "../data/locationsData";
 import { HOME_GUIDE, PARKING_DESIGNS, type GuideSection } from "./homeGuide";
 import { TRUST_SECTIONS } from "./trustPages";
+import LASTMOD from "./lastmod.json";
 
 export const SITE = {
   url: "https://www.tsptensile.com",
@@ -19,6 +20,16 @@ export const SITE = {
   email: "info@tsptensile.pk",
   owner: "Engr. Shaukat Rauf",
   image: "/images/hero.jpg",
+};
+
+const LASTMOD_MAP = LASTMOD as Record<string, string>;
+export const lastModified = (path: string): string | undefined => LASTMOD_MAP[path];
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+export const updatedLabel = (path: string): string | undefined => {
+  const d = lastModified(path);
+  if (!d) return undefined;
+  const [y, m, day] = d.split("-").map(Number);
+  return `Updated: ${day} ${MONTHS[m - 1]} ${y}`;
 };
 
 export type Fig = { src: string; alt: string; caption: string; link?: [string, string] };
@@ -2994,7 +3005,7 @@ export function businessNode() {
     logo: `${SITE.url}/favicon-512x512.png`,
     telephone: SITE.phoneIntl,
     email: SITE.email,
-    founder: { "@type": "Person", name: SITE.owner },
+    founder: { "@id": `${SITE.url}/#shaukat-rauf` },
     openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], opens: "00:00", closes: "23:59" }],
     address: { "@type": "PostalAddress", streetAddress: "Ferozepur Road", addressLocality: "Lahore", addressRegion: "Punjab", postalCode: "54000", addressCountry: "PK" },
     department: [{ "@type": "LocalBusiness", "@id": `${SITE.url}/#branch-islamabad`, url: `${SITE.url}/tensile-shade-islamabad`, name: "TSP Tensile Islamabad", areaServed: ["Islamabad", "Rawalpindi"].map((name) => ({ "@type": "City", name })), parentOrganization: { "@id": `${SITE.url}/#business` }, telephone: SITE.phoneIntl, address: { "@type": "PostalAddress", streetAddress: "G-12/4, near Suzuki Stop", addressLocality: "Islamabad", addressRegion: "Islamabad Capital Territory", addressCountry: "PK" } }],
@@ -3003,9 +3014,13 @@ export function businessNode() {
   };
 }
 
+export function personNode() {
+  return { "@type": "Person", "@id": `${SITE.url}/#shaukat-rauf`, name: SITE.owner, jobTitle: "Engineer, design and engineering lead", worksFor: { "@id": `${SITE.url}/#business` } };
+}
+
 export function jsonLd(route: SeoRoute) {
   const url = `${SITE.url}${route.path === "/" ? "/" : route.path}`;
-  const graph: unknown[] = [businessNode(), { "@type": "WebSite", "@id": `${SITE.url}/#website`, url: SITE.url, name: SITE.name, publisher: { "@id": `${SITE.url}/#business` } }];
+  const graph: unknown[] = [businessNode(), personNode(), { "@type": "WebSite", "@id": `${SITE.url}/#website`, url: SITE.url, name: SITE.name, publisher: { "@id": `${SITE.url}/#business` } }];
   const crumbs = [{ name: "Home", url: SITE.url + "/" }];
   if (route.path !== "/") crumbs.push({ name: route.page?.h1 || route.summary?.h1 || route.title, url });
   graph.push({ "@type": "WebPage", "@id": `${url}#webpage`, url, name: route.title, description: route.description, isPartOf: { "@id": `${SITE.url}/#website` }, about: { "@id": `${SITE.url}/#business` }, breadcrumb: { "@id": `${url}#breadcrumb` } });
@@ -3024,6 +3039,10 @@ export function jsonLd(route: SeoRoute) {
       url,
       description: route.description,
     });
+  }
+  const howTo = route.path === "/clean-tensile-shade" ? route.page?.sections.find((x) => x.h2 === "Cleaning step by step") : undefined;
+  if (howTo?.items?.length) {
+    graph.push({ "@type": "HowTo", "@id": `${url}#howto`, name: route.page!.h1, step: howTo.items.map((t, i) => ({ "@type": "HowToStep", position: i + 1, text: t })) });
   }
   const faqs = route.page?.faqs || route.faqs || city?.faqs.map((f) => ({ q: f.question, a: f.answer }));
   if (faqs?.length) {
@@ -3077,7 +3096,7 @@ export function bodyHtml(route: SeoRoute) {
     const secs = p.sections.map((s, si) => `<h2>${esc(s.h2)}</h2>${(s.paras || []).map((x) => `<p>${esc(x)}</p>`).join("")}${s.items ? `<ul>${s.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}${figHtml(s.figs)}${bandAfter(si, p.sections.length) ? band : ""}`).join("");
     const faqs = p.faqs.length ? `<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join("")}` : "";
     const img = p.image ? `<img src="${p.image}" alt="${esc(p.h1)}" width="${imgDims(p.image)[0]}" height="${imgDims(p.image)[1]}" loading="eager" fetchpriority="high">` : "";
-    return `${nav}<main><p>${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lead)}</p>${img}${secs}${faqs}<h2>Related</h2><ul>${p.links.map(link).join("")}</ul></main>${footerWithCta}`;
+    return `${nav}<main><p>${esc(p.eyebrow)}</p><h1>${esc(p.h1)}</h1><p>${esc(p.lead)}</p>${img}${updatedLabel(route.path) ? `<p>${updatedLabel(route.path)}</p>` : ""}${secs}${faqs}<h2>Related</h2><ul>${p.links.map(link).join("")}</ul></main>${footerWithCta}`;
   }
   const city = cityFor(route.path);
   if (city) {
@@ -3099,9 +3118,9 @@ export function bodyHtml(route: SeoRoute) {
   return `${nav}<main><h1>${esc(s.h1)}</h1><p>${esc(s.text)}</p>${s.links ? `<ul>${s.links.map(link).join("")}</ul>` : ""}${secs}${sfaqs}</main>${footerWithCta}`;
 }
 
-export function sitemapXml(today: string) {
+export function sitemapXml(_today?: string) {
   const urls = ROUTES.filter((r) => !r.noindex)
-    .map((r) => `  <url><loc>${SITE.url}${r.path === "/" ? "/" : r.path}</loc><lastmod>${today}</lastmod><priority>${(r.priority ?? 0.6).toFixed(2)}</priority></url>`)
+    .map((r) => `  <url><loc>${SITE.url}${r.path === "/" ? "/" : r.path}</loc>${lastModified(r.path) ? `<lastmod>${lastModified(r.path)}</lastmod>` : ""}<priority>${(r.priority ?? 0.6).toFixed(2)}</priority></url>`)
     .join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
 }
@@ -3112,8 +3131,13 @@ export function llmsTxt() {
     "",
     `> Car parking shades, porch and wall mounted shades, tensile structures, PVC fabric shades and steel sheds in Lahore, Islamabad and Rawalpindi. Led by ${SITE.owner}. Open 24 hours. Phone/WhatsApp: ${SITE.phone}.`,
     "",
-    "- Lahore workshop: Ferozepur Road, Lahore",
-    "- Islamabad workshop: G-12/4, near Suzuki Stop, Islamabad",
+    "## Key facts",
+    `- Business: ${SITE.legalName}`,
+    `- Phone/WhatsApp: ${SITE.phone}`,
+    `- Led by: ${SITE.owner}`,
+    "- Open 24 hours",
+    "- Two workshops: Ferozepur Road, Lahore, and G-12/4, near Suzuki Stop, Islamabad",
+    "- Only new shades are made and installed; old shades are not repaired.",
     "- Prices are given in writing after a free site survey.",
     "",
     "## Pages",
