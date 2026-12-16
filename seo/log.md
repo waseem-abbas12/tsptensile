@@ -63,3 +63,8 @@
 2026-12-15: new: https://www.tsptensile.com/roof-slab-shade-fixing (slab check, waterproofing at bolts, load spreading; Roman Urdu FAQ; no prices)
 2026-12-15: refreshed: https://www.tsptensile.com/pvc-fabric-shades (lead sentence on 'tensile sheet' + FAQ 'Is tensile sheet the same as PVC tensile fabric?'; title, H1, description unchanged)
 2026-12-15: refreshed: https://www.tsptensile.com/tensile-shade-lahore (sail and umbrella shade sections linking /sail-shade and /umbrella-shade + Roman Urdu FAQ; title, H1, lead unchanged)
+2026-12-16: new (content run, sprint day 10): https://www.tsptensile.com/loading-bay-canopy (truck clearance, dock drainage, fixing options; Roman Urdu FAQ; no prices)
+2026-12-16: new: https://www.tsptensile.com/shop-front-awning (walkway projection, cladding fixing, monsoon drainage; Roman Urdu FAQ; no prices)
+2026-12-16: new: https://www.tsptensile.com/corner-plot-car-shade (two gates, post positions, turning space; Roman Urdu FAQ; no prices)
+2026-12-16: refreshed: https://www.tsptensile.com/tensile-shade-cost-factors (Roman Urdu FAQ 'Parking shed ka quotation kaise milta hai?' + section 'Same cars, different quotation' + links to shade-installation-time and roof-slab-shade-fixing; title, H1, lead unchanged)
+2026-12-16: refreshed: https://www.tsptensile.com/car-parking-shades-lahore (H2 'Survey se quotation tak: kya hota hai' + Roman Urdu FAQ 'Survey ke waqt kya tayar rakhein?'; title, H1, lead unchanged)

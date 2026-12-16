@@ -2024,6 +2024,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Any society or authority rules you have received in writing.",
           "Whether the shade is for a home, a plaza or a workplace, since access and hours differ.",
         ] },
+        { h2: "Same cars, different quotation: a house and a plaza", paras: [
+          "A two car shade at a house usually has one gate, an easy driveway and working hours that suit the family. The same two car shade at a plaza may need work after shop hours, lifting equipment to reach the frame, and approval from the plaza management. Those differences change the quotation even when the covered area is the same.",
+        ] },
         { h2: "How to compare quotations", items: [
           "Fabric type and its expected life.",
           "Steel sizes, primer and paint or galvanising.",
@@ -2036,12 +2039,13 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "What decides the cost of a car parking shed in Pakistan?", a: "The number of cars, the span, the design, the fabric grade, the foundation and how easy the site is to work on. We give a written quotation after the free survey; try the shade selector first if you are not sure which design you need." },
         { q: "Tensile fabric ki price Pakistan mein kitni hoti hai?", a: "Fabric ki qisam (PVC ya HDPE net), span, steel, bays aur jagah ki halat par depend karti hai, is liye ek rate sab ke liye durust nahi. Free site survey ke baad likhit quotation milti hai. Call: 0302 4001063." },
         { q: "Is tensile fabric price the same as the full shade price?", a: "No. Fabric is only one part; the steel frame, foundations, welding and installation are separate work. Ask for a written quotation that lists all of them after a free site survey." },
+        { q: "Parking shed ka quotation kaise milta hai?", a: "Pehle free site survey hota hai: gaadiyon ki tadad, bay ka size, jagah ki photos aur gate ki jagah naap kar engineer layout tay karta hai. Uske baad likhit quotation mein steel, fabric, foundation aur installation alag alag likhe jate hain. Call ya WhatsApp: 0302 4001063." },
         { q: "Shade ki qeemat phone par kyun nahi batate?", a: "Kyun ke qeemat size, design, fabric, foundation aur jagah ki halat par depend karti hai. Phone par andaza galat ho sakta hai, is liye hum free site survey ke baad likhit quotation dete hain." },
         { q: "Why is a cantilever shade usually more work than a 4-pole shade?", a: "All the load sits on posts on one side, so the posts, arms and footings must be heavier to keep the front open." },
         { q: "Does a cheaper quotation mean the same shade?", a: "Not necessarily. Compare fabric type, steel sizes, footing details, paint and warranty terms line by line." },
         { q: "Kya quotation ke liye pehle drawing bhejni hogi?", a: "Zaroori nahi. Gaari ki tadad, jagah ki photos aur plot plan bhej dein. Hum free survey par size aur height confirm karke likhit quotation dete hain." },
       ],
-      links: [["/two-car-parking-shade", "Two car parking shade"], ["/shade-selector", "Shade selector"], ["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/plaza-parking-shade-lahore", "Plaza parking shade in Lahore"], ["/car-shade-society-approval", "Car shade society approval"], ["/pvc-fabric-shades", "PVC tensile fabric guide"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
+      links: [["/shade-installation-time", "Shade installation time"], ["/roof-slab-shade-fixing", "Shade fixing on a roof slab"], ["/two-car-parking-shade", "Two car parking shade"], ["/shade-selector", "Shade selector"], ["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/plaza-parking-shade-lahore", "Plaza parking shade in Lahore"], ["/car-shade-society-approval", "Car shade society approval"], ["/pvc-fabric-shades", "PVC tensile fabric guide"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
     },
   },
   {
@@ -2646,6 +2650,129 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Can you fix a shade to an existing terrace wall?", a: "Sometimes. A wall mounted shade needs a wall that can carry the fixings. We check the wall and parapet on the free site survey and tell you if a freestanding frame is the safer choice." },
       ],
       links: [["/wall-mounted-shade-lahore", "Wall mounted shade Lahore"], ["/rooftop-restaurant-shade-lahore", "Rooftop restaurant shade in Lahore"], ["/shade-selector", "Shade selector"]],
+    },
+  },
+  {
+    path: "/loading-bay-canopy",
+    title: "Loading Bay Canopy for Factories & Warehouses | TSP Tensile",
+    description: "Loading bay canopies for factories and warehouses: truck height, rain cover, dock drainage and fixing to the building. Free survey, call 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Factories · Loading bays",
+      h1: "Loading Bay Canopy for Factories and Warehouses",
+      lead: "A loading bay canopy keeps trucks, loaders and goods dry while the bay is in use, so rain does not stop the work. We design the canopy around the tallest vehicle that uses the bay, the turning space in front and the way rain runs off away from the dock door. A free site survey confirms the height, the fixing points and the fabric before any quotation.",
+      image: "/images/hero_canopy.jpg",
+      sections: [
+        { h2: "Clearance for the tallest truck", items: [
+          "Measure the tallest vehicle that uses the bay, including its load.",
+          "Keep the lowest point of the fabric above that height, with room to spare.",
+          "Check the approach: a canopy set too low stops a truck from backing in.",
+          "Allow for the lift height of loading equipment such as forklifts.",
+        ] },
+        { h2: "Rain and drainage at the dock", paras: [
+          "Fabric shades a wide area, so the slope is set to carry rain to the outer edge rather than onto the dock door or the loading crew. Gutters and downpipes are placed away from the bay mouth, and the drainage fall is checked on the survey.",
+        ] },
+        { h2: "Fixing to the building or on posts", items: [
+          "Wall fixed canopies need a sound structural wall, and the wall plates are checked on site.",
+          "Freestanding frames on posts suit open yards, with footings sized for wind.",
+          "Where the canopy meets an existing sheet roof, the junction is detailed so water cannot get trapped.",
+        ] },
+        { h2: "Fabric for daily heavy use", paras: [
+          "International grade PVC coated tensile fabric is waterproof and UV protected. It flexes under impact instead of cracking like a rigid sheet. Light colours keep the bay cooler, and a PVDF top coat helps the surface stay cleaner where dust and exhaust settle.",
+        ] },
+        { h2: "Plan the bay with your operations", items: [
+          "Note the busiest hours and the vehicles that use the bay each day.",
+          "Mark the gate, the staff parking and the walking route on a plan.",
+          "Tell us about any lights, cranes or signs the canopy must clear.",
+        ] },
+        { h2: "Book a free site survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "Can a canopy cover a loading bay for trucks?", a: "Yes. The canopy is designed around the tallest vehicle, the turning space and the height of loading equipment, and all of this is checked on the free site survey." },
+        { q: "Loading bay ke upar shade kitni oonchi honi chahiye?", a: "Unchai sab se oonchi gaari aur loading equipment ki height par depend karti hai. Survey mein truck ki height naap kar final unchai tay ki jati hai. Call ya WhatsApp: 0302 4001063." },
+        { q: "Will rain drain onto the loading dock?", a: "It should not. The slope and gutters are set so water runs to the outer edge, away from the dock door. We check the drainage on the survey and show the layout in the written quotation." },
+      ],
+      links: [["/factory-parking-shade", "Factory parking shade"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/shade-installation-time", "Shade installation time"]],
+    },
+  },
+  {
+    path: "/shop-front-awning",
+    title: "Shop Front Awning for Markets & Plazas | TSP Tensile",
+    description: "Shop front awnings and walkway canopies for markets and plazas: projection, fixing to the cladding, rain drainage and a clear walkway. Call 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Shop fronts · Markets and plazas",
+      h1: "Shop Front Awning for Markets and Plazas",
+      lead: "A shop front awning gives customers and goods a dry walkway in front of the shop, and it still lets light reach the window. We set the projection, the fixing and the slope around the width of the walkway and the cladding behind it, so the awning does not trap water or block the entrance. The design is confirmed on a free site survey before any quotation.",
+      image: "/images/hero_canopy.jpg",
+      sections: [
+        { h2: "How far the awning should project", items: [
+          "Walkway width: the projection leaves a clear path for people and trolleys.",
+          "Shop sign and light: the awning is kept clear of the fascia and signage.",
+          "Neighbouring fronts: a continuous line along a plaza looks better and drains better.",
+        ] },
+        { h2: "Fixing to the cladding", paras: [
+          "Awnings are fixed to the building face with brackets sized for the load and the wind. Where the cladding is tile, stone or aluminium composite, the fixing points are chosen for that material and sealed so water does not run into the wall.",
+        ] },
+        { h2: "Drainage and monsoon rain", paras: [
+          "The fabric slopes toward a gutter at the outer edge, and downpipes are placed where they do not drip onto the walkway or the entrance. In monsoon rain this keeps the footpath usable in front of the shops.",
+        ] },
+        { h2: "Fabric and colour", items: [
+          "PVC coated tensile fabric in light colours keeps the front cooler.",
+          "Colour choice affects both the look of the building and how visible the signage is.",
+          "The fabric can be cleaned with water and a soft brush to keep it looking new.",
+        ] },
+        { h2: "Shared plazas and markets", paras: [
+          "In shared plazas and markets, the awning line, height and colour are often agreed with the building owner or the plaza management before fabrication. We can work from a plan of the frontage and the walkway.",
+        ] },
+        { h2: "Book a free site survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "Can a shop front awning be fixed to an existing shop?", a: "Usually yes, if the cladding or wall can take the brackets. We check the wall type and fixing points on the free site survey and tell you if a freestanding frame is the better choice." },
+        { q: "Dukan ke samne awning kitna nikalna chahiye?", a: "Ye walkway ki chaurai aur sign ki jagah par depend karta hai. Survey mein walkway naap kar projection tay ki jati hai, taake log aur trolley aram se guzar sakein. Call ya WhatsApp: 0302 4001063." },
+        { q: "Will the awning block my shop sign?", a: "It can if it is placed carelessly, so the height and projection are set around your fascia and signage at the survey. The written quotation shows the final layout before fabrication starts." },
+      ],
+      links: [["/entrance-canopy", "Entrance canopies"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/shade-installation-time", "Shade installation time"]],
+    },
+  },
+  {
+    path: "/corner-plot-car-shade",
+    title: "Car Shade for Corner Plots & Two-Road Houses | TSP Tensile",
+    description: "Car shade for corner plots and houses with two entrances: post positions, gate swing, turning space and wall fixing. Free survey, call 0302 4001063.",
+    priority: 0.7,
+    page: {
+      eyebrow: "Car shades · Corner plots",
+      h1: "Car Shade for a Corner Plot or House with Two Roads",
+      lead: "A corner plot or a house with two road frontages often has more than one gate, so the car shade has to work with both entrances and not block either one. We plan the posts, the turning space and the height around the gate swing and the boundary wall, and choose a wall mounted or freestanding frame to suit the space. Each layout is confirmed on a free site survey before any quotation.",
+      image: "/images/hero_canopy.jpg",
+      sections: [
+        { h2: "Plan around both gates", items: [
+          "Mark each gate and how far it opens, so no post sits inside the swing.",
+          "Check where a car turns in from each road.",
+          "Keep the sightline clear near the corner for a safe exit.",
+        ] },
+        { h2: "Where the posts go", paras: [
+          "Posts are kept off the driving line and out of the way of the gate hinges. Where the plot is narrow, a wall mounted frame or a cantilever design keeps the front open. The engineer checks the final post spacing on the survey.",
+        ] },
+        { h2: "Turning space and height", items: [
+          "Allow room for a car to reverse out in one move.",
+          "Set the low side high enough for SUVs and vans.",
+          "Check overhead wires and street lights near the corner before fixing.",
+        ] },
+        { h2: "Rules and the boundary", paras: [
+          "Corner plots can sit close to road setbacks and society rules. Ask about height and setbacks before work starts, and we check them with you during the survey.",
+        ] },
+        { h2: "Wind and rain at a corner", paras: [
+          "A corner catches wind from two directions, so footings and fixings are sized for the wind exposure. The fabric is tensioned tight so that it sheds rain instead of holding it.",
+        ] },
+        { h2: "Book a free site survey", paras: [CALL] },
+      ],
+      faqs: [
+        { q: "What shade works best on a corner plot with two gates?", a: "Often a cantilever or wall mounted frame, because it keeps posts away from both gates. The survey decides the best design once the gate swing and turning space are measured." },
+        { q: "Do two gates mean two shades?", a: "Not always. One shade can cover a long side if the posts sit between the gates, and in other cases two smaller shades suit better. We advise after the free survey." },
+        { q: "Corner plot par car shade mein posts kahan lagte hain?", a: "Posts gate ke swing aur gaari ke rasta se bahar rakhe jate hain. Wall mounted ya cantilever design se posts kam hote hain. Final jagah survey par tay hoti hai. Call ya WhatsApp: 0302 4001063." },
+      ],
+      links: [["/two-car-parking-shade", "Two car parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/shade-selector", "Shade selector"]],
     },
   },
 ];
