@@ -242,7 +242,7 @@ export const CITIES_DATA: Record<string, CityData> = {
           "Margalla wind: ask for the post section, base plate, anchor bolts and footing size in writing, especially on open corner plots.",
           "Summer: a light coloured roof with open sides feels cooler than a low, closed-in one.",
           "Winter: clear wet leaves and pine needles off the fabric and out of any gutter, so water does not back up.",
-          "Buying from a parking shed manufacturer: ask who fabricates the frame and who comes back if the fabric needs re-tensioning. Ours is fabricated at our G-12/4 workshop.",
+          "Buying from a parking shed manufacturer: ask who fabricates the frame and where it is made. Ours is fabricated at our G-12/4 workshop.",
         ],
         links: [["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/cantilever-parking-shade", "Cantilever parking shed"], ["/tensile-shade-cost-factors", "What changes the cost of a parking shed"]],
       },

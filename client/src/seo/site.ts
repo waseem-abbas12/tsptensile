@@ -185,8 +185,8 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Fabrication at our Ferozepur Road workshop: steel cut, welded, primed and painted while the fabric is cut and welded to pattern.",
           "Installation: footings and anchor bolts, frame erection, then the fabric is fitted and tensioned so it stays tight and sheds rain.",
         ] },
-        { h2: "Lifespan and care", paras: [
-          "With correct tension and basic care, the fabric performs well for many years. Care is simple: rinse dust and smog off with water and a soft brush every few months, clear leaves before the monsoon, and call us if the fabric starts to sag or flap, because re-tensioning early prevents wear at the edges.",
+        { h2: "Care and maintenance", paras: [
+          "Care is simple: rinse dust and smog off with water and a soft brush every few months, clear leaves before the monsoon, and watch that the fabric stays tight. A fabric that sags or flaps wears at the edges, so check it after storms and before the rains.",
         ] },
         { h2: "How big should a tensile shade be?", items: [
           "One car: plan a covered area of about 2.5 to 3 m wide by 5 to 5.5 m deep, so doors open fully and the bonnet and boot stay under the fabric.",
@@ -273,7 +273,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Restaurants and farmhouses on Park Road and Chak Shahzad: sail and umbrella shapes over seating, rated for open-plot wind.",
         ] },
         { h2: "Tensile fabric vs polycarbonate vs steel sheet in Islamabad", items: [
-          "Tensile PVC fabric: light, reflects much of the sun’s heat, quiet in rain, and sheds hail when it is tensioned and sloped correctly. It needs occasional cleaning and a re-tension check.",
+          "Tensile PVC fabric: light, reflects much of the sun’s heat, quiet in rain, and sheds hail when it is tensioned and sloped correctly. It needs occasional cleaning and a check that it stays tight.",
           "Polycarbonate sheet: lets daylight through, but thin sheets can crack under large hail and clear sheets can get hot in direct sun.",
           "Steel sheet (GI or PPGI): strong and long lasting, but heats up in summer and is loud in rain and hail, and needs a heavier frame and foundation.",
           "For car parking, porches and courtyards where you want shade without heat or noise, fabric usually fits best; for a fully closed roof, steel is common. Our engineer will recommend one after the free survey.",
@@ -367,12 +367,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "What not to use", items: ["Strong solvents, petrol, thinners or harsh chemical cleaners.", "Bleach or strong acid cleaners.", "Wire brushes, abrasive pads or metal scrapers.", "High-pressure jets aimed at the seams and edges."] },
         { h2: "Smog and dust in Lahore and Islamabad", paras: ["Smog and road dust build up on the surface faster in the cities. Rinse the shade as soon as you can after a dust storm, and keep a light wash as part of your routine."] },
         { h2: "Before the monsoon", items: ["Clear leaves and dirt from the gutter on the low edge so rain can run off.", "Check the fabric tension and look for loose spots along the edges and seams.", "Look at the frame joints and fixings for rust or loose bolts."] },
-        { h2: "When to call us", paras: ["If the fabric is torn, a seam is opening or the shade sags after a storm, do not wait. Call us for a check and re-tensioning. Our number is 0302 4001063."] },
+        { h2: "When to call us", paras: ["If the fabric is torn, a seam is opening or the shade sags after a storm, do not wait: a damaged shade is unsafe in wind. We build new shades only and do not repair old ones, but we can survey the site for free and build a new shade. Our number is 0302 4001063."] },
       ],
       faqs: [
         { q: "How often should a tensile fabric shade be cleaned?", a: "A light wash every few months keeps dust and smog off the surface. Shades near busy roads may need it more often. Clean before the monsoon starts." },
         { q: "Kya tensile shade ko pani se dho sakte hain?", a: "Ji haan, saaf pani aur naram brush ya kapda kaafi hai. Tez chemicals, bleach aur wire brush istemal na karein, kyunki ye fabric ki coating ko nuqsan pohanchate hain." },
-        { q: "Can you check or re-tension an existing shade?", a: "Yes. Call us on 0302 4001063 for a check. It covers fabric tension, seams, edges and the frame joints." },
+        { q: "Can you repair or re-tension an old shade?", a: "No. We make and install new shades only. If your shade is torn or sagging beyond cleaning, call 0302 4001063 for a free site survey and a written quotation for a new one." },
       ],
       links: [["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/pvc-fabric-shades", "PVC fabric shades"]],
     },
@@ -1241,7 +1241,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Corner houses: a cantilever along the side wall to keep the gate clear.",
         ] },
         { h2: "Why being nearby helps", paras: [
-          "Short travel means quick surveys, faster fitting and easy follow-up visits for re-tensioning or any adjustment later on.",
+          "Short travel means quick surveys, faster fitting and easy follow-up visits for questions about your new shade later on.",
         ] },
         { h2: "Book a survey", paras: [CALL] },
       ],
@@ -1651,38 +1651,44 @@ const KEYWORD_ROUTES: SeoRoute[] = [
   },
   {
     path: "/tensile-fabric-replacement",
-    title: "Tensile Fabric Replacement & Shade Repair | TSP Tensile",
+    title: "New Tensile Shade to Replace an Old One | TSP Tensile",
     description:
-      "Old shade sagging, torn or holding water? When to re-tension, repair or replace tensile fabric on an existing frame in Lahore and Islamabad. 0302 4001063.",
+      "Old shade sagging, torn or holding water? We do not repair old shades: we build and install a new tensile shade, with new fabric and frame. Call 0302 4001063.",
     priority: 0.7,
     page: {
-      eyebrow: "Repair, re-tension & replacement",
-      h1: "Tensile Fabric Replacement and Shade Repair",
-      lead: "Many car shades in Lahore and Islamabad were put up years ago and now sag, flap in the wind or hold pools of rain water. Often the steel frame is still sound and only the fabric needs attention. Before you pull everything down, it is worth having the shade checked: a loose fabric can sometimes be re-tensioned, a small tear repaired, and a worn-out cover replaced on the same frame.",
+      eyebrow: "New shade installation",
+      h1: "A New Tensile Shade to Replace Your Old One",
+      lead: "Many car shades in Lahore and Islamabad were put up years ago and now sag, flap in the wind or hold pools of rain water. TSP Tensile makes and installs new shades only; we do not repair old ones. If your old shade is past saving, we survey the site for free and build a new tensile shade with new international grade PVC fabric and a new steel frame made for your space.",
       image: "/images/detail_structure.jpg",
       sections: [
-        { h2: "Signs your shade needs attention", items: [
+        { h2: "When an old shade is better replaced with a new one", items: [
           "Water collects in a dip instead of running off after rain.",
           "The fabric flaps or drums loudly in wind.",
           "Tears near corners, edges or fixing points.",
           "The coating has gone chalky, cracked or stiff, and light shows through.",
           "Rust at the base of posts, joints or fixing plates.",
         ] },
-        { h2: "Re-tension, repair or replace", paras: [
-          "If the fabric is in good condition but loose, re-tensioning the corners and edge cables can bring back a tight, rain-shedding shape. A small, clean tear away from the edges may be repairable. When the coating is worn out, the fabric is badly stretched or tears are spreading, a new fabric made to fit the frame is the lasting fix.",
+        { h2: "What a new shade gives you", paras: [
+          "A new tensile shade is designed from scratch for your site: the frame, footings and fabric pattern are made together, so the fabric is cut to the frame and tensioned into a shape that sheds rain instead of pooling it. You get new international grade PVC coated fabric, a new steel frame primed and painted in our workshop, and a structural warranty of up to 15 years with the exact terms written in the quotation.",
         ] },
-        { h2: "Checking the frame first", paras: [
-          "New fabric pulls hard on the steel, so our engineer first checks the posts, welds, base plates and footings. Surface rust can be cleaned and repainted; a weak post or cracked weld is fixed before any new fabric goes on. If the frame is not worth saving, we will say so plainly.",
+        { h2: "What happens to the old shade", paras: [
+          "The old shade is removed or cleared before the new one goes up, because a new frame needs its own footings and clear working space. We agree how the old structure is cleared, and what you want kept or moved, at the free site survey, so there are no surprises on the day.",
         ] },
-        { h2: "Book an inspection", paras: [
-          "Send a photo of the shade on WhatsApp so we can give you an early idea, then we visit to measure and confirm.",
+        { h2: "Free site survey for your new shade", items: [
+          "Our engineer measures the space and checks the wall or ground where posts will stand.",
+          "We discuss the design that fits: wall mounted, cantilever, 4-pole or double-side.",
+          "You choose fabric and colour, and we explain drainage and wind design for your site.",
+          "A written quotation follows, so you compare like with like.",
+        ] },
+        { h2: "Book a free site survey", paras: [
+          "Send a photo of the existing shade and the space on WhatsApp so we can give you an early idea, then we visit to measure and confirm.",
           CALL,
         ] },
       ],
       faqs: [
-        { q: "Purane frame par naya fabric lag sakta hai?", a: "Aksar haan, agar frame mazboot ho. Pehle posts, welding aur foundation check ki jati hai, zaroorat ho to marammat hoti hai, phir frame ke naap se naya fabric banaya jata hai." },
-        { q: "Why does water collect on my shade?", a: "Usually the fabric has lost tension or the slope is too flat. Re-tensioning can fix a loose fabric; if the shape itself is too flat, the fabric pattern or frame may need changing." },
-        { q: "Do you repair shades you did not build?", a: "We can inspect them. After checking the frame and fabric we tell you whether re-tensioning, repair or replacement makes sense, and give a written quotation." },
+        { q: "Do you repair old shades?", a: "No. We make and install new shades only. If your old shade is sagging, torn or rusted beyond saving, we can survey the site for free and build a new tensile shade for you." },
+        { q: "Purani shade ki jagah nayi shade kaise lagti hai?", a: "Hum purani shade ki marammat nahi karte, sirf nayi shade banate aur lagate hain. Free survey par naap aur jagah dekhi jati hai, phir nayi frame aur naya PVC fabric banaya jata hai. Call ya WhatsApp: 0302 4001063." },
+        { q: "Is the new shade covered by a warranty?", a: "Yes. Our structural warranty is up to 15 years, and the exact terms for the frame and fabric are written in your quotation before work starts." },
       ],
       links: [["/waterproof-car-shade", "Waterproof car roof shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"]],
     },
@@ -1821,7 +1827,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "We also plan where the melted ice and rain end up: your lawn, a drain or a gutter, never the neighbour’s wall.",
         ] },
         { h2: "Tension: fabric that pushes back", paras: [
-          "Correctly tensioned PVC coated fabric behaves a little like a drum skin. A hailstone hits, the fabric pushes back, and the stone bounces down the slope. Over many years fabric can relax slightly, so a shade that has started to sag should be re-tensioned before the next storm season.",
+          "Correctly tensioned PVC coated fabric behaves a little like a drum skin. A hailstone hits, the fabric pushes back, and the stone bounces down the slope. A shade whose fabric has started to sag no longer sheds hail well, so an old sagging shade is best replaced with a new one before the next storm season.",
         ] },
         { h2: "Hail net or PVC fabric shed over your car?", paras: [
           "A normal shade net is made for sun and lets hail and rain through, so it does not protect a parked car. A hail net needs a tight, strong frame and still lets rain in. A sloped, tensioned PVC fabric shed sheds both hail and rain, which is why we use it for a hail proof car shed in Islamabad. See also our note on shade net and HDPE fabric.",
@@ -1835,7 +1841,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Kya ole (hail) se tensile shade phat jata hai?", a: "Agar fabric tight ho aur slope sahi ho to ole takra kar neeche phisal jate hain aur shade mehfooz rehta hai. Zyada tar nuqsan dheele ya bilkul seedhe (flat) fabric par hota hai." },
         { q: "Is a hail-ready shade different from a normal tensile shade?", a: "It uses the same international grade PVC coated fabric. The difference is in the design: a steeper fall, higher tension and a frame sized for the wind at your site." },
         { q: "Is a hail net enough over a car, or do I need a PVC fabric shed?", a: "A hail net still lets rain through and needs a very tight, strong frame. A sloped PVC fabric shed stops both hail and rain, so it is the better cover for a parked car. Our engineer advises at the free site survey." },
-        { q: "My old shade sagged after a hail storm. Can it be fixed?", a: "Often yes. If the frame is sound, the fabric can be re-tensioned or replaced. Our engineer checks this at the free survey." },
+        { q: "My old shade sagged after a hail storm. Can it be fixed?", a: "We do not repair old shades; we build new ones. A shade that sagged in a hail storm is best replaced with a new frame and new PVC fabric, and our engineer plans it at the free survey." },
       ],
       links: [["/car-parking-shades-islamabad", "Car parking sheds in Islamabad"], ["/tensile-shade-islamabad", "Tensile shade in Islamabad"], ["/car-porch-shade-islamabad", "Car porch shade in Islamabad"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/tensile-fabric-replacement", "Fabric replacement & re-tensioning"], ["/farmhouse-parking-shade", "Farmhouse parking shade"]],
     },
@@ -1869,16 +1875,16 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Look for any sagging or pocket in the fabric.",
           "Clear leaves and dust out of gutters and downpipes.",
           "Check posts and bolts for rust or loose fittings.",
-          "Ask us to re-tension the fabric if it has relaxed.",
+          "If the fabric has relaxed and holds water, the shade is due for replacement with a new one.",
         ] },
         { h2: "Free site survey", paras: [CALL] },
       ],
       faqs: [
-        { q: "Barish mein shade ke beech paani khara ho jata hai, kya karein?", a: "Is ka matlab hai fabric dheela ho gaya hai ya slope kam hai. Re-tension kar ke ya slope barha kar ye masla hal hota hai. Hum survey kar ke sahi hal batate hain." },
+        { q: "Barish mein shade ke beech paani khara ho jata hai, kya karein?", a: "Is ka matlab hai fabric dheela ho gaya hai ya slope kam hai. Hum purani shade ki marammat nahi karte; nayi shade mein slope aur tension sahi rakhe jate hain taake paani na ruke. Free survey ke liye call karein: 0302 4001063." },
         { q: "Do I need a gutter on my car porch shade?", a: "Not always. If the low edge drains onto your own lawn or driveway, a gutter is not needed. Next to a door, a walkway or a neighbour’s wall, a gutter and downpipe keep the water where it belongs." },
         { q: "Is PVC tensile fabric fully waterproof?", a: "Yes, the coated fabric itself keeps rain out. Leaks almost always come from ponding, old damaged fabric or poor edge details, which is why slope and tension matter so much." },
       ],
-      links: [["/waterproof-car-shade", "Waterproof car roof shade"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/tensile-fabric-replacement", "Fabric replacement & repair"]],
+      links: [["/waterproof-car-shade", "Waterproof car roof shade"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/tensile-fabric-replacement", "New shade to replace an old one"]],
     },
   },
   {
@@ -2821,7 +2827,7 @@ const APP_ROUTES: SeoRoute[] = [
   { path: "/process", title: "Our Process: Survey to Installation | TSP Tensile", description: "How a TSP Tensile shade is made: free site survey, design and written quotation, workshop fabrication, installation and tensioning.", priority: 0.6, summary: { h1: "Our Process", text: "Every TSP Tensile shade follows the same four steps. First, a free site survey: our engineer visits, measures the space, checks the wall or ground for foundations, notes the sun direction and drainage, and talks through designs and colours. Second, design and a written quotation: you receive the shape, size, fabric and frame details along with the warranty terms. Third, fabrication: the steel frame is cut, welded, primed and painted in our own workshop on Ferozepur Road, Lahore or in G-12/4, Islamabad, while the fabric is cut and welded to the pattern. Fourth, installation: footings and anchor bolts go in, the frame is erected, and the fabric is fitted and tensioned so it stays tight, sheds rain and does not flap in the wind. Call or WhatsApp 0302 4001063 to book step one." } },
   { path: "/engineering", title: "Engineering: Steel Frames, Foundations & Fabric | TSP Tensile", description: "How we engineer tensile shades: steel frames, foundations and anchor bolts, fabric tension, slope and wind design.", priority: 0.6, summary: { h1: "Engineering", text: "A tensile shade looks light, but it is an engineered structure. The fabric only works in tension, so its shape is chosen to stay tight in every direction and to give rain and hail a clear path to run off. The steel frame and cables hold that shape and carry wind loads down into the foundations. Posts sit on concrete footings with anchor bolts sized for the height, the span and the wind exposure of the site, and a cantilever post carries more load than a 4-pole post, so it is designed heavier. Wall mounted shades are only fixed to solid brick or RCC; weaker walls get a steel back-frame or a slim column. Frames are primed and painted, or galvanized for coastal and humid sites. Our engineer checks all of this on site before fabrication starts." } },
   { path: "/about", title: "About TSP Tensile — Tensile Shed & PVC Fabric", description: "TSP Tensile (Tensile Shed & PVC Fabric) is led by Engr. Shaukat Rauf, with workshops in Lahore and Islamabad, open 24 hours.", priority: 0.6, summary: { h1: "About TSP Tensile", text: "TSP Tensile is the Tensile Shed & PVC Fabric business led by Engr. Shaukat Rauf. We design, fabricate and install car parking shades, porch and wall mounted shades, tensile canopies, walkway and entrance shades, school and mosque shades, pool and rooftop shades, and steel sheds. Our workshops are on Ferozepur Road in Lahore and in G-12/4, Islamabad, and we are open 24 hours. We use international grade PVC coated tensile fabric that is waterproof, heat proof and UV-protected, that performs well for many years when correctly tensioned and cared for. Steel frames are made in-house, and our structural work carries a warranty of up to 15 years with the exact terms written into each quotation. Every job begins with a free site survey." } },
-  { path: "/about/ceo", title: "Engr. Shaukat Rauf | TSP Tensile", description: "Engr. Shaukat Rauf leads design and engineering at TSP Tensile (Tensile Shed & PVC Fabric).", priority: 0.4, summary: { h1: "Engr. Shaukat Rauf", text: "Engr. Shaukat Rauf leads design and engineering at TSP Tensile. He has more than 18 years of experience in structural steel and tensile work in Saudi Arabia and Pakistan, including work with Haif Trading & Contracting in Riyadh, SAJCO, Sarwar & Company, FWO and Descon. That background shapes how TSP Tensile works: every shade starts with a site survey, foundations and wall fixings are checked before anything is fabricated, frames are made in the company’s own workshops, and the fabric is tensioned properly so it lasts. Customers in Lahore, Islamabad and Rawalpindi can reach the team any time on 0302 4001063." } },
+  { path: "/about/ceo", title: "Engr. Shaukat Rauf | TSP Tensile", description: "Engr. Shaukat Rauf leads design and engineering at TSP Tensile (Tensile Shed & PVC Fabric).", priority: 0.4, summary: { h1: "Engr. Shaukat Rauf", text: "Engr. Shaukat Rauf leads design and engineering at TSP Tensile. He has 15+ years of experience in structural steel and tensile work in Saudi Arabia and Pakistan, including work with Haif Trading & Contracting in Riyadh, SAJCO, Sarwar & Company, FWO and Descon. That background shapes how TSP Tensile works: every shade starts with a site survey, foundations and wall fixings are checked before anything is fabricated, frames are made in the company’s own workshops, and the fabric is tensioned properly so it lasts. Customers in Lahore, Islamabad and Rawalpindi can reach the team any time on 0302 4001063." } },
   { path: "/faq", title: "FAQs: Car Parking & Tensile Shades | TSP Tensile", description: "Answers about car parking and tensile shades: fabric, waterproofing, heat, life, approvals, surveys and installation time.", priority: 0.6, summary: { h1: "Frequently Asked Questions", text: "Common questions we answer every day. How is the price decided? By the number of cars, the size and design, the fabric and the foundation; we give a written quotation after a free site survey. Is the fabric waterproof and heat proof? Yes, international grade PVC coated tensile fabric keeps out rain and reflects sun. How long does it last? Many years with correct tension and basic care, and our structural work carries a warranty of up to 15 years. Which design fits a narrow driveway? A wall mounted or cantilever shade. Do I need society approval? Rules differ in DHA, Bahria Town and CDA sectors, so check before work; we help. How long does installation take? A typical home shade is fabricated and installed within days of approving the design." } },
   { path: "/shade-selector", title: "Which Shade Do I Need? Shade Selector | TSP Tensile", description: "Answer four questions about your place, space, cars and priority to see which car parking, porch, tensile or sail shade suits you. Free, no prices.", priority: 0.7, summary: { h1: "Which shade do I need?", text: "A free planning tool: answer four quick questions about where the shade is going (home, office, school, factory, rooftop or pool), what the space is like (narrow driveway, along a wall or open area), how many cars it covers and what matters most (rain and hail protection, looks or free space), and see which shade type fits. Narrow driveways usually suit wall mounted or cantilever shades; one or two cars at home suit a porch shade in an arch, pyramid or sail shape; long rows of cars suit cantilever or double-side parking shades; rooftops and lawns suit umbrella and sail shades. For full rain protection choose PVC coated fabric rather than shade net. Our engineer confirms the choice at a free site survey.", links: [["/car-parking-shades", "Car parking shades"], ["/wall-mounted-shade-lahore", "Wall mounted shades"], ["/cantilever-parking-shade", "Cantilever shades"], ["/contact", "Free site survey"], ["/sloping-driveway-shade", "Sloping driveway shade"], ["/rooftop-gazebo-shade", "Rooftop gazebo shade"]], sections: [PARKING_DESIGNS] }, faqs: [
     { q: "What shade is best for a narrow driveway?", a: "A wall mounted or cantilever shade, because neither needs posts at the front where the car drives in." },

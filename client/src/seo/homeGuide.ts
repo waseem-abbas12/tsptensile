@@ -95,7 +95,7 @@ export const HOME_GUIDE: { sections: GuideSection[]; faqs: { q: string; a: strin
       ],
       links: [
         ["/clean-tensile-shade", "How to clean a tensile shade"],
-        ["/tensile-fabric-replacement", "Tensile fabric replacement"],
+        ["/tensile-fabric-replacement", "New shade to replace an old one"],
         ["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"],
       ],
     },

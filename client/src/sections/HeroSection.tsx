@@ -109,7 +109,7 @@ export function HeroSection({ onQuoteOpen, scrollTo }: HeroSectionProps) {
             <motion.div className="hero-badges-row" variants={itemVariants}>
               <div className="hero-badge-pill">
                 <ShieldCheck size={16} />
-                <span>15-Year Fabric Warranty</span>
+                <span>Structural Warranty up to 15 Years</span>
               </div>
               <div className="hero-badge-pill">
                 <Wind size={16} />

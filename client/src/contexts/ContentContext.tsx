@@ -330,12 +330,12 @@ export const DEFAULT_CONTENT: SiteContent = {
   ceo: {
     name: "Shaukat Rauf",
     title: "Founder & Chief Executive",
-    intro: "Shaukat Rauf is a Mechanical & Architectural Engineering professional with 18+ years of experience spanning Saudi Arabia and Pakistan. After a distinguished career with companies including Haif Trading & Contracting (Riyadh), SAJCO, Sarwar & Company, FWO and Descon Engineering, he channelled his deep expertise in structural steel fabrication, tensile structures and PVC fabric systems into building TSP Tensile Structures — Pakistan's premier design-led tensile architecture practice.",
-    years: "18+",
-    projects: "120+",
+    intro: "Shaukat Rauf is a Mechanical & Architectural Engineering professional with 15+ years of experience spanning Saudi Arabia and Pakistan. After a distinguished career with companies including Haif Trading & Contracting (Riyadh), SAJCO, Sarwar & Company, FWO and Descon Engineering, he channelled his deep expertise in structural steel fabrication, tensile structures and PVC fabric systems into building TSP Tensile Structures — Pakistan's premier design-led tensile architecture practice.",
+    years: "15+",
+    projects: "100+",
     teamSize: "24",
     quotes: [
-      "Eighteen years of steel and fabric have taught me one thing: precision at the connection is where every great structure begins.",
+      "Fifteen years of steel and fabric have taught me one thing: precision at the connection is where every great structure begins.",
       "We do not sell shade. We engineer solutions — from site measurement and structural design through to PVC hot-air welding and final tensioning.",
       "Pakistan's climate is demanding. That is why we specify materials and details built to last, not to impress on day one and fail by year three.",
     ],
@@ -489,7 +489,7 @@ export const DEFAULT_CONTENT: SiteContent = {
     {
       name: "Materials & Design",
       faqs: [
-        { question: "What materials do you use?", answer: "We work with PVC-coated polyester, HDPE shade cloth, PTFE-coated glass fibre, ETFE foil and polycarbonate. The right material depends on your climate, budget, lifespan requirement and aesthetic intent." },
+        { question: "What materials do you use?", answer: "We build with international grade PVC coated tensile fabric on a steel frame, and use HDPE shade net where only sun cover is needed. The right material depends on your site, weather and how you use the space." },
         { question: "Can the design be custom?", answer: "Every project we do is custom. We do not work from a fixed catalogue. The geometry, material, colour and structural system are all designed for the specific site." },
         { question: "Can you match an existing colour or finish?", answer: "Yes. PVC and HDPE fabrics are available in a wide range of standard colours. Custom colour matching is possible for PVC at a minimum order quantity." },
         { question: "How do I choose between HDPE and PVC?", answer: "HDPE is lighter, breathable and more affordable — suited for residential and recreational use. PVC is heavier, fully waterproof and longer-lasting — suited for commercial and institutional use. We will recommend the right one for your project." },
@@ -508,14 +508,13 @@ export const DEFAULT_CONTENT: SiteContent = {
       faqs: [
         { question: "What maintenance does a tensile structure require?", answer: "PVC and PTFE membranes are largely self-cleaning with rainfall. An annual inspection of cable tensions, connection hardware and drainage is recommended. HDPE shade cloth should be checked annually for UV degradation." },
         { question: "Do you offer a warranty?", answer: "Yes. We give a structural warranty of up to 15 years on our steel fabrication, and the exact warranty terms for frame and fabric are written into your quotation before work starts." },
-        { question: "Can you repair an existing structure?", answer: "We assess existing structures from other installers on a case-by-case basis. Repairs, re-tensioning and fabric replacement are all services we offer." },
+        { question: "Can you repair an existing structure?", answer: "We make and install new shades only; we do not repair or re-tension old shades. If your old shade is beyond saving, we can survey the site for free and build a new one." },
       ],
     },
   ],
   offices: [
     { city: "Lahore", address: "Ferozepur Road, Lahore, Punjab", phone: "0302 4001063", email: "info@tsptensile.pk" },
-    { city: "Islamabad", address: "F-8 Markaz, Islamabad, ICT", phone: "0302 4001063", email: "info@tsptensile.pk" },
-    { city: "Rawalpindi", address: "Saddar, Rawalpindi, Punjab", phone: "0302 4001063", email: "info@tsptensile.pk" },
+    { city: "Islamabad", address: "G-12/4, near Suzuki Stop, Islamabad", phone: "0302 4001063", email: "info@tsptensile.pk" },
   ],
   calculator: DEFAULT_CALCULATOR_CONFIG,
   appSettings: DEFAULT_APP_SETTINGS,

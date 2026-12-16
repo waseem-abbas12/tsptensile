@@ -201,9 +201,9 @@ export default function LocationsPage() {
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "32px" }}>
               <motion.div variants={fadeUp} style={{ background: "rgba(255,255,255,0.05)", padding: "32px 28px", borderRadius: "8px", borderTop: "2px solid var(--teal)" }}>
                 <ShieldCheck size={32} style={{ color: "var(--sage)", marginBottom: "16px" }} />
-                <h3 style={{ fontSize: "18px", color: "white", margin: "0 0 10px" }}>15-Year Weather Warranty</h3>
+                <h3 style={{ fontSize: "18px", color: "white", margin: "0 0 10px" }}>Structural Warranty up to 15 Years</h3>
                 <p style={{ color: "rgba(255,255,255,0.7)", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
-                  Official manufacturer-backed guarantees on international grade PVDF fabrics against UV degradation, tearing, and fading.
+                  Structural warranty of up to 15 years on our steel work, with the exact terms written in your quotation.
                 </p>
               </motion.div>
 

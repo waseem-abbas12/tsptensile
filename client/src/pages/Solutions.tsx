@@ -39,7 +39,7 @@ const solutions = [
     benefits: [
       "Vast clear-span coverage up to 60+ meters with zero intermediate pillars",
       "Translucent membrane diffuses natural daylight while blocking 100% UV",
-      "15 to 25-year structural design lifespan with Grade 316 stainless rigging",
+      "Structural warranty up to 15 years, with the terms written in the quotation",
       "Self-cleaning PVDF/PTFE lacquer coating rinses clean with rain",
       "Quotation: in writing after a free site survey"
     ],
@@ -218,7 +218,7 @@ export default function SolutionsPage() {
             Commercial Tensile Fabric &amp; Cantilever Shade Systems in Pakistan
           </motion.h1>
           <motion.p className="page-hero-sub" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6 }}>
-            From single-vehicle cantilever parking sheds in DHA Lahore and Bahria Town to 50,000 sq ft industrial membrane roofs in Karachi, explore our specialized architectural tensile shade products built for Pakistan's climate.
+            From single-vehicle cantilever parking sheds to large commercial and industrial roofs, explore our specialized architectural tensile shade products built for Pakistan's climate.
           </motion.p>
         </div>
       </section>

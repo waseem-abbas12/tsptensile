@@ -28,12 +28,12 @@ COMPANY PROFILE:
 - Phone: ${company?.phone || "0302 4001063"}
 - Email: ${company?.email || "info@tsptensile.pk"}
 - WhatsApp: ${company?.whatsapp || "923024001063"}
-- Working Hours: ${company?.workingHours || "Monday – Saturday, 9:00 am – 6:00 pm"}
-- Offices: ${offices.map((o) => `${o.city} (${o.address}, Ph: ${o.phone})`).join("; ") || "Lahore (DHA Phase 5), Islamabad (F-8 Markaz), Rawalpindi (Saddar)"}
+- Working Hours: ${company?.workingHours || "Open 24 hours"}
+- Offices: ${offices.map((o) => `${o.city} (${o.address}, Ph: ${o.phone})`).join("; ") || "Lahore workshop (Ferozepur Road), Islamabad workshop (G-12/4, near Suzuki Stop)"}
 
 LEADERSHIP & TEAM:
 - CEO & Founder: ${ceo?.name || "Shaukat Rauf"} (${ceo?.title || "Founder & Chief Executive"})
-- Experience: ${ceo?.years || "9+"} years leading the firm, ${ceo?.projects || "120+"} completed projects, team of ${ceo?.teamSize || "24"} in-house architects, engineers, fabricators, and riggers.
+- Experience: ${ceo?.years || "15+"} years leading the firm, ${ceo?.projects || "100+"} completed projects, team of ${ceo?.teamSize || "24"} in-house architects, engineers, fabricators, and riggers.
 - Background: ${ceo?.intro || "Founded in Lahore in 2016 after a decade in structural engineering and architectural fabrication."}
 
 CORE SOLUTIONS & FABRIC ENGINEERING:
@@ -179,9 +179,8 @@ function generateLocalSmartResponse(query: string, content?: SiteContent): strin
     return `**ہمارے دفاتر اور سروس ایریاز:**
 
 ہم پاکستان بھر میں سروس فراہم کرتے ہیں، اور ہمارے اہم دفاتر یہاں موجود ہیں:
-- 📍 **Lahore:** DHA Phase 5, Lahore, Punjab
-- 📍 **Islamabad:** F-8 Markaz, Islamabad, ICT
-- 📍 **Rawalpindi:** Saddar, Rawalpindi
+- 📍 **Lahore:** Ferozepur Road, Lahore
+- 📍 **Islamabad:** G-12/4, near Suzuki Stop, Islamabad
 
 📞 ہیلپ لائن: **${phone}** | ✉️ ای میل: **${content?.company?.email || "hello@formfield.pk"}**`;
   }
@@ -195,7 +194,7 @@ function generateLocalSmartResponse(query: string, content?: SiteContent): strin
     const ceo = content?.ceo;
     return `**قیادت اور بانی (Leadership):**
 
-ہماری کمپنی کے بانی اور چیف ایگزیکٹو **${ceo?.name || "Shaukat Rauf"}** ہیں، جن کے پاس اسٹرکچرل انجینئرنگ اور ٹینسل فیبریکیشن کا 9+ سال سے زائد کا تجربہ ہے اور انہوں نے پاکستان بھر میں 120+ سے زائد کامیاب پراجیکٹس مکمل کیے ہیں۔`;
+ہماری کمپنی کے بانی اور چیف ایگزیکٹو **${ceo?.name || "Shaukat Rauf"}** ہیں، جن کے پاس اسٹرکچرل انجینئرنگ اور ٹینسل فیبریکیشن کا 15+ سال کا تجربہ ہے اور انہوں نے پاکستان بھر میں 100+ کامیاب پراجیکٹس مکمل کیے ہیں۔`;
   }
 
   if (

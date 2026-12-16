@@ -356,7 +356,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Link href="/sail-shade">Sail &amp; Hyper Shades</Link>
             <Link href="/school-and-mosque-shades">School &amp; Mosque Shades</Link>
             <Link href="/factory-parking-shade">Factory Parking Shade</Link>
-            <Link href="/tensile-fabric-replacement">Shade Fabric Replacement</Link>
+            <Link href="/tensile-fabric-replacement">New Shade to Replace an Old One</Link>
             <Link href="/tensile-vs-fiberglass-shade">Tensile vs Fiberglass Shade</Link>
             <Link href="/marquee-tensile-shade">Marquee &amp; Shadi Hall Canopy</Link>
             <Link href="/monsoon-waterproof-shade">Monsoon Waterproof Shade</Link>
