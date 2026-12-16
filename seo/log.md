@@ -68,3 +68,4 @@
 2026-12-16: new: https://www.tsptensile.com/corner-plot-car-shade (two gates, post positions, turning space; Roman Urdu FAQ; no prices)
 2026-12-16: refreshed: https://www.tsptensile.com/tensile-shade-cost-factors (Roman Urdu FAQ 'Parking shed ka quotation kaise milta hai?' + section 'Same cars, different quotation' + links to shade-installation-time and roof-slab-shade-fixing; title, H1, lead unchanged)
 2026-12-16: refreshed: https://www.tsptensile.com/car-parking-shades-lahore (H2 'Survey se quotation tak: kya hota hai' + Roman Urdu FAQ 'Survey ke waqt kya tayar rakhein?'; title, H1, lead unchanged)
+2026-12-16 daily-kw tensile shed / parking shed level A https://www.tsptensile.com/car-parking-shades-islamabad
