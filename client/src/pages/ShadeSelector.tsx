@@ -146,7 +146,7 @@ export default function ShadeSelectorPage() {
           <p className="sel-note">This is general guidance. Our engineer checks walls, ground, drainage, wind and society rules at a free site survey before anything is made.</p>
           <div className="sel-cta">
             <a className="cta-btn cta-btn-call" href={`tel:${SITE.phoneIntl}`}>Call now: {SITE.phone}</a>
-            <a className="cta-btn cta-btn-wa" href={`https://wa.me/${SITE.whatsapp}?text=${wa}`} target="_blank" rel="noopener noreferrer">Send my answers on WhatsApp</a>
+            <a className="cta-btn cta-btn-wa" href={`https://wa.me/${SITE.whatsapp}?text=${wa}`} target="_blank" rel="noopener noreferrer">Send this to WhatsApp</a>
           </div>
         </div>
       </section>

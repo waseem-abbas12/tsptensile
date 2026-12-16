@@ -129,7 +129,7 @@ export function QuotePanel({ onClose }: QuotePanelProps) {
                   />
                 </label>
                 <label>
-                  WhatsApp number
+                  WhatsApp number · WhatsApp par quotation
                   <input
                     required
                     type="tel"
@@ -170,7 +170,7 @@ export function QuotePanel({ onClose }: QuotePanelProps) {
 
                 <div className="form-row">
                   <label>
-                    City
+                    City (optional)
                     <select value={formData.city} onChange={update("city")}>
                       <option value="" disabled>
                         Select city
@@ -183,7 +183,7 @@ export function QuotePanel({ onClose }: QuotePanelProps) {
                     </select>
                   </label>
                   <label>
-                    Project type
+                    Project type (optional)
                     <select
                       value={formData.projectType}
                       onChange={update("projectType")}
@@ -202,7 +202,7 @@ export function QuotePanel({ onClose }: QuotePanelProps) {
                 </div>
 
                 <label>
-                  What are you imagining?
+                  What are you imagining? (optional)
                   <textarea
                     rows={4}
                     placeholder="Tell us about the site, size or timeline"
@@ -282,7 +282,7 @@ export function QuotePanel({ onClose }: QuotePanelProps) {
                     rel="noopener noreferrer"
                     className="button button-whatsapp full-width"
                   >
-                    <MessageCircle size={18} /> Open in WhatsApp
+                    <MessageCircle size={18} /> Open in WhatsApp · WhatsApp par quotation
                   </a>
                   <button
                     className="button button-dark full-width"
