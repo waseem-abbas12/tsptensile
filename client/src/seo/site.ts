@@ -114,6 +114,11 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Car parking shed or car parking shade?", paras: [
           "Buyers search for both, and they usually mean the same thing: a roof over parked cars. In practice a ‘shed’ is often a steel sheet roof, while a ‘shade’ is tensile fabric. A sheet roof gets hot in the sun and radiates that heat onto the car; light-coloured PVC fabric reflects most of the sun, lets soft light through and needs a lighter frame. If you want a hard sheet roof, for example for a workshop or storage, we build those too, but for parking most customers choose fabric.",
         ] },
+        { h2: "Front posts, rear posts or wall fixed: where do the supports go?", items: [
+          "Front posts: suit a site where the door can open fully; check the door opening and the turning space in front of the car.",
+          "Rear posts: keep the front clear for turning, but need room behind the car and sound ground; check the site condition first.",
+          "Wall fixed: no posts on the driveway, but the wall must be strong enough for the load; the survey checks the wall and its height.",
+        ] },
         { h2: "Size it by the number of cars", paras: [
           "Plan for the bay, not just the car. A common rule is about 2.5 to 3 m of width per car so the doors open fully, and 5 to 5.5 m of depth so the bonnet and boot stay dry. Two cars side by side, two in tandem and three in a row each suit a different frame, and the post positions should be marked on the ground before fabrication starts.",
         ] },
@@ -143,8 +148,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Kya ye shade waterproof aur heat proof hai?", a: "Ji haan. Coated PVC tensile fabric barish rokta hai aur dhoop wapas karta hai." },
         { q: "Is a car parking shed the same as a car parking shade?", a: "Mostly yes. People use both words for a roof over parked cars. A shed often means a sheet roof and a shade means tensile fabric; fabric stays cooler, is fully waterproof and looks lighter. We build both and help you choose at the free site survey." },
         { q: "Is car parking shade ki warranty hai?", a: "Ji, structural warranty up to 15 saal tak hai. Fabric international-grade PVC hai jo waterproof aur heat proof hai." },
+        { q: "Do I need a post in the middle of my driveway?", a: "Not always. A wall mounted or cantilever shade can keep the driveway clear, while a 4-pole shade uses posts on the sides. The survey decides which layout fits your door opening and turning space." },
       ],
-      links: [["/high-vehicle-parking-shade", "High vehicle parking shade"], ["/car-shade-society-approval", "Car shade and society approval"], ["/shade-selector", "Shade selector"], ["/apartment-parking-shade", "Apartment and society parking shade"], ["/arch-parking-shade", "Arch parking shade"], ["/bus-shelter-shade", "Bus shelter and bus stop shade"], ["/factory-parking-shade", "Factory parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ...CITY_LINKS, ["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/farmhouse-parking-shade", "Farmhouse parking shade"], ["/sloping-driveway-shade", "Sloping driveway shade"], ["/rooftop-gazebo-shade", "Rooftop gazebo shade"], ["/car-parking-shades-multan", "Car parking shades in Multan"], ["/car-parking-shades-faisalabad", "Car parking shades in Faisalabad"], ["/car-parking-shades-sialkot", "Car parking shades in Sialkot"], ["/car-parking-shades-peshawar", "Car parking shades in Peshawar"], ["/car-parking-shades-karachi", "Car parking shades in Karachi"], ["/ev-charging-shade", "EV charging shade"], ["/school-bus-parking-shade", "School bus parking shade"]],
+      links: [["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/high-vehicle-parking-shade", "High vehicle parking shade"], ["/car-shade-society-approval", "Car shade and society approval"], ["/shade-selector", "Shade selector"], ["/apartment-parking-shade", "Apartment and society parking shade"], ["/arch-parking-shade", "Arch parking shade"], ["/bus-shelter-shade", "Bus shelter and bus stop shade"], ["/factory-parking-shade", "Factory parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ...CITY_LINKS, ["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/farmhouse-parking-shade", "Farmhouse parking shade"], ["/sloping-driveway-shade", "Sloping driveway shade"], ["/rooftop-gazebo-shade", "Rooftop gazebo shade"], ["/car-parking-shades-multan", "Car parking shades in Multan"], ["/car-parking-shades-faisalabad", "Car parking shades in Faisalabad"], ["/car-parking-shades-sialkot", "Car parking shades in Sialkot"], ["/car-parking-shades-peshawar", "Car parking shades in Peshawar"], ["/car-parking-shades-karachi", "Car parking shades in Karachi"], ["/ev-charging-shade", "EV charging shade"], ["/school-bus-parking-shade", "School bus parking shade"]],
     },
   },
   {
@@ -299,6 +305,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Plan the posts so doors open fully and the gate, drain and gutter stay clear.",
           "Set the slope so hail and rain run to one low edge, not onto cars or seating.",
         ] },
+        { h2: "Tensile shade for the front of an Islamabad house", items: [
+          "Gate clearance: the canopy is planned so the gate and the car door can still open fully.",
+          "Front elevation and windows: the canopy stays clear of upper windows and balconies, so light and airflow are not blocked.",
+          "Post positions: posts are placed away from the path and steps, and footings are checked at the survey.",
+          "Rain water away from the entrance: the slope drains the fabric to a low edge that does not run onto the door or steps.",
+        ] },
         { h2: "What happens at the free survey", paras: [
           "Our engineer visits your plot, measures the area and heights, checks the ground for foundations and notes any sector or society rules on height and setbacks. You then receive a written quotation that lists the frame, fabric and installation.",
         ] },
@@ -310,9 +322,10 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Kya tensile shade Islamabad ke ole (hail) bardasht kar leta hai?", a: "Ji haan, agar fabric sahi tension mein ho aur slope theek ho. Ole takra kar neeche phisal jate hain. Dheela ya seedha fabric hi kharab hota hai." },
         { q: "What should I prepare before the free survey in Islamabad?", a: "Keep the plot size or a rough sketch, the cars or people the shade must cover, the spot you want it on, and a few photos. Our engineer measures the rest on site. Call 0302 4001063 to book." },
         { q: "Where is your Islamabad workshop?", a: "G-12/4, near Suzuki Stop. Please call 0302 4001063 before visiting." },
+        { q: "Can a tensile shade go over my front door or gate?", a: "Yes, a small canopy can cover a front door or gate area when the gate swing, the path and the height are checked first. The free survey confirms the post positions and how rain will run off away from the entrance." },
         { q: "Do you cover farmhouses on Park Road and Chak Shahzad?", a: "Yes, along with all sectors, DHA, Bahria Town and Gulberg Greens." },
       ],
-      links: [["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/car-parking-shade-dha-islamabad", "Car parking shade in DHA Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/car-porch-shade-islamabad", "Car porch shade in Islamabad"]],
+      links: [["/entrance-canopy", "Entrance canopies"], ["/car-parking-shade-g-sectors-islamabad", "Car parking shade in G sectors"], ["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/car-parking-shade-dha-islamabad", "Car parking shade in DHA Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/car-porch-shade-islamabad", "Car porch shade in Islamabad"]],
     },
   },
   {

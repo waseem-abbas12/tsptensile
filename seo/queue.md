@@ -1,5 +1,5 @@
-- [ ] (competitor 2026-12-17, TOP) /tensile-shade-islamabad (client/src/seo/site.ts; ~900 words vs 2,200 on the Lahore page): add H2 'Tensile shade for the front of an Islamabad house' (gate clearance, front elevation and windows, post positions, rain water away from the entrance) + link /entrance-canopy. Add-only; no title/H1/meta change, no prices, no invented projects. Target 'tensile shade islamabad'.
-- [ ] (competitor 2026-12-17, TOP) /car-parking-shades (client/src/seo/site.ts): add H2 'Front posts, rear posts or wall fixed: where do the supports go?' (short list: door opening, turning space and site condition for each) + links /cantilever-parking-shade and /wall-mounted-shade-lahore. Add-only; no prices. Target 'car parking shade'.
+- [x] (competitor 2026-12-17, TOP) /tensile-shade-islamabad (client/src/seo/site.ts; ~900 words vs 2,200 on the Lahore page): add H2 'Tensile shade for the front of an Islamabad house' (gate clearance, front elevation and windows, post positions, rain water away from the entrance) + link /entrance-canopy. Add-only; no title/H1/meta change, no prices, no invented projects. Target 'tensile shade islamabad'. (done 2026-12-17: section + FAQ + 2 links; title/H1/lead unchanged)
+- [x] (competitor 2026-12-17, TOP) /car-parking-shades (client/src/seo/site.ts): add H2 'Front posts, rear posts or wall fixed: where do the supports go?' (short list: door opening, turning space and site condition for each) + links /cantilever-parking-shade and /wall-mounted-shade-lahore. Add-only; no prices. Target 'car parking shade'. (done 2026-12-17: section + FAQ + wall-mounted link; title/H1/lead unchanged)
 - [ ] (competitor 2026-12-17, TOP) /tensile-shade-lahore (client/src/seo/site.ts): add FAQ 'Can I plan lights under a tensile shade?' (answer first; cable route and fixing points decided before fabrication, wiring by a qualified electrician; state only what /illuminated-tensile-shade already says) + link /illuminated-tensile-shade. Add-only. Target 'tensile shade lahore'.
 - [ ] (weekly 2026-12-17, TOP) 'tensile shade' (GSC: 181 impr, pos 9.5): confirm the ranking URL with a GSC page filter, then add 2 descriptive contextual links to /tensile-shade-lahore, from /locations/lahore and the home page, anchor 'tensile shade in Lahore'. No title or H1 change.
 - [ ] (weekly 2026-12-17, TOP) /arch-parking-shade (GSC: 18 impr, pos 14.8, 0 clicks): add Roman Urdu FAQ 'Arch parking shade kin jagahon par lagta hai?' answered in the first sentence; survey needs only, no sizes or prices unless owner confirms them.
@@ -104,7 +104,7 @@
 [x] rooftop gazebo tensile shade | /rooftop-gazebo-shade | homes, terraces, roof slab fixing checks
 [x] 2026-12-12 done (sprint day 6) plaza parking shade lahore | /plaza-parking-shade-lahore | tenants, visitor bays, double-side rows
 [x] 2026-12-05 shade for sloping driveway / ramp parking | /sloping-driveway-shade | posts on a ramp, level roof vs following slope, basement ramps in DHA
-[ ] 2026-12-05 shade over solar panels or under solar roof | /solar-carport-shade | can fabric and solar share a frame; confirm service scope with owner first
+[ ] 2026-12-05 shade over solar panels or under solar roof | /solar-carport-shade | can fabric and solar share a frame; confirm service scope with owner first (2026-12-17: not built, owner scope confirmation still pending)
 [x] 2026-12-05 how to clean tensile fabric shade | /clean-tensile-shade | smog and dust, what not to use, care before monsoon
 [x] 2026-12-12 done (sprint day 6) 2026-12-05 shade height for SUV, Hiace, Coaster | /high-vehicle-parking-shade | clear height for vans, school buses, delivery vehicles
 [x] 2026-12-12 done (sprint day 6) 2026-12-05 society approval for car shade (DHA, Bahria, CDA) | /car-shade-society-approval | what to ask the society, drawings, height and projection limits (no invented rules)
@@ -114,7 +114,7 @@
 [x] 2026-12-05 tensile shade with lights at night | /illuminated-tensile-shade | uplighting through fabric, conduit in frame (image project_night_illuminated_canopy.jpg)
 [x] 2026-12-05 shade installation time / how many days | /shade-installation-time | survey to handover steps and what delays a job (no invented day counts)
 [x] 2026-12-05 shade for terrace / roof slab fixing | /roof-slab-shade-fixing | checking slab, waterproofing around bolts, parapet fixing
-[ ] 2026-12-05 cricket net / sports ground shade | /sports-ground-shade | spectator seating, dugouts, nets (confirm scope with owner)
+[ ] 2026-12-05 cricket net / sports ground shade | /sports-ground-shade | spectator seating, dugouts, nets (confirm scope with owner) (2026-12-17: not built, owner scope confirmation still pending)
 - [x] Page: hotel and guest house drop-off canopy plus guest parking shade [skipped: duplicate of /entrance-canopy]
 - [x] Page: nursery and plant sales shade (shade net percentages vs PVC, airflow) [skipped: duplicate of /shade-net-hdpe]
 - [x] Page: wedding lawn permanent tensile shade (spans, drainage, lighting) [skipped: duplicate of /marquee-tensile-shade]
