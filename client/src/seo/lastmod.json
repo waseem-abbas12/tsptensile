@@ -3,7 +3,7 @@
  "/apartment-parking-shade": "2026-12-06",
  "/bus-shelter-shade": "2026-12-06",
  "/cantilever-parking-shade": "2026-12-13",
- "/car-parking-shades": "2026-12-14",
+ "/car-parking-shades": "2026-12-17",
  "/car-parking-shades-faisalabad": "2026-12-13",
  "/car-parking-shades-islamabad": "2026-12-16",
  "/car-parking-shades-karachi": "2026-12-13",
@@ -36,7 +36,7 @@
  "/sloping-driveway-shade": "2026-12-11",
  "/tensile-fabric-replacement": "2026-12-16",
  "/tensile-shade-cost-factors": "2026-12-16",
- "/tensile-shade-islamabad": "2026-12-11",
+ "/tensile-shade-islamabad": "2026-12-17",
  "/tensile-shade-lahore": "2026-12-15",
  "/tensile-structure-lahore": "2026-12-16"
 }

@@ -76,3 +76,4 @@
 2026-12-17 competitor-review tensile shade, tensile shade lahore, tensile shade islamabad, car parking shade
 2026-12-17: refreshed: https://www.tsptensile.com/tensile-shade-islamabad (H2 front of house: gate clearance, windows, posts, drainage; FAQ front door/gate; links /entrance-canopy and /car-parking-shade-g-sectors-islamabad; title, H1, lead unchanged)
 2026-12-17: refreshed: https://www.tsptensile.com/car-parking-shades (H2 front posts, rear posts or wall fixed; FAQ middle post on driveway; link /wall-mounted-shade-lahore; title, H1, lead unchanged)
+2026-12-17 daily-kw tensile shade level A https://www.tsptensile.com/tensile-shade-islamabad
