@@ -311,6 +311,16 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Post positions: posts are placed away from the path and steps, and footings are checked at the survey.",
           "Rain water away from the entrance: the slope drains the fabric to a low edge that does not run onto the door or steps.",
         ] },
+        { h2: "How do you compare two tensile shade quotations in Islamabad?", paras: [
+          "Compare them line by line on the same size, because two shades that look alike in a photo can be very different in steel, fabric and foundations. Ask for each answer in writing before you approve the work.",
+        ], items: [
+          "Covered area and clear height: the usable space under the fabric, not just the outer frame size.",
+          "Steel: post and beam sections, thickness, and how the steel is primed and painted against monsoon rust.",
+          "Fabric: the coating type, colour, and how edges and corners are welded and reinforced.",
+          "Foundations: footing or wall fixing method, and whether open-plot or hillside wind has been allowed for.",
+          "Drainage: which edge rain and hail will run to, and whether a gutter or downpipe is included.",
+          "After installation: what the warranty covers and excludes, and who re-tensions the fabric if it loosens.",
+        ] },
         { h2: "What happens at the free survey", paras: [
           "Our engineer visits your plot, measures the area and heights, checks the ground for foundations and notes any sector or society rules on height and setbacks. You then receive a written quotation that lists the frame, fabric and installation.",
         ] },
@@ -321,11 +331,14 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "How long does a tensile shade take in Islamabad?", a: "After the free survey and your approval, the frame and fabric are made in the workshop and fitted on site; most home shades are installed in a day once materials are ready. We confirm the timeline in the written quotation." },
         { q: "Kya tensile shade Islamabad ke ole (hail) bardasht kar leta hai?", a: "Ji haan, agar fabric sahi tension mein ho aur slope theek ho. Ole takra kar neeche phisal jate hain. Dheela ya seedha fabric hi kharab hota hai." },
         { q: "What should I prepare before the free survey in Islamabad?", a: "Keep the plot size or a rough sketch, the cars or people the shade must cover, the spot you want it on, and a few photos. Our engineer measures the rest on site. Call 0302 4001063 to book." },
+        { q: "Is it cooler under a tensile shade in Islamabad summers?", a: "Yes, it blocks direct sun from the cars or seating below. Open sides and enough clear height matter as much as the fabric, because they let warm air move out." },
+        { q: "What should I do if my tensile shade sags after heavy rain?", a: "Keep people and cars out from under any pooled water, do not push or cut the fabric, and call for a check. Sagging usually points to lost tension, a blocked low edge or too little slope. Call 0302 4001063." },
+        { q: "Kya purane frame par naya tensile fabric lag sakta hai?", a: "Aksar lag sakta hai, agar frame seedha ho, zang gehra na ho aur foundation theek ho. Survey par frame check hota hai, phir naye fabric ya poore shade ka mashwara diya jata hai." },
         { q: "Where is your Islamabad workshop?", a: "G-12/4, near Suzuki Stop. Please call 0302 4001063 before visiting." },
         { q: "Can a tensile shade go over my front door or gate?", a: "Yes, a small canopy can cover a front door or gate area when the gate swing, the path and the height are checked first. The free survey confirms the post positions and how rain will run off away from the entrance." },
         { q: "Do you cover farmhouses on Park Road and Chak Shahzad?", a: "Yes, along with all sectors, DHA, Bahria Town and Gulberg Greens." },
       ],
-      links: [["/entrance-canopy", "Entrance canopies"], ["/car-parking-shade-g-sectors-islamabad", "Car parking shade in G sectors"], ["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/car-parking-shade-dha-islamabad", "Car parking shade in DHA Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/car-porch-shade-islamabad", "Car porch shade in Islamabad"]],
+      links: [["/tensile-fabric-replacement", "Tensile fabric replacement"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"], ["/entrance-canopy", "Entrance canopies"], ["/car-parking-shade-g-sectors-islamabad", "Car parking shade in G sectors"], ["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/car-parking-shade-dha-islamabad", "Car parking shade in DHA Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/car-porch-shade-islamabad", "Car porch shade in Islamabad"]],
     },
   },
   {
