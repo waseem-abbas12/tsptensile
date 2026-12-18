@@ -78,3 +78,8 @@
 2026-12-17: refreshed: https://www.tsptensile.com/car-parking-shades (H2 front posts, rear posts or wall fixed; FAQ middle post on driveway; link /wall-mounted-shade-lahore; title, H1, lead unchanged)
 2026-12-17 daily-kw tensile shade level A https://www.tsptensile.com/tensile-shade-islamabad
 2026-12-18 competitor-review car parking shades lahore, car parking shades islamabad, parking shed price in pakistan, pvc fabric shade
+2026-12-18: refreshed: https://www.tsptensile.com/tensile-shade-lahore (FAQ tensile fabric price; title, H1, lead unchanged)
+2026-12-18: refreshed: https://www.tsptensile.com/bus-shelter-shade (FAQ bus stop shade; title, H1, lead unchanged)
+2026-12-18: refreshed: https://www.tsptensile.com/car-parking-shades-islamabad (FAQ single post vs cantilever; title, H1, lead unchanged)
+2026-12-18: refreshed: https://www.tsptensile.com/tensile-shade-cost-factors (H2 fabric and frame; FAQ fabric-only price; links tensile shade Lahore, PVC fabric Lahore; title, H1, lead unchanged)
+2026-12-18: refreshed: https://www.tsptensile.com/pvc-fabric-shades (H2 use cases; FAQ; links car porch Lahore, arch parking; title, H1, lead unchanged)

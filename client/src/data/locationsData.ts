@@ -222,6 +222,7 @@ export const CITIES_DATA: Record<string, CityData> = {
       { title: "Open 24 hours", desc: "Call or WhatsApp 0302 4001063 for a free site survey." },
     ],
     faqs: [
+      { question: "Parking shade mein single post ya cantilever: kaunsa chunein?", answer: "Agar gaari ke aage koi post nahi chahiye to cantilever design behtar hota hai, aur posts side par rakhne hon to doosra design munasib hota hai. Faisla gate ki chaurai, gaari mudne ki jagah aur clear height se hota hai, jo free survey par dekhi jati hai." },
       { question: "Is a tensile parking shed better than a tin or chadar shed in Islamabad?", answer: "For a car at home, usually yes. Coated PVC fabric keeps rain out, is much quieter than metal sheet in rain and hail, and does not rust. A metal sheet shed can still suit a store or a work area, so compare both at the site survey." },
       { question: "How do I choose a parking shed manufacturer in Islamabad?", answer: "Choose one that visits the site, gives a written quotation naming the fabric, steel sections and foundation, and fabricates the frame itself. TSP Tensile does the survey free and fabricates at G-12/4, near Suzuki Stop." },
       { question: "Islamabad mein sardi ya barish ke baad parking shed ki dekh bhaal kaise karein?", answer: "Fabric se patte aur kachra hataein, gutter saaf rakhein aur dekhein ke paani kahin jama to nahi. Fabric dheela lage ya bolt hilta ho to khud na chherein, 0302 4001063 par call karein." },
