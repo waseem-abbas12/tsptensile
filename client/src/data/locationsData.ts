@@ -418,6 +418,20 @@ export const CITIES_DATA: Record<string, CityData> = {
         ],
       },
       {
+        h2: "Car parking shade in Karachi: size, height and entry planning",
+        paras: [
+          "Most Karachi buyers ask the same thing first: how big should the shade be? Measure the cars, not the plot. Allow roughly the car's width plus door-opening space on each side, and the car's length plus a margin beyond the bumpers so low sun and slanting rain do not reach the paint. A cantilever design removes posts from the car's side, which matters on narrow house frontages and in apartment lanes where doors open into a tight space.",
+          "Height decides how the shade feels. Keep the lowest edge clear of SUVs and roof racks, and slope the roof so rain and rinse water run to one side, away from the gate, the wall and the neighbour. Photos of the entry, the gate swing and any overhead cable help us suggest a layout on WhatsApp before the survey.",
+        ],
+        items: [
+          "Cars to cover now, and whether a second or third car may be added later.",
+          "Width and depth available, and where the gate and boundary wall are.",
+          "Tallest vehicle that will park under the shade, including roof rack or carrier.",
+          "Which side the afternoon sun and the sea breeze come from.",
+        ],
+        links: [["/shade-selector", "Shade selector"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/high-vehicle-parking-shade", "High vehicle parking shade"]],
+      },
+      {
         h2: "What to check before building a shade in Karachi",
         items: [
           "Distance from the sea: the closer the plot, the more the frame depends on galvanizing or a full coating system and stainless fixings.",
@@ -441,6 +455,8 @@ export const CITIES_DATA: Record<string, CityData> = {
       { title: "Talk to us first", desc: "Call 0302 4001063 to discuss scope and timing for Karachi." },
     ],
     faqs: [
+      { question: "Karachi mein car parking shade kitna bara hona chahiye?", answer: "Car ki chorai ke saath darwaza kholne ki jagah aur lambai ke saath bumper se bahar thora margin rakhein, taake dhoop aur barish paint tak na pahunche. Photos aur naap 0302 4001063 par WhatsApp karein, design survey se pehle suggest ho jata hai." },
+      { question: "Which parking shade design suits a narrow house frontage in Karachi?", answer: "A cantilever or wall mounted shade keeps posts away from the car doors and the gate. The final choice depends on the wall, the footing position and the sun direction, which our engineer checks at the survey." },
       { question: "Do you work in Karachi?", answer: "We take on Karachi projects on request. Our workshops are in Lahore and Islamabad, so call 0302 4001063 to discuss the scope and timing." },
       { question: "How do you stop rust near the sea?", answer: "By using galvanized steel or a proper epoxy primer and paint system, and stainless fittings in exposed spots." },
       { question: "Which parts of a shade rust first in coastal air?", answer: "Weld joints, cut edges, bolt holes and the base of the posts, where salt and water stay longest. Those get sealing and extra coating, and stainless or galvanized fixings." },
