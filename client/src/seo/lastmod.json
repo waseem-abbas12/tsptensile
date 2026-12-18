@@ -1,11 +1,11 @@
 {
  "/": "2026-12-13",
  "/apartment-parking-shade": "2026-12-06",
- "/bus-shelter-shade": "2026-12-06",
+ "/bus-shelter-shade": "2026-12-18",
  "/cantilever-parking-shade": "2026-12-13",
  "/car-parking-shades": "2026-12-17",
  "/car-parking-shades-faisalabad": "2026-12-13",
- "/car-parking-shades-islamabad": "2026-12-16",
+ "/car-parking-shades-islamabad": "2026-12-18",
  "/car-parking-shades-karachi": "2026-12-13",
  "/car-parking-shades-lahore": "2026-12-16",
  "/car-parking-shades-multan": "2026-12-13",
@@ -25,7 +25,7 @@
  "/industrial-shed-lahore": "2026-12-12",
  "/loading-bay-canopy": "2026-12-16",
  "/plaza-parking-shade-lahore": "2026-12-12",
- "/pvc-fabric-shades": "2026-12-15",
+ "/pvc-fabric-shades": "2026-12-18",
  "/roof-slab-shade-fixing": "2026-12-15",
  "/rooftop-gazebo-shade": "2026-12-11",
  "/rooftop-water-tank-solar-shade": "2026-12-07",
@@ -35,8 +35,8 @@
  "/shop-front-awning": "2026-12-16",
  "/sloping-driveway-shade": "2026-12-11",
  "/tensile-fabric-replacement": "2026-12-16",
- "/tensile-shade-cost-factors": "2026-12-16",
+ "/tensile-shade-cost-factors": "2026-12-18",
  "/tensile-shade-islamabad": "2026-12-17",
- "/tensile-shade-lahore": "2026-12-15",
+ "/tensile-shade-lahore": "2026-12-18",
  "/tensile-structure-lahore": "2026-12-16"
 }

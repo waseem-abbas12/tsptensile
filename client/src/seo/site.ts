@@ -246,6 +246,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Book a free survey", paras: [CALL] },
       ],
       faqs: [
+        { q: "Tensile fabric ki qeemat kya hai?", a: "Tensile fabric ki qeemat ek number mein nahi batai ja sakti, kyunki size, design aur site tay karte hain ki kitna fabric aur steel lagega. Free site survey ke baad hum likhit quotation dete hain. Call ya WhatsApp: 0302 4001063." },
         { q: "Lahore mein sail ya umbrella shade kaunsa behtar hai?", a: "Dono ka faisla jagah aur kaam par hota hai. Sail shade terrace ke look ke liye acha hai, umbrella shade ek central post se tables ke beech jagah deta hai. Survey mein dono ka plan dekh kar bata diya jata hai. Call: 0302 4001063." },
         { q: "What is a tensile shed in Lahore?", a: "A tensile shed is another name for a tensile shade: PVC coated fabric tensioned over a steel frame. It is used over car parking, porches, lawns and commercial entrances, and stays cooler and quieter in rain than a sheet roof." },
         { q: "Which tensile shade is best for a small Lahore driveway?", a: "Usually a wall mounted or cantilever shade, because neither needs posts at the front where the car drives in. The engineer checks the wall and ground at the free survey." },
@@ -482,6 +483,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Free site survey", paras: [CALL] },
       ],
       faqs: [
+        { q: "Bus stop shade ke liye kya dekha jata hai?", a: "Sab se pehle boarding side, bus ya van ki length aur gaari ke doors ka khula hissa dekha jata hai. Phir shelter ki height, roshni aur barish se bachao survey par tay hote hain." },
         { q: "How long should a school bus shelter be?", a: "Long enough for the vehicles that load at the same time, plus a little at each end. We measure the bays and boarding pattern at the free survey." },
         { q: "Can the shelter connect to the school gate?", a: "Yes. A walkway canopy can link the shelter to the gate or building so students stay covered all the way." },
         { q: "Factory ki van ke liye shed kitna uncha ho?", a: "Van aur coaster ki chhat se kaafi uncha, taake gaari aaram se neeche aa sake. Site survey par gaari aur jagah dekh kar height tay hoti hai." },
@@ -575,6 +577,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "It is not the same as a tarpal or plain shade net: those are loose and sag, while tensile fabric is tensioned on an engineered frame so rain runs off. See PVC vs PVDF fabric and HDPE shade net below for the differences.",
         ] },
         { h2: "What decides tensile fabric price", items: ["Fabric weight and coating: heavier PVC fabric costs more than a light grade, and a PVDF top coat adds to the price.","Roll width and metres needed: wider rolls mean fewer seams, and the cut layout decides how much fabric is wasted.","Welded seams and edge details: reinforced edges, cable pockets and keder add fabrication work.","The steel frame and foundations: span, height and wind exposure set the steel weight.","Site access and installation: crane or lifting needs and working height change the labour."] },
+        { h2: "PVC fabric shade ke istemal", items: [
+          "Car parking: wall mounted, cantilever ya 4-post shade, jahan ek ya zyada gaariyan dhakni hon.",
+          "Car porch: ghar ke gate ya porch ke upar chhota shade.",
+          "Arch aur entrance: gate ke upar ya raasta dhakne ke liye.",
+          "Wall mounted: jahan deewar mazboot ho aur posts kam chahiye hon.",
+        ] },
         { h2: "Before comparing per sq ft rates, ask", items: [
           "Does the quote include the steel frame, or only the fabric?",
           "Which fabric grade and weight is used, and is a PVDF top coat included?",
@@ -601,6 +609,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "PVC fabric shade kin jagahon par lagta hai?", a: "PVC fabric car parking, car porch, arch aur wall mounted shades mein use hota hai. Kaunsa design munasib hai, yeh jagah aur gaariyon ki tadaad se tay hota hai aur free survey par dekha jata hai." },
         { q: "Is tensile sheet the same as PVC tensile fabric?", a: "Mostly yes. Buyers often say tensile sheet for the PVC coated fabric that is tensioned over a steel frame. It is a flexible fabric, not a rigid sheet, so it is the right product for shades that need to let light through and shed rain." },
         { q: "Tensile fabric ki qeemat kis cheez par depend karti hai?", a: "Fabric ki weight aur coating (PVC ya PVDF), kitne meter fabric lagta hai, seams aur edges ka kaam, steel frame aur foundation, aur site par installation. Free site survey ke baad hum likhit quotation dete hain. Call: 0302 4001063." },
         { q: "Kya aap sirf fabric bhi dete hain?", a: "Hum mukammal shade banate hain: design, steel frame, fabric aur installation. Sirf fabric ya purane shade ka fabric badalne ke liye bhi call karke pooch lein: 0302 4001063." },
@@ -608,7 +617,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "PVC tensile fabric aur tarpal mein kya farq hai?", a: "Tarpal dheela hota hai aur dhoop barish mein jaldi kharab ho jata hai. PVC tensile fabric polyester base par dono taraf PVC coating wala fabric hai, jo steel frame par tension ke saath lagta hai, is liye paani nahi rukta aur surface seedha rehta hai. Farq samajhne ke liye PVC vs PVDF aur HDPE shade net ke pages dekhein, ya free survey ke liye 0302 4001063 par call karein." },
         { q: "Which fabric is best for car parking?", a: "PVC coated tensile fabric in a light colour: it is waterproof, reflects heat and protects paint from UV." },
       ],
-      links: [["/shade-net-hdpe", "HDPE shade net vs PVC fabric"], ["/tensile-shade-cost-factors", "What changes a shade quotation"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/sail-shade", "Sail & hyper shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/school-and-mosque-shades", "School & mosque shades"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
+      links: [["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/arch-parking-shade", "Arch parking shade"], ["/shade-net-hdpe", "HDPE shade net vs PVC fabric"], ["/tensile-shade-cost-factors", "What changes a shade quotation"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/sail-shade", "Sail & hyper shades"], ["/swimming-pool-shade", "Swimming pool shades"], ["/school-and-mosque-shades", "School & mosque shades"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
     },
   },
   {
@@ -2128,6 +2137,10 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Tensile fabric price in Pakistan depends on the fabric type, the area and what the quotation includes, so there is no single honest figure for every site. A fabric-only offer leaves out the steel frame, foundations, welding and installation, which are often the larger part of the work.",
           "Fabric type matters first: PVC coated tensile fabric is waterproof and suits rain and sun, while HDPE shade net is breathable and mainly blocks sun. Then come the span, the steel, the number of bays and the site conditions. We give a written quotation after a free site survey in Lahore, Islamabad or Rawalpindi, so every factor is checked on site.",
         ] },
+        { h2: "Fabric ka kaam aur frame ka kaam", paras: [
+          "PVC fabric shade ki chat ka upar wala hissa banata hai, jo paani aur dhoop ko rokta hai. Steel frame, posts aur footings poore dhaanche ka bojh uthate hain, aur quotation mein farq aksar inhi se aata hai.",
+          "Shade selector se apni jagah ki kism chunein, phir pakki detail free site survey par lein.",
+        ] },
         { h2: "Size and number of cars", paras: [
           "The covered area is the biggest factor. Covering one car in a porch is a very different job from a row of staff parking. Good design also allows extra length so doors open and the boot is covered, not just the roof of the car.",
         ] },
@@ -2167,6 +2180,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "Kya fabric-only qeemat poore shade jitni hoti hai?", a: "Nahi. Fabric-only offer mein steel frame, footings aur installation shamil nahi hote, jo aksar kaam ka bada hissa hote hain. Free site survey ke baad hum likhit quotation dete hain taake aap barabar cheezein compare kar sakein." },
         { q: "What decides the cost of a car parking shed in Pakistan?", a: "The number of cars, the span, the design, the fabric grade, the foundation and how easy the site is to work on. We give a written quotation after the free survey; try the shade selector first if you are not sure which design you need." },
         { q: "Tensile fabric ki price Pakistan mein kitni hoti hai?", a: "Fabric ki qisam (PVC ya HDPE net), span, steel, bays aur jagah ki halat par depend karti hai, is liye ek rate sab ke liye durust nahi. Free site survey ke baad likhit quotation milti hai. Call: 0302 4001063." },
         { q: "Is tensile fabric price the same as the full shade price?", a: "No. Fabric is only one part; the steel frame, foundations, welding and installation are separate work. Ask for a written quotation that lists all of them after a free site survey." },
@@ -2176,7 +2190,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Does a cheaper quotation mean the same shade?", a: "Not necessarily. Compare fabric type, steel sizes, footing details, paint and warranty terms line by line." },
         { q: "Kya quotation ke liye pehle drawing bhejni hogi?", a: "Zaroori nahi. Gaari ki tadad, jagah ki photos aur plot plan bhej dein. Hum free survey par size aur height confirm karke likhit quotation dete hain." },
       ],
-      links: [["/shade-installation-time", "Shade installation time"], ["/roof-slab-shade-fixing", "Shade fixing on a roof slab"], ["/two-car-parking-shade", "Two car parking shade"], ["/shade-selector", "Shade selector"], ["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/plaza-parking-shade-lahore", "Plaza parking shade in Lahore"], ["/car-shade-society-approval", "Car shade society approval"], ["/pvc-fabric-shades", "PVC tensile fabric guide"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
+      links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/shade-installation-time", "Shade installation time"], ["/roof-slab-shade-fixing", "Shade fixing on a roof slab"], ["/two-car-parking-shade", "Two car parking shade"], ["/shade-selector", "Shade selector"], ["/car-parking-shades", "Car parking shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/plaza-parking-shade-lahore", "Plaza parking shade in Lahore"], ["/car-shade-society-approval", "Car shade society approval"], ["/pvc-fabric-shades", "PVC tensile fabric guide"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"]],
     },
   },
   {
