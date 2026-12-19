@@ -156,6 +156,18 @@ export const CITIES_DATA: Record<string, CityData> = {
         links: [["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"], ["/tensile-shade-lahore", "Tensile shade in Lahore"]],
       },
       {
+        h2: "Tensile parking shed or steel sheet shed: what to ask before choosing",
+        paras: ["Buyers in Lahore often ask for a parking shed without deciding between a tensile fabric roof and a steel sheet roof. Both sit on a steel frame; the difference is the roof, so ask how each behaves under the sun, rain and a storm on your own plot."],
+        items: [
+          "Heat: a light coloured PVC fabric roof reflects sun, while a bare metal sheet roof can radiate heat onto the car below, so ask what colour and finish each option comes with.",
+          "Rain: a tensioned fabric roof sheds water on a clear slope and is quiet in rain; any roof needs a planned fall to a drain or lawn.",
+          "Wind: tight fabric flaps less and the frame is sized to the roof area, so ask what foundation and anchor bolts are included.",
+          "Look: a fabric roof can be shaped (arch, cone or flat tensioned) to suit the house front, which a flat sheet roof cannot.",
+          "Check the quotation lists the fabric type, steel sections, paint and foundation so two offers can be compared like for like.",
+        ],
+        links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/arch-parking-shade", "Arch parking shade"]],
+      },
+      {
         h2: "Before you order: what to measure and what to ask",
         paras: ["A few details make the first drawing and the written quotation much closer to what you need."],
         items: [
@@ -180,6 +192,8 @@ export const CITIES_DATA: Record<string, CityData> = {
       { question: "Which Lahore society or area should I choose a design for: DHA, Bahria Town or Johar Town?", answer: "DHA and Bahria Town homes usually have wide frontages, so cantilever and porch designs work well; Johar Town plots are often narrower, so wall mounted shades are common. Rules on height and projection differ by society, so confirm them first. See our DHA, Bahria Town, Johar Town and Gulberg Lahore pages for area notes." },
       { question: "Lahore mein free survey kaise hota hai?", answer: "Hamara engineer aapki site par aata hai, jagah ki measurements leta hai aur deewar ya zameen check karta hai, phir aapko likhit quotation di jati hai. Survey ke dauran design, fabric aur colour par bhi baat hoti hai; survey free hai. Booking ke liye call ya WhatsApp karein: 0302 4001063." },
       { question: "Shade net ya PVC fabric, car parking ke liye kya behtar hai?", answer: "Agar gaari ko dhoop aur barish dono se bachana hai to coated PVC fabric behtar hai, kyun ke ye waterproof hota hai. Shade net dhoop kam karta hai lekin barish ka pani neeche aata hai." },
+      { question: "What is a tensile parking shed and how is it different from a steel sheet shed?", answer: "A tensile parking shed uses tensioned PVC coated fabric as the roof on a steel frame, while a steel sheet shed uses metal sheets. The fabric roof can be shaped to the house front and, in a light colour, reflects sun; the survey decides which suits your driveway, wall and budget." },
+      { question: "Tensile parking shed aur steel sheet shed mein se Lahore ke ghar ke liye kaun sa behtar hai?", answer: "Agar aap ko halka rang, achi shape aur kam garmi chahiye to PVC tensile fabric shed theek rehta hai. Survey mein engineer deewar, driveway aur hawa ka rukh dekh kar batata hai ke kaun sa design aap ki jagah par fit hoga." },
       { question: "How high should a car parking shade be?", answer: "The low edge should clear your tallest car, including an open boot or a roof rack if you use one, with extra margin for SUVs and vans. The final height is fixed at the site survey together with the slope, the gate and the wall." },
     ],
   },
