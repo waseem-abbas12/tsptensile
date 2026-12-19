@@ -647,6 +647,13 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Clear height is usually 2.4 to 2.7 m at the low side so SUVs fit. The survey marks post positions on your porch before fabrication.",
           "See car parking shades in Lahore for sizes by number of cars, and the shade selector to pick a design.",
         ] },
+        { h2: "Car porch ka coverage plan", items: [
+          "Door opening: darwaza poora khulne ka rasta shade ke neeche se saaf rakhein; posts is zone mein nahi aane chahiye.",
+          "Turning space: gaari ko nikalne aur mornay ke liye kitni jagah chahiye, survey mein napi jati hai.",
+          "Sun side: jis taraf dhoop zyada aati hai, pehle usi taraf ko cover karne ka plan banta hai.",
+          "Drainage direction: pani ka rukh apne lawn ya drain ki taraf rakhein, sadak ya padosi ki deewar ki taraf nahi.",
+          "Exact size aur post positions free survey par tay hote hain. Shuru karne ke liye shade selector dekhein.",
+        ] },
         { h2: "Society rules", paras: [
           "DHA, Bahria Town and most Lahore societies allow a light porch shade inside your boundary, but height, projection and colour rules can apply. Check before installation; we can guide you.",
         ] },
@@ -666,8 +673,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "5 marla ghar ke porch ke liye kaun sa shade behtar hai?", a: "Wall mounted shade, kyun ke is mein driveway ke beech column nahi aata aur gaari ke darwaze aaram se khulte hain." },
         { q: "Porch shade ko kab check karwana chahiye?", a: "Monsoon se pehle aur har tez aandhi ke baad check karwayein: fabric ki tension, gutter, bolts aur base." },
         { q: "Can the porch shade match my house colour?", a: "Yes. We offer white, off-white, beige, grey and other colours; light colours stay coolest." },
+        { q: "Car porch shade mein darwaza khulne ki jagah kaise chhodein?", a: "Survey mein door ke khulne ka rasta, gaari mornay ki jagah aur posts ki position napi jati hai, taake darwaza aaram se khul sake. Exact size free survey par tay hota hai." },
       ],
-      links: [["/shade-selector", "Shade selector"], ["/two-car-parking-shade", "Two car parking shade"], ["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-johar-town", "Car parking shade in Johar Town"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/tensile-fabric-replacement", "Tensile fabric replacement"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/gate-entrance-shade", "Gate entrance shade"]],
+      links: [["/shade-selector", "Shade selector"], ["/two-car-parking-shade", "Two car parking shade"], ["/corner-plot-car-shade", "Corner plot car shade"], ["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-parking-shade-dha-lahore", "Car parking shade in DHA Lahore"], ["/car-parking-shade-johar-town", "Car parking shade in Johar Town"], ["/tensile-vs-fiberglass-shade", "Tensile vs fiberglass shade"], ["/tensile-fabric-replacement", "Tensile fabric replacement"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/gate-entrance-shade", "Gate entrance shade"]],
     },
   },
   {
@@ -863,6 +871,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Mosque courtyard (sahn) shades.",
           "Rooftop and terrace shades for restaurants.",
         ] },
+        { h2: "Survey se installation tak ka process", items: [
+          "Free site survey: engineer jagah, zameen, deewar aur columns ki jagah check karta hai.",
+          "Measurements: lambai, chaurai, clear height aur hawa ka rukh napa jata hai.",
+          "Written quotation: scope, fabric, steel frame, cables, anchors aur fixing ki tafseel likhi hui quotation mein di jati hai.",
+          "Fabrication aur fixing: fabric aur steel frame tayar ho kar aap ki jagah par fix kiye jate hain.",
+        ] },
         { h2: "Quotation ke liye kya bhejein", items: [
           "Jagah ki 2-3 photos, saamne aur side se.",
           "Kitna area cover karna hai, lambai aur chaurai.",
@@ -881,8 +895,9 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Is a tensile structure waterproof?", a: "PVC coated fabric with welded seams is waterproof, but only if the shape has a clear fall so water runs off and does not pool. We design the slope, tension and drainage together at the survey." },
         { q: "Bade ilaqe ke liye tensile structure behtar kyun hai?", a: "Kyun ke ye kam steel mein bari jagah dhak leta hai, roshni andar aane deta hai aur sheet roof jitna garam nahi hota." },
         { q: "Do you build mosque and school shades in Lahore?", a: "Yes, including courtyards, assembly areas and walkways." },
+        { q: "Survey ke baad quotation mein kya likha hota hai?", a: "Scope, fabric ki kism aur colour, steel frame, cables, anchors aur fixing ki tafseel likhi hoti hai, taake aap har cheez samajh kar faisla kar sakein. Quotation survey ke baad hi banti hai." },
       ],
-      links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/school-and-mosque-shades", "School & mosque shades"], ["/walkway-canopy", "Walkway canopies"], ["/sail-shade", "Sail & hyper shades"], ["/padel-court-shade", "Padel court shade"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"]],
+      links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/school-and-mosque-shades", "School & mosque shades"], ["/walkway-canopy", "Walkway canopies"], ["/sail-shade", "Sail & hyper shades"], ["/padel-court-shade", "Padel court shade"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/shade-installation-time", "Shade installation time"], ["/shop-front-awning", "Shop front awning"]],
     },
   },
   {

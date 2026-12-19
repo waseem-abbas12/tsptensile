@@ -85,3 +85,5 @@
 2026-12-18: refreshed: https://www.tsptensile.com/pvc-fabric-shades (H2 use cases; FAQ; links car porch Lahore, arch parking; title, H1, lead unchanged)
 2026-12-18 daily-kw car parking shade level B https://www.tsptensile.com/car-parking-shades-karachi
 2026-12-19 competitor-review tensile structure | car porch shade lahore | industrial shed lahore | parking sheds in lahore
+2026-12-19: refreshed: https://www.tsptensile.com/car-porch-shade-lahore (H2 car porch coverage plan; FAQ door opening; link corner plot car shade; title, H1, lead unchanged)
+2026-12-19: refreshed: https://www.tsptensile.com/tensile-structure-lahore (H2 survey to installation process, no timelines; FAQ survey quotation; links shade installation time, shop front awning; title, H1, lead unchanged)
