@@ -84,3 +84,4 @@
 2026-12-18: refreshed: https://www.tsptensile.com/tensile-shade-cost-factors (H2 fabric and frame; FAQ fabric-only price; links tensile shade Lahore, PVC fabric Lahore; title, H1, lead unchanged)
 2026-12-18: refreshed: https://www.tsptensile.com/pvc-fabric-shades (H2 use cases; FAQ; links car porch Lahore, arch parking; title, H1, lead unchanged)
 2026-12-18 daily-kw car parking shade level B https://www.tsptensile.com/car-parking-shades-karachi
+2026-12-19 competitor-review tensile structure | car porch shade lahore | industrial shed lahore | parking sheds in lahore
