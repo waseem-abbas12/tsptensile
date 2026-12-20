@@ -89,3 +89,6 @@
 2026-12-19: refreshed: https://www.tsptensile.com/tensile-structure-lahore (H2 survey to installation process, no timelines; FAQ survey quotation; links shade installation time, shop front awning; title, H1, lead unchanged)
 2026-12-19 daily-kw tensile shed / parking shed level A https://www.tsptensile.com/car-parking-shades-lahore
 2026-12-20 competitor-review tensile shade, tensile shade lahore, tensile shade islamabad, car parking shade
+2026-12-20: refreshed: https://www.tsptensile.com/tensile-shade-lahore (H2 what to check before a tensile shade; FAQ lights under tensile shade; links illuminated tensile shade, shade installation time; title, H1, lead unchanged)
+2026-12-20: refreshed: https://www.tsptensile.com/car-parking-shades (H2 car parking shade benefits; FAQ price decided by survey, no numbers; links cantilever parking shade, shade selector; title, H1, lead unchanged)
+2026-12-20: refreshed: https://www.tsptensile.com/arch-parking-shade (FAQ where arch parking shade is installed, answer first; title, H1, lead unchanged)

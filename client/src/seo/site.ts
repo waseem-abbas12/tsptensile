@@ -138,8 +138,10 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Installation and tensioning on site.",
         ] },
         { h2: "Get a quote", paras: [CALL] },
+        { h2: "Car parking shade ke fayde", items: ["Gaari ko dhoop, barish aur garmi se bachata hai.", "Khari gaari par dhoop ka asar kam karne mein madad karta hai.", "Parking area ko saaf aur mehfooz jagah ki shakal deta hai.", "Design survey ke baad ghar ya office ke darwaze aur jagah ke hisaab se banta hai."] },
       ],
       faqs: [
+        { q: "Car parking shade ki qeemat kya tay hoti hai?", a: "Qeemat size, frame type (cantilever, 4-pole ya wall mounted), fabric grade aur site survey se tay hoti hai. Hum yahan koi price nahi likhte; free survey ke baad hi exact quotation milta hai. Call ya WhatsApp 0302 4001063, open 24 hours." },
       { q: "Society ke rules ke baghair car parking shade lag sakta hai?", a: "Rules society aur area ke hisaab se different hote hain, is liye kaam shuru karne se pehle unhein check karna behtar hai. Hum survey mein batate hain kya poochhna hai. Call ya WhatsApp: 0302 4001063." },
         { q: "Which car parking shed is best for a home driveway?", a: "For a narrow driveway a wall mounted or cantilever shed keeps the entrance free of posts; an open lawn suits a 4-pole shed. A PVC fabric roof stays cooler and quieter in rain than a sheet roof. Our shade selector and the free site survey help you choose." },
         { q: "Do you build parking shades for offices and factories?", a: "Yes. We build multi-bay cantilever and double-side parking shades for offices, plazas, factories, hospitals and showrooms after a free site survey." },
@@ -244,8 +246,10 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "Warranty terms in writing, timeline, and what is not included, such as civil work or electrical lighting.",
         ] },
         { h2: "Book a free survey", paras: [CALL] },
+        { h2: "Tensile shade lene se pehle kya dekhein", items: ["Use: parking, porch, rooftop ya courtyard, pehle tay karein ke shade kis kaam ke liye hai.", "Span aur height: chaurai aur unchai survey mein naap kar decide hoti hai.", "Fabric: international grade PVC, waterproof aur heat proof.", "Frame aur footings: steel frame aur foundation zameen aur structure ke hisaab se banta hai.", "Free site survey: ghar ya office par aakar exact design aur kaam ka tareeqa dekha jata hai."] },
       ],
       faqs: [
+        { q: "Can I plan lights under a tensile shade?", a: "Ji, lights ka plan shade ke saath pehle se kiya ja sakta hai. Cable ka rasta aur fixing points fabrication se pehle tay hote hain, aur wiring qualified electrician karta hai. Tafseel /illuminated-tensile-shade par hai." },
         { q: "Tensile fabric ki qeemat kya hai?", a: "Tensile fabric ki qeemat ek number mein nahi batai ja sakti, kyunki size, design aur site tay karte hain ki kitna fabric aur steel lagega. Free site survey ke baad hum likhit quotation dete hain. Call ya WhatsApp: 0302 4001063." },
         { q: "Lahore mein sail ya umbrella shade kaunsa behtar hai?", a: "Dono ka faisla jagah aur kaam par hota hai. Sail shade terrace ke look ke liye acha hai, umbrella shade ek central post se tables ke beech jagah deta hai. Survey mein dono ka plan dekh kar bata diya jata hai. Call: 0302 4001063." },
         { q: "What is a tensile shed in Lahore?", a: "A tensile shed is another name for a tensile shade: PVC coated fabric tensioned over a steel frame. It is used over car parking, porches, lawns and commercial entrances, and stays cooler and quieter in rain than a sheet roof." },
@@ -260,7 +264,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Can a tensile shade be installed on a Lahore rooftop?", a: "Usually yes, after the engineer checks the roof slab, parapet and waterproofing. Where the roof cannot take a direct fixing, the frame layout is changed to carry the load onto suitable points." },
         { q: "Purana tensile shade dheela ho jaye to kya karein?", a: "Fabric dheela ho ya pani ruknay lage to jaldi tension theek karwayein, warna kinaray kharab hote hain. 0302 4001063 par photo WhatsApp kar dein." },
       ],
-      links: [["/shade-selector", "Which shade do I need?"], ["/two-car-parking-shade", "Two car parking shade sizes"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-shade-cost-factors", "What changes the cost of a tensile shade"], ["/rooftop-restaurant-shade-lahore", "Rooftop restaurant shade in Lahore"]],
+      links: [["/illuminated-tensile-shade", "Illuminated tensile shade"], ["/shade-installation-time", "Shade installation time"], ["/shade-selector", "Which shade do I need?"], ["/two-car-parking-shade", "Two car parking shade sizes"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/pvc-fabric-shade-lahore", "PVC fabric shade in Lahore"], ["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"], ["/tensile-shade-cost-factors", "What changes the cost of a tensile shade"], ["/rooftop-restaurant-shade-lahore", "Rooftop restaurant shade in Lahore"]],
     },
   },
   {
@@ -1477,6 +1481,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "Arch parking shade kin jagahon par lagta hai?", a: "Arch parking shade ghar, society, plaza ya showroom ke parking area mein lagta hai jahan gaari ke upar roof aur entry ki jagah chahiye. Exact design survey par tay hota hai, is liye yahan koi size ya price nahi likhi." },
         { q: "Arch shade flat shade se behtar kyun hai?", a: "Arch mein fabric ka curve paani ko kinaron par bhej deta hai, beech mein unchai zyada milti hai aur modern ghar ke saath dekhne mein bhi acha lagta hai." },
         { q: "Does an arch design suit a single car porch?", a: "Yes, a single bay can use a small arch, and it looks good on modern elevations. For two cars side by side see the two car parking shade; the survey fixes the span and posts." },
         { q: "Can an arch shade cover two rows of cars?", a: "Yes. Arches can be set back to back for double-side parking; the layout is fixed after the site survey." },
