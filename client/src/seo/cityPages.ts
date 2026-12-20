@@ -148,6 +148,15 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
       lead: "A car parking shade for a Faisalabad mill or factory is a wide-span steel and PVC tensile structure that covers staff and visitor bays without blocking truck and loading movement. We design and fabricate it in our Lahore workshop, travel to Faisalabad after photos and measurements on WhatsApp, and quote in writing after a free survey.",
       image: "/images/project_industrial_warehouse.jpg",
       sections: [
+        { h2: "What is a tensile shade, and what does it do for a Faisalabad mill or office?", paras: [
+          "A tensile shade is a roof of PVC coated fabric pulled tight over a steel frame. It keeps rain and direct sun off cars, motorcycles and walkways, and because it is light, the frame can use wide spans and fewer posts. That is why it suits mills, factories, offices and showrooms in Faisalabad, where parking sits next to truck and loading routes.",
+          "Compared with a heavy sheet roof, a tensioned fabric roof is quieter in rain and easier to wash, and a sloped shape sends water to a defined low edge. We confirm span, slope and footings at a free survey rather than quoting a standard size.",
+        ], items: [
+          "Fabric: international grade PVC, waterproof and heat proof, welded to the pattern.",
+          "Frame: steel made in our workshop, primed and painted.",
+          "Layout: posts placed along walls and boundaries so truck lanes stay clear.",
+          "Where to read more: our tensile shade pages for Lahore and Islamabad show the designs we build.",
+        ] },
         { h2: "Parking next to mills and loading bays", paras: [
           "Faisalabad is a textile city, and many of its parking problems sit next to mills, stitching units, warehouses and loading yards. In those places trucks, forklifts and staff arrive in the same space. A shade over staff parking has to leave turning room for large vehicles and keep posts clear of loading lines. We map vehicle movement at the survey before drawing a single post.",
         ] },
@@ -197,6 +206,8 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
+        { q: "What is a tensile shade and is it suitable for a factory or mill in Faisalabad?", a: "A tensile shade is a tight PVC coated fabric roof on a steel frame. Its light weight allows wide spans and fewer posts, which helps keep truck and loading lanes clear. We confirm the design at a free survey. Call 0302 4001063." },
+        { q: "Tensile shade ko saaf karna aur dekh-bhal karna kitna mushkil hai?", a: "Smooth coated fabric ko saaf paani se dhona aasan hai, aur dhool ya rui ke baad dhulai se roof saaf rehti hai. Handover par hum chhoti si cleaning guide dete hain. 0302 4001063 par rabta karein." },
         { q: "Can you shade staff parking at a textile mill in Faisalabad?", a: "Yes. We plan wide-span rows that leave truck and loading routes clear, after a free survey. Call 0302 4001063." },
         { q: "Do you have an office in Faisalabad?", a: "No. We work from Lahore (Ferozepur Road) and Islamabad (G-12/4) and travel to Faisalabad for the survey and installation." },
         { q: "Can one frame cover two rows of cars?", a: "Yes. A double-side shade serves two rows from one line of posts, which suits offices, plazas and factory yards." },
@@ -205,7 +216,7 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
         { q: "Can a shade cover staff parking inside a textile or industrial compound?", a: "Yes. We plan wide-span or double-side rows that leave truck and loading lanes clear, after a survey of the yard. Call 0302 4001063 for a site visit arrangement." },
         { q: "Faisalabad mein factory parking shade lagwane se pehle kya dekhna chahiye?", a: "Truck aur loading ka raasta, post kahan lagenge, dhool aur rui ke liye safai ka tareeqa, aur kaam ka waqt jo shift ko disturb na kare. Details ke liye 0302 4001063 par WhatsApp karein." },
       ],
-      links: [["/car-parking-shades", "Car parking shades in Pakistan"], ["/car-parking-shades-sialkot", "Car parking shades in Sialkot"], ["/factory-parking-shade", "Factory parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/industrial-shed-lahore", "Industrial sheds"], ["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/contact", "Free site survey"]],
+      links: [["/car-parking-shades", "Car parking shades in Pakistan"], ["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/tensile-shade-islamabad", "Tensile shade in Islamabad"], ["/car-parking-shades-sialkot", "Car parking shades in Sialkot"], ["/factory-parking-shade", "Factory parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/industrial-shed-lahore", "Industrial sheds"], ["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/contact", "Free site survey"]],
     },
   },
   {
