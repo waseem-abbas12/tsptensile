@@ -92,3 +92,4 @@
 2026-12-20: refreshed: https://www.tsptensile.com/tensile-shade-lahore (H2 what to check before a tensile shade; FAQ lights under tensile shade; links illuminated tensile shade, shade installation time; title, H1, lead unchanged)
 2026-12-20: refreshed: https://www.tsptensile.com/car-parking-shades (H2 car parking shade benefits; FAQ price decided by survey, no numbers; links cantilever parking shade, shade selector; title, H1, lead unchanged)
 2026-12-20: refreshed: https://www.tsptensile.com/arch-parking-shade (FAQ where arch parking shade is installed, answer first; title, H1, lead unchanged)
+2026-12-20 daily-kw tensile shade level B https://www.tsptensile.com/car-parking-shades-faisalabad
