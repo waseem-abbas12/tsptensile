@@ -96,3 +96,4 @@
 2026-12-21 competitor-review car parking shades lahore, car parking shades islamabad, parking shed price in pakistan, pvc fabric shade
 2026-12-21: refreshed: https://www.tsptensile.com/tensile-shade-cost-factors (H2 'Parking shed lene se pehle kya poochein' with 4 true checkpoints; links shade selector already present; title, H1, lead unchanged)
 2026-12-21: refreshed: https://www.tsptensile.com/pvc-fabric-shades (H2 'Fabric spec ek nazar mein' with fabric base, top coat, frame and structural warranty points; existing FAQ 'PVC fabric shade kin jagahon par lagta hai?' already answers first; title, H1, lead unchanged)
+2026-12-21 daily-kw car parking shade level A https://www.tsptensile.com/car-parking-shades-islamabad
