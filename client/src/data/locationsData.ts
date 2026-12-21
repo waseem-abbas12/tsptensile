@@ -236,6 +236,7 @@ export const CITIES_DATA: Record<string, CityData> = {
       { title: "Open 24 hours", desc: "Call or WhatsApp 0302 4001063 for a free site survey." },
     ],
     faqs: [
+      { question: "Islamabad mein plaza ya apartment parking ke liye shade lagane se pehle kya poochna chahiye?", answer: "Pehle plaza management ya society se height, colour aur fire lane ki ijazat lein, phir parking shed ki naap aur drainage ka plan likhwa lein. TSP Tensile free site survey mein ye sab check karta hai. Call 0302 4001063." },
       { question: "Parking shade mein single post ya cantilever: kaunsa chunein?", answer: "Agar gaari ke aage koi post nahi chahiye to cantilever design behtar hota hai, aur posts side par rakhne hon to doosra design munasib hota hai. Faisla gate ki chaurai, gaari mudne ki jagah aur clear height se hota hai, jo free survey par dekhi jati hai." },
       { question: "Is a tensile parking shed better than a tin or chadar shed in Islamabad?", answer: "For a car at home, usually yes. Coated PVC fabric keeps rain out, is much quieter than metal sheet in rain and hail, and does not rust. A metal sheet shed can still suit a store or a work area, so compare both at the site survey." },
       { question: "How do I choose a parking shed manufacturer in Islamabad?", answer: "Choose one that visits the site, gives a written quotation naming the fabric, steel sections and foundation, and fabricates the frame itself. TSP Tensile does the survey free and fabricates at G-12/4, near Suzuki Stop." },
@@ -271,6 +272,18 @@ export const CITIES_DATA: Record<string, CityData> = {
           "Clear height: usually 2.4 to 2.7 m at the low side so SUVs and vans fit, more if a delivery vehicle uses the space.",
           "Slope and drainage: a fall toward the lawn or a drain, never toward the gate or the neighbour’s wall.",
         ],
+      },
+      {
+        h2: "Parking sheds for plazas, offices and apartments in Islamabad",
+        paras: ["For commercial parking in Islamabad we plan the bays first and the roof second: about 2.5 to 3 m of width and 5 to 6 m of depth per car, a clear height of 2.7 m or more where vans and pickups use the lot, and a double-side shade from a central spine when cars park nose to nose."],
+        items: [
+          "Blue Area, Jinnah Avenue and I-8 plazas: keep the shade clear of fire lanes, hydrants and entrance ramps, and confirm the plaza management's rules before fabrication.",
+          "Apartment blocks and societies (B-17, Multi Gardens, DHA, Bahria Town): get the society's approval for height and colour in writing first.",
+          "Offices and schools: a walkway-style roof that joins the parking to the entrance keeps people dry as well as cars.",
+          "Staff bikes: give motorcycles their own low bay so they do not block car bays or pedestrian paths.",
+          "Drainage: slope the roof toward a drain or gutter, never toward the entrance or a neighbour's wall.",
+        ],
+        links: [["/shade-selector", "Which shade do I need?"], ["/car-shade-society-approval", "Society approval for car shades"], ["/double-side-parking-shade", "Double-side parking shade"], ["/car-parking-shade-g-sectors-islamabad", "Car parking shade in G sectors"]],
       },
       {
         h2: "What changes for a parking shed in Islamabad",
