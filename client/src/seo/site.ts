@@ -599,6 +599,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
           "PVC with PVDF top coat: self-cleaning surface, stays whiter, for premium and commercial work.",
           "HDPE shade net: breathable shade where air flow matters more than rain cover (nurseries, poultry, gardens).",
         ] },
+        { h2: "Fabric spec ek nazar mein", items: [
+          "Base: polyester cloth, dono taraf PVC coating, seams welded.",
+          "Top coat: PVC standard hai; PVDF top coat ka option commercial kaam ke liye.",
+          "Frame: steel, jis ka size span aur gaariyon ki tadad se tay hota hai.",
+          "Warranty: structural warranty up to 15 years, exact terms likhit quotation mein.",
+        ] },
         { h2: "What we build with it", items: [
           "Car parking shades: cantilever, wall mounted, 4-pole and double-side.",
           "Porch and garage shades for houses.",
@@ -2190,6 +2196,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
         { h2: "Same cars, different quotation: a house and a plaza", paras: [
           "A two car shade at a house usually has one gate, an easy driveway and working hours that suit the family. The same two car shade at a plaza may need work after shop hours, lifting equipment to reach the frame, and approval from the plaza management. Those differences change the quotation even when the covered area is the same.",
+        ] },
+        { h2: "Parking shed lene se pehle kya poochein", items: [
+          "Kitni bays chahiye: kitni gaariyan rakhni hain aur har gaari ka size kya hai.",
+          "Gaari ki height: SUV ya van ke liye ooncha clearance chahiye, jo frame ki height badalta hai.",
+          "Open sides aur hawa ki direction: kaunsi taraf se hawa aur baarish aati hai, us ke hisab se side closed ya open rakhni hai.",
+          "Free site survey aur likhit quotation: survey ke baad hi size aur scope tay hota hai, phone par nahi.",
         ] },
         { h2: "How to compare quotations", items: [
           "Fabric type and its expected life.",
