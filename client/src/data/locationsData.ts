@@ -93,7 +93,7 @@ export const CITIES_DATA: Record<string, CityData> = {
     tagline: "PVC fabric car parking shades, porch shades and tensile sheds / Lahore",
     metaTitle: "Car Parking Shades in Lahore | Tensile Shed & PVC Fabric | TSP Tensile",
     metaDescription:
-      "Waterproof, heat proof PVC fabric car parking shades, porch and wall mounted shades and tensile sheds in Lahore. Own workshop on Ferozepur Road, open 24 hours. Call 0302 4001063.",
+      "Car parking shades and tensile sheds in Lahore, made in our Ferozepur Road workshop. Free site survey and written quotation. Call 0302 4001063.",
     heroSub:
       "Car parking shades, car porch and wall mounted shades, cantilever sheds and tensile canopies made in our own workshop on Ferozepur Road, Lahore. International grade PVC fabric: waterproof, heat proof and built for Lahore’s summer.",
     phone: PHONE,
