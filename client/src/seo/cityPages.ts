@@ -56,6 +56,17 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
           "Airflow: leave the roof high with open sides or a gap at the top so hot air can leave, rather than trapping it over the car.",
           "Frame finish: in strong sun, a light-coloured frame is more comfortable to touch than dark steel.",
         ] },
+        { h2: "Tensile shed or parking shed: which one does a Multan site need?", paras: [
+          "For cars, a tensile parking shed is a steel frame with a tensioned PVC fabric roof, and for most Multan homes, shops and offices it is the better choice than a flat sheet shed because it reflects more sun, weighs less and can be shaped around the driveway. A plain steel-sheet shed is still a sensible answer for a workshop or store where heat under the roof matters less than the lowest covered area.",
+          "A tensile shed also works well over a courtyard, a shop-front bay or a school pick-up area, where the same fabric and frame idea is simply made wider. The practical questions below decide the design more than the name does.",
+        ], items: [
+          "Sun: pick the roof position by where the car sits from 3 to 5 pm, and keep the roof high with a gap at the top so heat can leave.",
+          "Dust storms: leave no loose fabric edges, check that clamps and cable ends are tight, and plan to hose the roof down after a dusty spell.",
+          "Rain and wind: Multan rain is occasional but sudden, so keep a visible slope for water to run off and size the footings for gusts, not only for the weight of the roof.",
+          "Hail: heavy hail is uncommon in Multan, but a tight, sloped PVC roof sheds it better than loose or flat fabric if it does come.",
+          "Span and height: measure the widest vehicle, the tallest vehicle (SUV or van) and the door-opening space, then add room for posts so doors do not hit steel.",
+          "Use: a home porch, a showroom row, a school drop-off and a workshop bay each need a different frame, so tell the engineer what the shed will be used for.",
+        ] },
       ],
       faqs: [
         { q: "What is the right car parking shade for Multan heat?", a: "A light-coloured, tensioned PVC tensile fabric on a steel frame, set high enough for airflow. It reflects more sun than a sheet roof and stays cooler underneath. Call 0302 4001063 for a free survey." },
@@ -64,9 +75,12 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
         { q: "How do I get a quotation for a Multan driveway?", a: "Send photos, the approximate width and depth and the number of cars to 0302 4001063 on WhatsApp. After a free survey you receive a written quotation." },
         { q: "Multan mein car parking shade ke liye kaunsa rang theek rehta hai?", a: "Garmi mein halka rang (cream, white ya light grey) dhoop zyada wapas karta hai aur dhool kam nazar aati hai. Survey par hum rang ka sample dikha kar tay karte hain. Call/WhatsApp 0302 4001063." },
         { q: "Does a tensile shade help against Multan summer heat?", a: "It cuts direct sun on the car and driveway, and light-coloured fabric reflects more of it than a sheet roof, which soaks up heat and radiates it down. It will not air-condition the space, so height and open sides still matter. Call 0302 4001063 for a site visit arrangement." },
+        { q: "Is a tensile parking shed better than a sheet shed for Multan?", a: "For cars at homes, shops and offices, usually yes: light-coloured tensioned PVC reflects more sun than a metal sheet and can follow the shape of the driveway. For a workshop or store where heat is not the main concern, a sheet shed can still make sense. The survey decides, free: 0302 4001063." },
+        { q: "Multan mein tensile shed ya parking shed ke liye kya cheez dekhni chahiye?", a: "Dhoop ki direction, shed ki height (SUV/van ke liye), dhool ke baad safai ka aasaan hona, barish ka slope aur hawa ke liye footings. Free survey ke liye call/WhatsApp karein: 0302 4001063." },
+        { q: "Can a tensile shed handle Multan dust storms and sudden rain?", a: "Yes, when the fabric is tensioned tightly, edges and cable ends are checked, and the roof has a slope for water. Hose off dust after a storm. A written quotation after the free survey lists the footing and fabric details." },
         { q: "Multan ki garmi mein shade ki height aur khulay side kitne zaroori hain?", a: "Garmi mein hawa ka guzar bohat zaroori hai. Roof unchi aur sides khuli hon to garam hawa upar se nikal jati hai aur neeche thanda rehta hai. Free survey ke liye 0302 4001063 par call ya WhatsApp karein." },
       ],
-      links: [["/car-parking-shades", "Car parking shades in Pakistan"], ["/shade-selector", "Shade selector"], ["/shade-fabric-colours", "Choosing a shade fabric colour"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/clean-tensile-shade", "How to clean a tensile shade"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/contact", "Free site survey"]],
+      links: [["/car-parking-shades", "Car parking shades in Pakistan"], ["/shade-selector", "Shade selector"], ["/shade-fabric-colours", "Choosing a shade fabric colour"], ["/two-car-parking-shade", "2 car and 3 car parking shade"], ["/clean-tensile-shade", "How to clean a tensile shade"], ["/tensile-shade-cost-factors", "What changes the cost of a shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/contact", "Free site survey"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/waterproof-car-shade", "Waterproof car roof shade"]],
     },
   },
   {

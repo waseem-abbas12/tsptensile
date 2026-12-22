@@ -25,6 +25,7 @@
  "/illuminated-tensile-shade": "2026-12-15",
  "/industrial-shed-lahore": "2026-12-12",
  "/loading-bay-canopy": "2026-12-16",
+ "/locations/lahore": "2026-12-22",
  "/plaza-parking-shade-lahore": "2026-12-12",
  "/pvc-fabric-shades": "2026-12-21",
  "/roof-slab-shade-fixing": "2026-12-15",
@@ -38,6 +39,6 @@
  "/tensile-fabric-replacement": "2026-12-16",
  "/tensile-shade-cost-factors": "2026-12-21",
  "/tensile-shade-islamabad": "2026-12-17",
- "/tensile-shade-lahore": "2026-12-20",
+ "/tensile-shade-lahore": "2026-12-22",
  "/tensile-structure-lahore": "2026-12-19"
 }
