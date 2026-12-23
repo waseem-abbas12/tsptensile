@@ -403,6 +403,20 @@ export const CITIES_DATA: Record<string, CityData> = {
       "Sea air speeds up rust on bare steel, and the humidity and strong sun age cheap fabric fast. For Karachi we specify galvanized or properly primed and painted steel, stainless fittings where they matter, and UV-stable coated fabric.",
     extraSections: [
       {
+        h2: "What is a tensile shade, and does it suit Karachi?",
+        paras: [
+          "A tensile shade is a roof of PVC coated fabric pulled tight over a steel frame. It keeps direct sun and rain off cars, bikes and walkways, and because the fabric is light, the frame can be slim with fewer posts. It suits Karachi when two things are right: the frame is protected against salt air, and the fabric is properly tensioned and sloped so sea breezes do not make it flap and rinse water does not sit on it.",
+          "Compared with a flat metal sheet roof, a tight fabric roof is lighter on the frame, quieter in rain and easier to rinse. It is not a solid concrete roof, so in severe storms it needs correct tension and anchoring, and we say plainly at the survey how the site's exposure affects the design.",
+        ],
+        items: [
+          "Fabric: international grade PVC, waterproof and heat proof, welded and tensioned to the pattern.",
+          "Frame: steel with galvanizing or a multi-coat paint system, and stainless or galvanized fixings near the sea.",
+          "Shape: a sloped or curved roof with a defined low edge, never a flat or slack sheet.",
+          "Cover: house frontages, apartment lanes, offices, showrooms and industrial staff parking.",
+        ],
+        links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/tensile-shade-islamabad", "Tensile shade in Islamabad"], ["/pvc-vs-pvdf-fabric", "PVC vs PVDF fabric"]],
+      },
+      {
         h2: "Why coastal air changes the steel, not just the fabric",
         paras: [
           "Salt in the air settles on every exposed surface and, with humidity, attacks bare or thinly painted steel from the inside out. The most vulnerable points are weld joints, cut edges, bolt holes and the base of each post, where water and salt sit longest. For a Karachi car parking shade we therefore treat the frame as the main design decision and the fabric as the second.",
@@ -482,6 +496,8 @@ export const CITIES_DATA: Record<string, CityData> = {
       { title: "Talk to us first", desc: "Call 0302 4001063 to discuss scope and timing for Karachi." },
     ],
     faqs: [
+      { question: "What is a tensile shade and is it suitable for Karachi?", answer: "A tensile shade is a tight PVC coated fabric roof on a steel frame. It suits Karachi when the frame is galvanized or fully coated with stainless or galvanized fixings, and the roof has a clear slope and proper tension for sea breezes. Call 0302 4001063 to discuss your site." },
+      { question: "Karachi mein tensile shade ke liye kaun si cheez sab se zaroori hai?", answer: "Frame ki corrosion protection, fixings, roof ka dhalwan aur fabric ki tension. Photos aur naap 0302 4001063 par WhatsApp karein, design survey se pehle suggest ho jata hai." },
       { question: "Karachi mein car parking shade kitna bara hona chahiye?", answer: "Car ki chorai ke saath darwaza kholne ki jagah aur lambai ke saath bumper se bahar thora margin rakhein, taake dhoop aur barish paint tak na pahunche. Photos aur naap 0302 4001063 par WhatsApp karein, design survey se pehle suggest ho jata hai." },
       { question: "Which parking shade design suits a narrow house frontage in Karachi?", answer: "A cantilever or wall mounted shade keeps posts away from the car doors and the gate. The final choice depends on the wall, the footing position and the sun direction, which our engineer checks at the survey." },
       { question: "Do you work in Karachi?", answer: "We take on Karachi projects on request. Our workshops are in Lahore and Islamabad, so call 0302 4001063 to discuss the scope and timing." },

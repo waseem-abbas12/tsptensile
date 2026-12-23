@@ -108,3 +108,4 @@
 2026-12-23: refreshed: https://www.tsptensile.com/tensile-shade-islamabad (H2 'Survey se installation tak: Islamabad mein process' with 4 steps; FAQ 'What does the written quotation for an Islamabad tensile shade include?'; links to shade installation time and cost factors; title, H1, meta and lead unchanged)
 2026-12-23: refreshed: https://www.tsptensile.com/ (section 'Shade types we build' with 6 linked shade types; FAQ 'Shade ka sahi type kaise chunen?'; title, H1, meta and lead unchanged)
 2026-12-23 wed-audit: tightened FAQ first sentences: https://www.tsptensile.com/cantilever-parking-shade, https://www.tsptensile.com/industrial-shed-lahore, https://www.tsptensile.com/plaza-parking-shade-lahore, https://www.tsptensile.com/shade-installation-time (answers unchanged in substance, no new claims)
+2026-12-23 daily-kw tensile shade level B https://www.tsptensile.com/car-parking-shades-karachi
