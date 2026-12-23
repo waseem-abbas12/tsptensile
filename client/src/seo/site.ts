@@ -329,6 +329,12 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "What happens at the free survey", paras: [
           "Our engineer visits your plot, measures the area and heights, checks the ground for foundations and notes any sector or society rules on height and setbacks. You then receive a written quotation that lists the frame, fabric and installation.",
         ] },
+        { h2: "Survey se installation tak: Islamabad mein process", items: [
+          "Free site survey: our engineer visits from the G-12/4 workshop and looks at the plot and the spot you have in mind.",
+          "Measurements: area, clear height, post positions, gate and drain lines, and any sector rules on height.",
+          "Written quotation: frame, fabric, foundations, drainage edge and warranty terms, in writing before you approve.",
+          "Fabrication and fixing: the frame is made in the workshop, then fitted on site with the fabric tensioned and the slope checked.",
+        ] },
         { h2: "Free site survey", paras: [CALL] },
       ],
       faqs: [
@@ -341,9 +347,10 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Kya purane frame par naya tensile fabric lag sakta hai?", a: "Aksar lag sakta hai, agar frame seedha ho, zang gehra na ho aur foundation theek ho. Survey par frame check hota hai, phir naye fabric ya poore shade ka mashwara diya jata hai." },
         { q: "Where is your Islamabad workshop?", a: "G-12/4, near Suzuki Stop. Please call 0302 4001063 before visiting." },
         { q: "Can a tensile shade go over my front door or gate?", a: "Yes, a small canopy can cover a front door or gate area when the gate swing, the path and the height are checked first. The free survey confirms the post positions and how rain will run off away from the entrance." },
+        { q: "What does the written quotation for an Islamabad tensile shade include?", a: "It lists the steel frame and sections, the fabric type and colour, the foundation or wall fixing, the drainage edge and the warranty terms, all based on what our engineer measured on your plot." },
         { q: "Do you cover farmhouses on Park Road and Chak Shahzad?", a: "Yes, along with all sectors, DHA, Bahria Town and Gulberg Greens." },
       ],
-      links: [["/tensile-fabric-replacement", "Tensile fabric replacement"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"], ["/entrance-canopy", "Entrance canopies"], ["/car-parking-shade-g-sectors-islamabad", "Car parking shade in G sectors"], ["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/car-parking-shade-dha-islamabad", "Car parking shade in DHA Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/car-porch-shade-islamabad", "Car porch shade in Islamabad"]],
+      links: [["/shade-installation-time", "Shade installation time"], ["/tensile-shade-cost-factors", "What decides tensile shade cost"], ["/tensile-fabric-replacement", "Tensile fabric replacement"], ["/monsoon-waterproof-shade", "Monsoon waterproof shade guide"], ["/entrance-canopy", "Entrance canopies"], ["/car-parking-shade-g-sectors-islamabad", "Car parking shade in G sectors"], ["/shade-selector", "Which shade do I need?"], ["/car-parking-shades-islamabad", "Car parking shades in Islamabad"], ["/tensile-structure-islamabad", "Tensile structures in Islamabad"], ["/car-parking-shade-dha-islamabad", "Car parking shade in DHA Islamabad"], ["/tensile-shade-rawalpindi", "Tensile shade in Rawalpindi"], ["/hail-proof-shade-islamabad", "Hail proof shade in Islamabad"], ["/car-porch-shade-islamabad", "Car porch shade in Islamabad"]],
     },
   },
   {
@@ -846,7 +853,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Cantilever shade aur 4 pole shade mein kya farq hai?", a: "Cantilever mein column sirf peeche ek taraf hote hain aur aage sab khula rehta hai. 4 pole mein chaaron konon par column hote hain." },
         { q: "Cantilever vs two-post: which one should I choose?", a: "A cantilever has posts on one side only, so the front stays open and doors clear any column; a two-post shade puts a post at each end of the bay. For one car plan about 3 m wide x 5.5 m deep, and for two cars about 5.5 to 6 m wide x 5.5 m deep. For rows of cars on both sides, see the double-side parking shade." },
         { q: "Cantilever parking shade ka size kya hota hai?", a: "Ek car ke liye taqreeban 3 m chaurai x 5.5 m gehrai aur do cars ke liye 5.5 se 6 m chaurai x 5.5 m gehrai rakhein. Columns peeche ek taraf hote hain, aur final size free site survey par tay hota hai." },
-        { q: "How far can a cantilever shade reach?", a: "It depends on the design and site; our engineer confirms the reach after the survey." },
+        { q: "How far can a cantilever shade reach?", a: "Our engineer confirms the reach after the free survey, because it depends on the design and the site." },
         { q: "Can a cantilever shade cover a van or a coaster?", a: "Yes, with a taller and wider bay. Tell us the tallest vehicle and we set the height and reach at the free survey." },
       ],
       links: [["/double-side-parking-shade", "Double-side parking shade"], ["/arch-parking-shade", "Arch parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/car-porch-shade-lahore", "Car porch shade"], ["/high-vehicle-parking-shade", "Shade height for vans and buses"], ["/plaza-parking-shade-lahore", "Plaza parking shade in Lahore"]],
@@ -1022,7 +1029,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { q: "Industrial shed ki qeemat kis cheez par depend karti hai?", a: "Span, height, roof ki qisam, darwazon aur foundation par. Survey ke baad likhit quotation di jati hai." },
         { q: "Can an existing shed be extended?", a: "Usually yes, after our engineer checks the existing frame and foundations." },
         { q: "Plain sheet aur insulated panel roof mein kya farq hai?", a: "Plain sheet halka aur sasta-saada hota hai, khuli storage ke liye theek hai. Insulated panel mein do sheet ke beech insulation hoti hai, is liye garmi kam andar aati hai aur jahan log kaam karte hain wahan behtar hai." },
-        { q: "How long does it take to build an industrial shed?", a: "It depends on the size of the shed, the foundations and site access. After the free site survey we confirm the timeline in writing with the quotation." },
+        { q: "How long does it take to build an industrial shed?", a: "We confirm the timeline in writing with the quotation after the free site survey, because it depends on the shed size, the foundations and site access." },
         { q: "Which areas of Lahore do you build industrial sheds in?", a: "Sundar and Quaid-e-Azam Industrial Estates, Kot Lakhpat, Raiwind Road, Ferozepur Road, Multan Road and farmhouses around Lahore. Call 0302 4001063 (open 24 hours)." },
       ],
       links: [["/tensile-structure-lahore", "Tensile structures in Lahore"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/motorcycle-parking-shade", "Motorcycle parking shade"], ["/factory-parking-shade", "Factory parking shade"], ["/monsoon-waterproof-shade", "Monsoon waterproof shades"], ["/farmhouse-parking-shade", "Farmhouse parking shade"], ["/about", "About TSP Tensile"], ["/contact", "Book a free site survey"], ["/loading-bay-canopy", "Loading bay canopy"]],
@@ -2379,7 +2386,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         ] },
       ],
       faqs: [
-        { q: "How many cars can one plaza parking shade cover?", a: "It depends on the plot width, the bay size and whether the rows are single or double-side. Send us the plan and the number of bays, and we will confirm the count at the free survey." },
+        { q: "How many cars can one plaza parking shade cover?", a: "We confirm the bay count at the free survey, because it depends on the plot width, the bay size and whether the rows are single or double-side. Send us the plan and the number of bays." },
         { q: "Plaza mein visitor parking ke liye alag shade chahiye?", a: "Zaroori nahi, lekin aksar behtar hota hai. Visitor bays ko entry ke qareeb rakhein taake log asani se park karein, aur tenant bays andar ki taraf rakhein. Survey par hum is layout ko confirm karte hain." },
         { q: "Can a plaza shade be fixed to a rooftop or a parking deck?", a: "That needs a different check. The roof slab, its load and the waterproofing decide whether fixing is safe, so we inspect the structure before we quote." },
       ],
@@ -2785,7 +2792,7 @@ const KEYWORD_ROUTES: SeoRoute[] = [
         { h2: "Book a free site survey", paras: [CALL] },
       ],
       faqs: [
-        { q: "How many days does a shade installation take?", a: "It depends on size, foundation and site readiness. We give a planned timeline in the written quotation after the free site survey, rather than a fixed number before we have seen the site." },
+        { q: "How many days does a shade installation take?", a: "The timeline is given in the written quotation after the free site survey, because it depends on size, foundation and site readiness." },
         { q: "Shade lagne mein kitna waqt lagta hai?", a: "Waqt shade ke size, foundation aur site ki tayari par depend karta hai. Survey ke baad likhit quotation mein planned timeline di jati hai. Call ya WhatsApp: 0302 4001063." },
         { q: "What is the first step to get a shade installed?", a: "Book a free site survey. We measure the area, check the ground or wall, agree the shade type and then send a written quotation." },
       ],
@@ -2965,9 +2972,9 @@ const APP_ROUTES: SeoRoute[] = [
     description:
       "Tensile shades and car parking shades with PVC fabric and up to 15 years structural warranty. Free site survey in Lahore, Islamabad, Rawalpindi. Call 0302 4001063.",
     priority: 1,
-    faqs: HOME_GUIDE.faqs,
+    faqs: [...HOME_GUIDE.faqs, { q: "Shade ka sahi type kaise chunen?", a: "Pehle batayein ki kya dhakna hai, jaise gaadi, porch, rasta ya seating, phir free survey mein engineer jagah dekh kar sahi type batata hai. Tafseeli madad ke liye Which shade do I need? page kholen." }],
     summary: {
-      sections: HOME_GUIDE.sections,
+      sections: [...HOME_GUIDE.sections, { h2: "Shade types we build", paras: ["Choose the type that matches the job, then book a free site survey in Lahore, Islamabad or Rawalpindi."], links: [["/tensile-shade-lahore", "Tensile shade in Lahore"], ["/sail-shade", "Sail & hyper shades"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/car-porch-shade-lahore", "Car porch shade in Lahore"], ["/wall-mounted-shade-lahore", "Wall mounted shade in Lahore"]] }],
       h1: "Tensile Shades, Car Parking Shades & PVC Fabric Shades",
       text: "TSP Tensile (Tensile Shed & PVC Fabric) designs, fabricates and installs car parking shades, porch and wall mounted shades, tensile structures and steel sheds in Lahore, Islamabad and Rawalpindi. Workshops on Ferozepur Road, Lahore and in G-12/4, Islamabad. We use international grade PVC coated tensile fabric that is waterproof, heat proof and UV-protected, on steel frames made in our own workshops. Choose from cantilever shades with no front columns, wall mounted shades for narrow driveways, 4-pole and double-side parking shades for offices and plazas, and sail, arch and pyramid shapes where the look matters. Every job starts with a free site survey by our engineer, led by Engr. Shaukat Rauf, followed by a written quotation. Open 24 hours — call or WhatsApp 0302 4001063.",
       links: [...CITY_LINKS, ["/car-parking-shades", "Car parking shades"], ["/tensile-shade-lahore", "Tensile shade Lahore"], ["/pvc-fabric-shades", "PVC fabric shades"], ["/contact", "Free site survey"]],
