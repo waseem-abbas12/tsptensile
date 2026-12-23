@@ -102,3 +102,4 @@
 2026-12-22: refreshed: https://www.tsptensile.com/tensile-shade-lahore (sail & hyper shades link added; title, H1, lead unchanged)
 2026-12-22: refreshed: https://www.tsptensile.com/locations/lahore (meta description only; title, H1, body unchanged)
 2026-12-22 daily-kw tensile shed / parking shed level B https://www.tsptensile.com/car-parking-shades-multan
+2026-12-23 competitor-review tensile shade, tensile shade lahore, tensile shade islamabad, car parking shade
