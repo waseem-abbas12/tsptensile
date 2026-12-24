@@ -111,3 +111,9 @@
 2026-12-23 daily-kw tensile shade level B https://www.tsptensile.com/car-parking-shades-karachi
 2026-12-24 weekly-review: queue item added (/locations/lahore FAQ). No page changed this run.
 2026-12-24 competitor-review car parking shades lahore, car parking shades islamabad, parking shed price in pakistan, pvc fabric shade
+2026-12-24 daily-content: additive FAQs/sections on 5 existing pages; no new URLs (open new-page queue items are owner-blocked)
+2026-12-24: refreshed: https://www.tsptensile.com/pvc-fabric-shade-lahore (H2 'Lahore mein PVC fabric shade ka survey kaise hota hai' with 3 lines; link to /locations/lahore; title, H1, meta and lead unchanged)
+2026-12-24: refreshed: https://www.tsptensile.com/pvc-fabric-shades (FAQ 'PVC fabric shade ko kaise saaf rakhein?' answered in first sentence; link to /tensile-fabric-replacement; title, H1, meta and lead unchanged)
+2026-12-24: refreshed: https://www.tsptensile.com/locations/lahore and https://www.tsptensile.com/car-parking-shades-lahore (FAQs 'Lahore mein tensile fabric ki qeemat kaise tay hoti hai?' and 'Parking shed ki maintenance kaise hoti hai?' added to the Lahore city data; title, H1 and meta unchanged)
+2026-12-24: refreshed: https://www.tsptensile.com/car-porch-shade-lahore (H2 'Ghar ke porch ke liye shade', FAQ, links to /sail-shade and /pvc-fabric-shade-lahore; title, H1, meta and lead unchanged)
+2026-12-24: refreshed: https://www.tsptensile.com/cantilever-parking-shade (H2 'What the survey checks for a cantilever shade', FAQ, links to /tensile-shade-lahore and /pvc-fabric-shades; title, H1, meta and lead unchanged)

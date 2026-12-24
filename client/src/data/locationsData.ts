@@ -195,6 +195,8 @@ export const CITIES_DATA: Record<string, CityData> = {
       { question: "What is a tensile parking shed and how is it different from a steel sheet shed?", answer: "A tensile parking shed uses tensioned PVC coated fabric as the roof on a steel frame, while a steel sheet shed uses metal sheets. The fabric roof can be shaped to the house front and, in a light colour, reflects sun; the survey decides which suits your driveway, wall and budget." },
       { question: "Tensile parking shed aur steel sheet shed mein se Lahore ke ghar ke liye kaun sa behtar hai?", answer: "Agar aap ko halka rang, achi shape aur kam garmi chahiye to PVC tensile fabric shed theek rehta hai. Survey mein engineer deewar, driveway aur hawa ka rukh dekh kar batata hai ke kaun sa design aap ki jagah par fit hoga." },
       { question: "How high should a car parking shade be?", answer: "The low edge should clear your tallest car, including an open boot or a roof rack if you use one, with extra margin for SUVs and vans. The final height is fixed at the site survey together with the slope, the gate and the wall." },
+      { question: "Lahore mein tensile fabric ki qeemat kaise tay hoti hai?", answer: "Tensile fabric ki qeemat size, fabric grade aur structure par depend karti hai. Ferozepur Road workshop se free site survey ke baad aapko likhit quotation di jati hai." },
+      { question: "Parking shed ki maintenance kaise hoti hai?", answer: "Fabric ko waqt waqt par narm kapre aur paani se saaf karein, tension aur bolts ko dekhte rahein, aur drainage ke rastay saaf rakhein taake paani jama na ho. Survey mein engineer batata hai ke kis cheez ki dekh bhaal zaroori hai." },
     ],
   },
 
