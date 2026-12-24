@@ -117,3 +117,4 @@
 2026-12-24: refreshed: https://www.tsptensile.com/locations/lahore and https://www.tsptensile.com/car-parking-shades-lahore (FAQs 'Lahore mein tensile fabric ki qeemat kaise tay hoti hai?' and 'Parking shed ki maintenance kaise hoti hai?' added to the Lahore city data; title, H1 and meta unchanged)
 2026-12-24: refreshed: https://www.tsptensile.com/car-porch-shade-lahore (H2 'Ghar ke porch ke liye shade', FAQ, links to /sail-shade and /pvc-fabric-shade-lahore; title, H1, meta and lead unchanged)
 2026-12-24: refreshed: https://www.tsptensile.com/cantilever-parking-shade (H2 'What the survey checks for a cantilever shade', FAQ, links to /tensile-shade-lahore and /pvc-fabric-shades; title, H1, meta and lead unchanged)
+2026-12-24 daily-kw car parking shade level B https://www.tsptensile.com/car-parking-shades-sialkot

@@ -117,6 +117,15 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
           "We do not have an office in Sialkot. Our workshops are on Ferozepur Road in Lahore and in G-12/4, Islamabad, and we travel to Sialkot for the survey and installation. Send photos, a rough plan or even a hand sketch on WhatsApp first, with the number of vehicles and whether the area is a factory yard, office lot or home driveway.",
           "At the survey the engineer measures, checks ground and walls, looks at vehicle movement, and agrees the post layout. For a factory we also ask about access for the delivery truck and any working hours we need to respect. A written quotation follows.",
         ] },
+        { h2: "Heat, rain and wind: what a Sialkot parking shade must handle", paras: [
+          "A car parking shade in Sialkot has to cut summer sun on cars and staff, shed monsoon rain without pooling, and hold its tension when gusts cross an open yard. We size footings and anchor bolts for wind uplift, keep the fabric tight so it never flaps, and set a clear slope so rain runs to a low edge and then to a drain or gutter.",
+          "For heat, a light fabric colour reflects more sun, and an open gap under the roof edge lets hot air escape instead of trapping it over the cars. In a busy yard a smooth, coated PVC fabric washes clean with plain water, which keeps the shade looking tidy for visitors and buyers.",
+        ], items: [
+          "Wind: footings and anchors checked for uplift; posts kept out of truck and van lanes.",
+          "Rain: slope toward a drain, never toward gates, walkways or the building wall.",
+          "Hail and storms: a tight, sloped roof sheds hail; loose fabric is the usual weak point.",
+          "Heat: light fabric colour and open air gaps keep the area under the shade cooler.",
+        ] },
         { h2: "Quotation checklist for a Sialkot shade", items: [
           "Number of cars and motorcycles per row, and total rows.",
           "Clear height needed for vans or pickups.",
@@ -145,10 +154,12 @@ export const CITY_PAGE_ROUTES: SeoRoute[] = [
         { q: "What should I send first for a Sialkot quotation?", a: "Photos of the area, a rough sketch or plan with width and length, and the number of vehicles, on WhatsApp 0302 4001063. We then arrange the free site survey." },
         { q: "Can a shade be built in phases for an export unit?", a: "Yes. We can design the full row and build it in stages, so the first section serves staff now and the rest follows later." },
         { q: "Sialkot mein factory ki parking shed kitne din mein lagti hai?", a: "Muddat size, design aur site access par depend karti hai. Survey ke baad hum likhit quotation mein schedule bata dete hain. Call/WhatsApp 0302 4001063." },
+        { q: "Will a parking shade in Sialkot handle summer heat, rain and wind?", a: "Yes, if it is planned for them: a tight, sloped PVC roof on a steel frame with wind-rated footings sheds rain, resists gusts and gives shade, and a light fabric colour reflects more sun. We confirm slope, drainage and footings at the free survey. Call 0302 4001063." },
+        { q: "Sialkot mein garmi aur barish ke liye car parking shade mein kya dekhna chahiye?", a: "Fabric tight ho, dhalwan paani ko drain ki taraf le jaye, footings hawa ke hisaab se hon aur halka rang garmi kam kare. Free survey ke liye 0302 4001063 par call ya WhatsApp karein." },
         { q: "Can a shade be designed so the factory yard stays open for trucks?", a: "Yes. A cantilever or wide-span design keeps posts to one side or in a short line, so trucks and vans can pass. We confirm the truck path and gate height at the site visit. Call 0302 4001063 for a site visit arrangement." },
         { q: "Sialkot mein factory ya ghar ki parking shed ke liye pehle kya check karein?", a: "Gaariyon ki tadaad, gate ki unchai, truck ka raasta aur barish ke paani ka nikas. Ye cheezein pehle tay hon to design asaan ho jata hai. 0302 4001063 par photos WhatsApp karein." },
       ],
-      links: [["/car-parking-shades", "Car parking shades in Pakistan"], ["/shade-selector", "Shade selector"], ["/car-parking-shades-faisalabad", "Car parking shades in Faisalabad"], ["/factory-parking-shade", "Factory parking shade"], ["/motorcycle-parking-shade", "Motorcycle parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/contact", "Free site survey"]],
+      links: [["/car-parking-shades", "Car parking shades in Pakistan"], ["/shade-selector", "Shade selector"], ["/car-parking-shades-faisalabad", "Car parking shades in Faisalabad"], ["/waterproof-car-shade", "Waterproof car roof shade"], ["/monsoon-waterproof-shade", "Monsoon and waterproof shades"], ["/clean-tensile-shade", "How to clean a tensile shade"], ["/factory-parking-shade", "Factory parking shade"], ["/motorcycle-parking-shade", "Motorcycle parking shade"], ["/cantilever-parking-shade", "Cantilever parking shade"], ["/double-side-parking-shade", "Double-side parking shade"], ["/car-parking-shades-lahore", "Car parking shades in Lahore"], ["/contact", "Free site survey"]],
     },
   },
   {
